@@ -41,9 +41,17 @@ export const agentConfig = {
 };
 
 const skillSchema = z.object({ keyword: z.string(), aliases: z.array(z.string()).default([]) });
-const profileSchema = z.object({
-  headline: z.string(),
-  experienceYears: z.number(),
+/** Whole months between a "YYYY-MM" start and `now`, in years with 2 decimals (e.g. 2024-09 → 2026-12 = 2.25). */
+export function yearsSince(start: string, now = new Date()): number {
+  const [y, m] = start.split('-').map(Number) as [number, number];
+  const months = (now.getUTCFullYear() - y) * 12 + (now.getUTCMonth() + 1 - m);
+  return Math.max(0, Math.round((months / 12) * 100) / 100);
+}
+
+const profileSchema = z
+  .object({
+    headline: z.string(),
+    experienceStart: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/, 'experienceStart must be YYYY-MM'),
   summary: z.string(),
   targetTitles: z.array(z.string()).min(1),
   titleIncludeTerms: z.array(z.string()),
@@ -53,7 +61,8 @@ const profileSchema = z.object({
   locations: z.array(z.object({ key: z.string(), label: z.string(), query: z.string(), match: z.array(z.string()) })),
   remote: z.array(z.object({ key: z.string(), label: z.string(), query: z.string() })),
   seniority: z.array(z.string()),
-});
+  })
+  .transform((p) => ({ ...p, experienceYears: yearsSince(p.experienceStart) }));
 export type Profile = z.infer<typeof profileSchema>;
 export type Skill = z.infer<typeof skillSchema>;
 

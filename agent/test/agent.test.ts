@@ -5,7 +5,7 @@ import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { canScrape } from '../src/budget.js';
 import { classifyCompany } from '../src/classify.js';
-import { loadCompanyLists, loadProfile } from '../src/config.js';
+import { loadCompanyLists, loadProfile, yearsSince } from '../src/config.js';
 import { detectRegion, isExcludedTitle, normalizeJob, parseApplicants, type DraftJob } from '../src/normalize.js';
 import { detectWorkAuth, heuristicFit, minYears } from '../src/rank/heuristic.js';
 import { pickFlashModel, rankFlashModels } from '../src/rank/gemini.js';
@@ -162,6 +162,19 @@ describe('LLM ranking', () => {
 
   it('rejects malformed LLM output', () => {
     expect(() => llmBatchSchema.parse({ results: [{ id: '1', score: 140 }] })).toThrow();
+  });
+});
+
+describe('profile', () => {
+  it('computes experience from the start month', () => {
+    expect(yearsSince('2024-09', new Date('2026-12-01T00:00:00Z'))).toBe(2.25);
+    expect(yearsSince('2024-09', new Date('2027-03-15T00:00:00Z'))).toBe(2.5);
+  });
+
+  it('does not claim skills that are not on the resume', () => {
+    const claimed = profile.skills.flatMap((s) => [s.keyword, ...s.aliases].map((t) => t.toLowerCase()));
+    for (const s of ['kafka', 'kubernetes', 'langchain', 'django', 'flask', 'java']) expect(claimed).not.toContain(s);
+    expect(claimed).toContain('angular');
   });
 });
 
