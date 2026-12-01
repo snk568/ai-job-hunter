@@ -2,6 +2,21 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-01T13:02:07.511Z",
+   "status": "ok",
+   "scraped": 0,
+   "newJobs": 0,
+   "llmRanked": 0,
+   "heuristicRanked": 0,
+   "llmModel": "gemini:gemini-3.8-flash",
+   "notes": [
+    "Re-rank only run: no new scraping.",
+    "LLM batch 1 failed, kept heuristic scores: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNA",
+    "LLM batch 2 failed, kept heuristic scores: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNA",
+    "Stopped calling the LLM after 2 failed batches; remaining jobs keep rule-based scores and will be retried next run."
+   ]
+  },
+  {
    "at": "2026-12-01T12:55:29.966Z",
    "status": "ok",
    "scraped": 150,
