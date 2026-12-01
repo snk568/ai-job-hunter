@@ -57,7 +57,12 @@ export async function rankJobs(jobs: DraftJob[], profile: Profile, provider: Llm
     .slice(0, agentConfig.llm.maxJobsPerDay);
 
   let llmRanked = 0;
+  let consecutiveFailures = 0;
   for (let i = 0; i < candidates.length; i += agentConfig.llm.batchSize) {
+    if (consecutiveFailures >= 2) {
+      notes.push(`Stopped calling the LLM after ${consecutiveFailures} failed batches; remaining jobs keep rule-based scores and will be retried next run.`);
+      break;
+    }
     const batch = candidates.slice(i, i + agentConfig.llm.batchSize);
     try {
       const results = await provider.rankBatch(profile, batch);
@@ -67,7 +72,9 @@ export async function rankJobs(jobs: DraftJob[], profile: Profile, provider: Llm
         fits.set(job.id, toFit(r, job));
         llmRanked++;
       }
+      consecutiveFailures = 0;
     } catch (err) {
+      consecutiveFailures++;
       notes.push(`LLM batch ${i / agentConfig.llm.batchSize + 1} failed, kept heuristic scores: ${(err as Error).message.slice(0, 160)}`);
     }
   }

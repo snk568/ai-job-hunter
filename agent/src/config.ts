@@ -22,7 +22,8 @@ export const agentConfig = {
   enrichCompanyData: true,
   llm: {
     provider: 'gemini' as const,
-    model: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+    // If this model is retired, the agent automatically switches to the newest available flash model.
+    model: process.env.GEMINI_MODEL || 'gemini-3.8-flash',
     /** Only the top N new jobs (by keyword score) go to the LLM each day; the rest use the heuristic. */
     maxJobsPerDay: 60,
     batchSize: 10,

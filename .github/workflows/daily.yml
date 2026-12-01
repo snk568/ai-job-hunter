@@ -10,6 +10,10 @@ on:
         description: 'Only rebuild and redeploy the dashboard (no Apify or Gemini calls)'
         type: boolean
         default: false
+      rerank_only:
+        description: 'No scraping: only AI re-rank recent jobs that have rule-based scores (no Apify cost)'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['web/**', 'shared/**']
@@ -28,9 +32,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -44,7 +48,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: npm run agent
+        run: npm run agent -- ${{ (github.event_name == 'workflow_dispatch' && inputs.rerank_only) && '--no-scrape' || '' }}
 
       - name: Commit data
         # Runs even if the scrape failed, so the run record (and the error banner) reaches the dashboard.
@@ -65,7 +69,7 @@ jobs:
         if: always() && steps.agent.outcome != 'cancelled'
         run: npm run build
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         if: always() && steps.agent.outcome != 'cancelled'
         with:
           path: web/dist

@@ -79,10 +79,27 @@ export class Store {
   }
 
   /** Touch only generatedAt (used when scraping was skipped). */
-  saveUnchanged(existing: JobsFile, now: string): JobsFile {
-    const file = { ...existing, schemaVersion: SCHEMA_VERSION, generatedAt: now, todayIds: [] };
+  saveUnchanged(existing: JobsFile, now: string, keepToday = false): JobsFile {
+    const file = { ...existing, schemaVersion: SCHEMA_VERSION, generatedAt: now, todayIds: keepToday ? existing.todayIds : [] };
     writeJson(this.jobsPath, file);
     return file;
+  }
+
+  /** Replace fits for jobs that were re-ranked by the LLM, and re-sort. */
+  updateFits(file: JobsFile, fits: Map<string, Fit>): JobsFile {
+    const jobs = file.jobs
+      .map((j) => {
+        const f = fits.get(j.id);
+        return f && f.source === 'llm' ? { ...j, fit: f } : j;
+      })
+      .sort((a, b) => b.fit.score - a.fit.score);
+    const next = { ...file, jobs };
+    writeJson(this.jobsPath, next);
+    return next;
+  }
+
+  loadDescription(day: string, id: string): string {
+    return readJson<DescFile>(path.join(this.descDir, `${day}.json`), {})[id] ?? '';
   }
 
   private pruneDescriptions(jobs: Job[]) {

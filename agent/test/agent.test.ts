@@ -7,6 +7,7 @@ import { classifyCompany } from '../src/classify.js';
 import { loadCompanyLists, loadProfile } from '../src/config.js';
 import { detectRegion, isExcludedTitle, normalizeJob, parseApplicants, type DraftJob } from '../src/normalize.js';
 import { detectWorkAuth, heuristicFit, minYears } from '../src/rank/heuristic.js';
+import { pickFlashModel } from '../src/rank/gemini.js';
 import { rankJobs } from '../src/rank/index.js';
 import { llmBatchSchema, type LlmProvider } from '../src/rank/provider.js';
 import { buildActorInput } from '../src/scrape/apify.js';
@@ -136,6 +137,20 @@ describe('LLM ranking', () => {
       if (f.source === 'llm' && detectWorkAuth(d) === 'restricted') expect(f.workAuth).toBe('restricted');
       if (d.region !== 'remote-worldwide') expect(f.workAuth).toBe('n/a');
     }
+  });
+
+  it('picks the newest stable flash model when the configured one is retired', () => {
+    const models = [
+      { name: 'models/gemini-2.0-flash', supportedActions: ['generateContent'] },
+      { name: 'models/gemini-3.8-flash-lite', supportedActions: ['generateContent'] },
+      { name: 'models/gemini-3.8-flash', supportedActions: ['generateContent'] },
+      { name: 'models/gemini-3.8-flash-001', supportedActions: ['generateContent'] },
+      { name: 'models/gemini-4.0-flash-preview', supportedActions: ['generateContent'] },
+      { name: 'models/gemini-3.8-pro', supportedActions: ['generateContent'] },
+      { name: 'models/gemini-embedding-001', supportedActions: ['embedContent'] },
+    ];
+    expect(pickFlashModel(models)).toBe('gemini-3.8-flash');
+    expect(pickFlashModel([{ name: 'models/gemini-3.8-pro' }])).toBeNull();
   });
 
   it('rejects malformed LLM output', () => {

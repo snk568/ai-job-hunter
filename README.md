@@ -57,7 +57,7 @@ Guards: a per-run `maxTotalChargeUsd` of $0.13, and a monthly budget check that 
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Actions → **Daily job hunt** → **Run workflow** to run it once now. After that it runs every day at 7:00 AM IST.
 
-Optional: set a repository variable `GEMINI_MODEL` to change the model (default `gemini-2.5-flash`).
+Optional: set a repository variable `GEMINI_MODEL` to pin a model (default `gemini-3.8-flash`). If the configured model is retired, the agent lists the models your key can use and switches to the newest stable Flash model automatically.
 
 ## Customize
 

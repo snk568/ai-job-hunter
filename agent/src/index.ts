@@ -8,10 +8,12 @@ import { createProvider, rankJobs } from './rank/index.js';
 import { scrapeJobs } from './scrape/apify.js';
 import { buildSearches } from './scrape/searches.js';
 import type { RawJob } from './scrape/types.js';
-import { istDay, Store } from './store.js';
+import { istDay, shiftDay, Store } from './store.js';
 
 interface Args {
   fixture: boolean;
+  /** Skip Apify; only re-rank stored jobs that missed AI scoring. */
+  noScrape: boolean;
   dataDir: string;
 }
 
@@ -19,6 +21,7 @@ function parseArgs(argv: string[]): Args {
   const dataIdx = argv.indexOf('--data-dir');
   return {
     fixture: argv.includes('--fixture'),
+    noScrape: argv.includes('--no-scrape'),
     dataDir: dataIdx >= 0 && argv[dataIdx + 1] ? path.resolve(argv[dataIdx + 1]!) : DATA_DIR,
   };
 }
@@ -39,6 +42,8 @@ async function main() {
     status = 'fixture';
     raw = JSON.parse(readFileSync(path.join(ROOT, 'agent/test/fixtures/apify-sample.json'), 'utf8')) as RawJob[];
     notes.push('Sample data (fixture run): not real postings.');
+  } else if (args.noScrape) {
+    notes.push('Re-rank only run: no new scraping.');
   } else {
     const token = process.env.APIFY_TOKEN;
     if (!token) throw new Error('APIFY_TOKEN is not set. Add it as a repository secret (or in .env for local runs).');
@@ -71,16 +76,36 @@ async function main() {
   const ranked = await rankJobs(fresh, profile, provider);
   notes.push(...ranked.notes);
 
-  const saved = raw.length || status === 'fixture'
+  let saved = raw.length || status === 'fixture'
     ? store.save(existing, fresh, ranked.fits, reseen, day, now.toISOString())
-    : store.saveUnchanged(existing, now.toISOString());
+    : store.saveUnchanged(existing, now.toISOString(), args.noScrape);
+
+  // Catch-up: spend any unused daily LLM quota on recent jobs that only got rule-based scores
+  // (e.g. because the LLM was down on an earlier run). Costs no Apify credit.
+  const spare = agentConfig.llm.maxJobsPerDay - ranked.llmRanked;
+  let caughtUp = 0;
+  if (provider && spare > 0) {
+    const since = shiftDay(day, -2);
+    const pending = saved.jobs
+      .filter((j) => j.fit.source === 'heuristic' && j.lastSeen >= since)
+      .slice(0, spare)
+      .map((j): DraftJob => ({ ...j, description: store.loadDescription(j.descDay, j.id) || j.snippet, matchedKeywords: j.fit.matched }));
+    if (pending.length) {
+      console.log(`[agent] catch-up: re-ranking ${pending.length} stored jobs with ${provider.name}`);
+      const re = await rankJobs(pending, profile, provider);
+      notes.push(...re.notes);
+      saved = store.updateFits(saved, re.fits);
+      caughtUp = re.llmRanked;
+      if (caughtUp) notes.push(`AI re-ranked ${caughtUp} earlier job(s) that had rule-based scores.`);
+    }
+  }
 
   const run: RunInfo = {
     at: now.toISOString(),
     status,
     scraped: raw.length,
     newJobs: fresh.filter((f) => saved.todayIds.includes(f.id)).length,
-    llmRanked: ranked.llmRanked,
+    llmRanked: ranked.llmRanked + caughtUp,
     heuristicRanked: ranked.heuristicRanked,
     llmModel: provider?.name,
     apifyMonthUsageUsd: usage?.monthUsageUsd,
@@ -88,7 +113,7 @@ async function main() {
     notes,
   };
   store.appendRun(run);
-  console.log(`[agent] done: status=${status} stored=${saved.jobs.length} today=${saved.todayIds.length} llm=${ranked.llmRanked}`);
+  console.log(`[agent] done: status=${status} stored=${saved.jobs.length} today=${saved.todayIds.length} llm=${run.llmRanked}`);
   for (const n of notes) console.log(`[agent] note: ${n}`);
   // A failed scrape still writes a run record (so the dashboard shows it) but fails the workflow so GitHub emails you.
   if (status === 'scrape-failed') process.exitCode = 1;
