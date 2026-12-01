@@ -71,8 +71,13 @@ export async function rankJobs(jobs: DraftJob[], profile: Profile, provider: Llm
   let llmRanked = 0;
   let consecutiveFailures = 0;
   let lastError = '';
+  const started = Date.now();
   for (let i = 0; i < candidates.length; i += agentConfig.llm.batchSize) {
     if (consecutiveFailures >= 2) break; // don't burn time on a provider that is down
+    if (Date.now() - started > agentConfig.llm.maxMinutes * 60_000) {
+      lastError ||= `time limit of ${agentConfig.llm.maxMinutes} min reached`;
+      break;
+    }
     const batch = candidates.slice(i, i + agentConfig.llm.batchSize);
     try {
       const results = await provider.rankBatch(profile, batch);

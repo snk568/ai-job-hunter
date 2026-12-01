@@ -27,6 +27,10 @@ export const agentConfig = {
     /** Only the top N new jobs (by keyword score) go to the LLM each day; the rest use the heuristic. */
     maxJobsPerDay: 60,
     batchSize: 10,
+    /** Give up on the LLM for this run after this long (e.g. provider overloaded); retried next run. */
+    maxMinutes: 4,
+    /** How many different models to try when one is unavailable or overloaded. */
+    maxModels: 3,
     descriptionChars: 1500,
   },
   /** Jobs below this heuristic score are not stored (keeps the dashboard focused and small). */

@@ -57,7 +57,7 @@ export class GeminiProvider implements LlmProvider {
       this.fallbacks = rankFlashModels(models);
     }
     const next = this.fallbacks.find((m) => !this.tried.has(m));
-    if (!next || this.tried.size >= 4) return false;
+    if (!next || this.tried.size >= agentConfig.llm.maxModels) return false;
     console.warn(`[gemini] "${this.model}" ${reason}; switching to "${next}". Set the GEMINI_MODEL repo variable to pin a model.`);
     this.tried.add(next);
     this.model = next;
@@ -89,7 +89,7 @@ export class GeminiProvider implements LlmProvider {
           lastErr = err;
           if (isModelUnavailable(err)) break;
           console.warn(`[gemini] ${this.model} attempt ${attempt} failed: ${msg(err).slice(0, 200)}`);
-          if (attempt < 3) await sleep((isOverloaded(err) ? 5000 : 2000) * attempt * attempt);
+          if (attempt < 3) await sleep((isOverloaded(err) ? 4000 : 2000) * attempt);
         }
       }
       const reason = isModelUnavailable(lastErr) ? 'is unavailable for this key' : isOverloaded(lastErr) ? 'is overloaded' : null;
