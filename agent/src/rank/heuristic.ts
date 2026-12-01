@@ -5,12 +5,21 @@ import type { DraftJob } from '../normalize.js';
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const hasTerm = (text: string, term: string) => new RegExp(`(^|[^a-z0-9])${escape(term.toLowerCase())}([^a-z0-9]|$)`).test(text);
 
-/** Smallest number of years a posting asks for, e.g. "3+, 2-5" -> 2. */
+/**
+ * Main experience requirement: the largest lower bound among the mentions, e.g. "6+, 2+" -> 6
+ * (the "2+" is usually a single skill like "2+ yrs of React"). Conservative on purpose.
+ */
 export function minYears(yearsRequired: string | undefined): number | undefined {
   if (!yearsRequired) return undefined;
-  const nums = [...yearsRequired.matchAll(/(\d+(?:\.\d+)?)/g)].map((m) => Number(m[1])).filter((n) => n < 30);
-  return nums.length ? Math.min(...nums) : undefined;
+  const lows = yearsRequired
+    .split(',')
+    .map((part) => Number(part.match(/(\d+(?:\.\d+)?)/)?.[1]))
+    .filter((n) => Number.isFinite(n) && n < 30);
+  return lows.length ? Math.max(...lows) : undefined;
 }
+
+/** Rules alone never claim a near-perfect fit; only the LLM can score above this. */
+export const HEURISTIC_MAX = 85;
 
 const RESTRICTED_PATTERNS = [
   /\b(must|should) (be )?(based|located|reside|residing) in (the )?(us|usa|united states|uk|canada|europe|eu|australia|germany)\b/,
@@ -63,6 +72,10 @@ export function heuristicFit(job: DraftJob, profile: Profile): Fit {
   }
 
   if (/associate|mid-senior/i.test(job.seniority ?? '')) score += 5;
+  if (/\b(senior|sr\.?)\b/i.test(job.title) && profile.experienceYears < 4) {
+    score -= 10;
+    watch.push('"Senior" title — usually expects 5+ years');
+  }
 
   const matched = job.matchedKeywords.length
     ? job.matchedKeywords
@@ -78,7 +91,7 @@ export function heuristicFit(job: DraftJob, profile: Profile): Fit {
   if (job.companyType === 'staffing') watch.push('posted by a staffing agency');
   if (job.description.length < 400) watch.push('thin job description');
 
-  const finalScore = Math.max(0, Math.min(100, Math.round(score)));
+  const finalScore = Math.max(0, Math.min(HEURISTIC_MAX, Math.round(score)));
   return {
     score: finalScore,
     matched,

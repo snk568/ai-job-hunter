@@ -16,6 +16,18 @@ export function createProvider(): LlmProvider | null {
   }
 }
 
+/** Turn a raw API error (often a JSON blob) into a short human sentence for the dashboard banner. */
+export function friendlyError(err: unknown): string {
+  const text = String((err as Error)?.message ?? err);
+  const code = text.match(/"code":\s*(\d{3})/)?.[1];
+  if (code === '503' || /high demand|overloaded/i.test(text)) return 'the AI model was overloaded';
+  if (code === '429' || /RESOURCE_EXHAUSTED|quota/i.test(text)) return 'the AI quota or rate limit was hit';
+  if (code === '404') return 'the AI model is not available for this key';
+  if (code === '401' || code === '403' || /API key/i.test(text)) return 'the AI API key was rejected';
+  const inner = text.match(/"message":\s*"([^"]{1,120})/)?.[1];
+  return inner ?? text.slice(0, 120);
+}
+
 export interface RankResult {
   fits: Map<string, Fit>;
   llmRanked: number;
@@ -58,11 +70,9 @@ export async function rankJobs(jobs: DraftJob[], profile: Profile, provider: Llm
 
   let llmRanked = 0;
   let consecutiveFailures = 0;
+  let lastError = '';
   for (let i = 0; i < candidates.length; i += agentConfig.llm.batchSize) {
-    if (consecutiveFailures >= 2) {
-      notes.push(`Stopped calling the LLM after ${consecutiveFailures} failed batches; remaining jobs keep rule-based scores and will be retried next run.`);
-      break;
-    }
+    if (consecutiveFailures >= 2) break; // don't burn time on a provider that is down
     const batch = candidates.slice(i, i + agentConfig.llm.batchSize);
     try {
       const results = await provider.rankBatch(profile, batch);
@@ -75,8 +85,12 @@ export async function rankJobs(jobs: DraftJob[], profile: Profile, provider: Llm
       consecutiveFailures = 0;
     } catch (err) {
       consecutiveFailures++;
-      notes.push(`LLM batch ${i / agentConfig.llm.batchSize + 1} failed, kept heuristic scores: ${(err as Error).message.slice(0, 160)}`);
+      lastError = friendlyError(err);
+      console.warn(`[rank] LLM batch ${i / agentConfig.llm.batchSize + 1} failed: ${(err as Error).message.slice(0, 300)}`);
     }
+  }
+  if (lastError && llmRanked < candidates.length) {
+    notes.push(`AI scoring was unavailable for some jobs (${lastError}); they show rule-based scores and will be retried on the next run.`);
   }
   return { fits, llmRanked, heuristicRanked: jobs.length - llmRanked, notes };
 }

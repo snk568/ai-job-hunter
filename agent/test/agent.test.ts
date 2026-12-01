@@ -1,3 +1,4 @@
+import type { WorkMode } from '../../shared/types.js';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -53,12 +54,15 @@ describe('normalize', () => {
   });
 
   it('maps locations to regions', () => {
-    const r = (location: string, mode: 'remote' | 'hybrid' = 'hybrid') => detectRegion({ location }, mode, profile);
+    const r = (location: string, mode: WorkMode = 'hybrid') => detectRegion({ location }, mode, profile);
     expect(r('Bangalore Urban, Karnataka, India')).toBe('bengaluru');
     expect(r('Cochin, Kerala')).toBe('kochi');
     expect(r('India (Remote)', 'remote')).toBe('remote-india');
     expect(r('United States (Remote)', 'remote')).toBe('remote-worldwide');
-    expect(r('Pune, Maharashtra, India')).toBe('other');
+    // Not a target city and no work mode in the text => came from a remote-only search.
+    expect(r('Pune, Maharashtra, India', 'unknown')).toBe('remote-india');
+    expect(r('Indianapolis, IN', 'unknown')).toBe('remote-worldwide');
+    expect(r('London Area, United Kingdom')).toBe('other'); // explicitly hybrid elsewhere
   });
 
   it('parses applicant counts', () => {
@@ -87,7 +91,8 @@ describe('classify', () => {
 describe('heuristic ranking', () => {
   it('parses minimum years', () => {
     expect(minYears('2-4')).toBe(2);
-    expect(minYears('5+, 3')).toBe(3);
+    expect(minYears('6+, 2+')).toBe(6);
+    expect(minYears('2-4')).toBe(2);
     expect(minYears(undefined)).toBeUndefined();
   });
 

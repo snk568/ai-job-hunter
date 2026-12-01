@@ -29,13 +29,18 @@ export function detectWorkMode(raw: RawJob): WorkMode {
 export function detectRegion(raw: RawJob, workMode: WorkMode, profile: Profile): string {
   const loc = (raw.location ?? '').toLowerCase();
   const city = profile.locations.find((l) => l.match.some((m) => loc.includes(m)));
+  const inIndia = /\bindia\b/.test(loc) || !!city; // \b so "Indiana"/"Indianapolis" don't count
   if (city && workMode !== 'remote') return city.key;
-  if (workMode === 'remote' || /\bremote\b/.test(loc)) {
-    return loc.includes('india') || city ? 'remote-india' : 'remote-worldwide';
-  }
-  if (city) return city.key;
+  if (workMode === 'remote' || /\bremote\b/.test(loc)) return inIndia ? 'remote-india' : 'remote-worldwide';
+  // City searches are geo-limited to the five target cities, so a job anywhere else can only have come
+  // from a remote-only (f_WT=2) search, even when LinkedIn shows a city instead of "Remote".
+  if (workMode === 'unknown') return inIndia ? 'remote-india' : 'remote-worldwide';
   return 'other';
 }
+
+/** Jobs found only through the remote-only searches are remote even if the text doesn't say so. */
+export const impliedWorkMode = (region: string, mode: WorkMode): WorkMode =>
+  mode === 'unknown' && region.startsWith('remote-') ? 'remote' : mode;
 
 export function parseApplicants(text: string | null | undefined): number | undefined {
   if (!text) return undefined;
@@ -77,7 +82,9 @@ export function normalizeJob(raw: RawJob, profile: Profile, lists: CompanyLists,
   if (!id || !title || !company || !jobUrl) return null;
 
   const description = clean(raw.jobDescription).slice(0, agentConfig.descriptionStoreChars);
-  const workMode = detectWorkMode(raw);
+  const textMode = detectWorkMode(raw);
+  const region = detectRegion(raw, textMode, profile);
+  const workMode = impliedWorkMode(region, textMode);
   const applicantsText = clean(raw.applicationsCount) || undefined;
   const years = raw.yearsOfExperience?.map((y) => y.years).filter(Boolean);
 
@@ -91,7 +98,7 @@ export function normalizeJob(raw: RawJob, profile: Profile, lists: CompanyLists,
     companyIndustry: raw.companyIndustry ?? undefined,
     companySize: raw.companyEmployeeCountRange ?? undefined,
     location: clean(raw.location) || 'Not specified',
-    region: detectRegion(raw, workMode, profile),
+    region,
     workMode,
     seniority: raw.experienceLevel ?? undefined,
     contractType: raw.contractType ?? undefined,

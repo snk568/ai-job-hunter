@@ -8,7 +8,7 @@ export const REGION_LABELS: Record<string, string> = {
   coimbatore: 'Coimbatore',
   'remote-india': 'Remote · India',
   'remote-worldwide': 'Remote · Worldwide',
-  other: 'Other',
+  other: 'Other (on-site/hybrid elsewhere)',
 };
 
 export const COMPANY_TYPE: Record<CompanyType, { label: string; tone: string }> = {

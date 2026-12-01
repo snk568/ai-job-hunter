@@ -1,9 +1,11 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
-import type { RunInfo, RunStatus } from '../../shared/types.js';
+import type { JobsFile, RunInfo, RunStatus } from '../../shared/types.js';
 import { getApifyUsage, canScrape, type ApifyUsage } from './budget.js';
 import { agentConfig, DATA_DIR, loadCompanyLists, loadProfile, ROOT } from './config.js';
-import { isExcludedTitle, normalizeJob, type DraftJob } from './normalize.js';
+import { detectRegion, impliedWorkMode, isExcludedTitle, normalizeJob, type DraftJob } from './normalize.js';
+import { heuristicFit } from './rank/heuristic.js';
+import type { Profile } from './config.js';
 import { createProvider, rankJobs } from './rank/index.js';
 import { scrapeJobs } from './scrape/apify.js';
 import { buildSearches } from './scrape/searches.js';
@@ -24,6 +26,18 @@ function parseArgs(argv: string[]): Args {
     noScrape: argv.includes('--no-scrape'),
     dataDir: dataIdx >= 0 && argv[dataIdx + 1] ? path.resolve(argv[dataIdx + 1]!) : DATA_DIR,
   };
+}
+
+function refreshStored(file: JobsFile, profile: Profile, store: Store): JobsFile {
+  const jobs = file.jobs.map((j) => {
+    const region = detectRegion({ location: j.location, jobTitle: j.title }, j.workMode, profile);
+    const workMode = impliedWorkMode(region, j.workMode);
+    const moved = { ...j, region, workMode };
+    if (j.fit.source !== 'heuristic') return moved;
+    const draft: DraftJob = { ...moved, description: store.loadDescription(j.descDay, j.id) || j.snippet, matchedKeywords: j.fit.matched };
+    return { ...moved, fit: heuristicFit(draft, profile) };
+  });
+  return { ...file, jobs: jobs.sort((a, b) => b.fit.score - a.fit.score) };
 }
 
 async function main() {
@@ -68,7 +82,8 @@ async function main() {
     .filter((d): d is DraftJob => d !== null)
     .filter((d) => !isExcludedTitle(d.title, profile.titleExcludeTerms));
 
-  const existing = store.loadJobs();
+  // Re-apply the current location and rule-scoring logic to stored jobs, so fixes reach old data too.
+  const existing = refreshStored(store.loadJobs(), profile, store);
   const { fresh, reseen } = store.splitNew(drafts, existing);
   console.log(`[agent] scraped=${raw.length} usable=${drafts.length} new=${fresh.length} seen-before=${reseen.length}`);
 
@@ -107,7 +122,7 @@ async function main() {
     newJobs: fresh.filter((f) => saved.todayIds.includes(f.id)).length,
     llmRanked: ranked.llmRanked + caughtUp,
     heuristicRanked: ranked.heuristicRanked,
-    llmModel: provider?.name,
+    llmModel: ranked.llmRanked + caughtUp > 0 ? provider?.name : undefined,
     apifyMonthUsageUsd: usage?.monthUsageUsd,
     apifyMonthLimitUsd: usage?.monthLimitUsd,
     notes,
