@@ -7,7 +7,7 @@ import { classifyCompany } from '../src/classify.js';
 import { loadCompanyLists, loadProfile } from '../src/config.js';
 import { detectRegion, isExcludedTitle, normalizeJob, parseApplicants, type DraftJob } from '../src/normalize.js';
 import { detectWorkAuth, heuristicFit, minYears } from '../src/rank/heuristic.js';
-import { pickFlashModel } from '../src/rank/gemini.js';
+import { pickFlashModel, rankFlashModels } from '../src/rank/gemini.js';
 import { rankJobs } from '../src/rank/index.js';
 import { llmBatchSchema, type LlmProvider } from '../src/rank/provider.js';
 import { buildActorInput } from '../src/scrape/apify.js';
@@ -151,6 +151,8 @@ describe('LLM ranking', () => {
     ];
     expect(pickFlashModel(models)).toBe('gemini-3.8-flash');
     expect(pickFlashModel([{ name: 'models/gemini-3.8-pro' }])).toBeNull();
+    // Fallback order when a model is busy: full Flash models first, then Lite.
+    expect(rankFlashModels(models)).toEqual(['gemini-3.8-flash', 'gemini-3.8-flash-001', 'gemini-2.0-flash', 'gemini-3.8-flash-lite']);
   });
 
   it('rejects malformed LLM output', () => {
