@@ -1,0 +1,82 @@
+{
+  "$comment": "Skills-only profile. No contact details. Edit freely: the agent reads this every run.",
+  "headline": "Software Engineer — Backend, Full-stack & Applied AI",
+  "experienceYears": 2.25,
+  "summary": "Software engineer with 2+ years building full-stack apps, backend services (Node.js, NestJS, Python/FastAPI) and LLM-powered features (OpenAI, Gemini, RAG, vector databases). Works with React/Next.js frontends, MongoDB/MySQL/Redis, RabbitMQ and WebSockets, and deploys on GCP/AWS with Docker.",
+  "targetTitles": [
+    "Software Engineer",
+    "Backend Engineer",
+    "Full Stack Engineer",
+    "Software Development Engineer",
+    "AI Engineer",
+    "Node.js Developer"
+  ],
+  "titleIncludeTerms": [
+    "engineer",
+    "developer",
+    "sde",
+    "programmer",
+    "full stack",
+    "fullstack",
+    "backend",
+    "back end",
+    "ai",
+    "ml",
+    "genai",
+    "llm"
+  ],
+  "titleExcludeTerms": [
+    "staff",
+    "principal",
+    "lead",
+    "manager",
+    "director",
+    "head",
+    "intern",
+    "internship",
+    "architect",
+    "vp",
+    "qa",
+    "test",
+    "sdet",
+    "support",
+    "sales",
+    "embedded",
+    "hardware",
+    "mechanical",
+    "civil",
+    "electrical"
+  ],
+  "skills": [
+    { "keyword": "Node.js", "aliases": ["Node", "NodeJS", "Node JS"] },
+    { "keyword": "TypeScript", "aliases": ["TS"] },
+    { "keyword": "JavaScript", "aliases": ["JS", "ES6"] },
+    { "keyword": "Python", "aliases": ["FastAPI", "Django", "Flask"] },
+    { "keyword": "React", "aliases": ["ReactJS", "React.js"] },
+    { "keyword": "Next.js", "aliases": ["NextJS", "Next"] },
+    { "keyword": "NestJS", "aliases": ["Nest.js", "Express", "Express.js"] },
+    { "keyword": "MongoDB", "aliases": ["Mongo", "NoSQL"] },
+    { "keyword": "SQL", "aliases": ["MySQL", "PostgreSQL", "Postgres"] },
+    { "keyword": "Redis", "aliases": ["caching", "cache"] },
+    { "keyword": "LLM", "aliases": ["GenAI", "Generative AI", "OpenAI", "Gemini", "RAG", "LangChain", "prompt engineering"] },
+    { "keyword": "Vector database", "aliases": ["vector DB", "Pinecone", "pgvector", "embeddings", "Weaviate", "Qdrant"] },
+    { "keyword": "Docker", "aliases": ["containers", "Kubernetes", "K8s"] },
+    { "keyword": "Cloud", "aliases": ["GCP", "Google Cloud", "AWS", "S3", "CloudFront"] },
+    { "keyword": "Message queue", "aliases": ["RabbitMQ", "Kafka", "SQS", "Pub/Sub"] },
+    { "keyword": "WebSockets", "aliases": ["Socket.IO", "real-time", "realtime"] },
+    { "keyword": "REST API", "aliases": ["REST", "RESTful", "GraphQL", "microservices"] }
+  ],
+  "stretchSkills": ["Java", "Go", "Golang", "Kubernetes", "System Design", "Spring Boot", "AWS Lambda"],
+  "locations": [
+    { "key": "bengaluru", "label": "Bengaluru", "query": "Bengaluru, Karnataka, India", "match": ["bengaluru", "bangalore"] },
+    { "key": "hyderabad", "label": "Hyderabad", "query": "Hyderabad, Telangana, India", "match": ["hyderabad", "secunderabad"] },
+    { "key": "chennai", "label": "Chennai", "query": "Chennai, Tamil Nadu, India", "match": ["chennai"] },
+    { "key": "kochi", "label": "Kochi", "query": "Kochi, Kerala, India", "match": ["kochi", "cochin", "ernakulam", "kakkanad"] },
+    { "key": "coimbatore", "label": "Coimbatore", "query": "Coimbatore, Tamil Nadu, India", "match": ["coimbatore"] }
+  ],
+  "remote": [
+    { "key": "remote-india", "label": "Remote · India", "query": "India" },
+    { "key": "remote-worldwide", "label": "Remote · Worldwide", "query": "Worldwide" }
+  ],
+  "seniority": ["associate", "mid-senior"]
+}

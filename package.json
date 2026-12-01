@@ -1,0 +1,22 @@
+{
+  "name": "ai-job-hunter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Daily AI agent that scrapes LinkedIn jobs via Apify, ranks them against my skills with Gemini, and publishes a dashboard to GitHub Pages.",
+  "type": "module",
+  "workspaces": [
+    "agent",
+    "web"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "agent": "npm run start -w agent --",
+    "agent:fixture": "npm run start -w agent -- --fixture",
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "test": "npm run test -w agent",
+    "typecheck": "npm run typecheck -w agent && npm run typecheck -w web"
+  }
+}

@@ -1,0 +1,82 @@
+name: Daily job hunt
+
+on:
+  schedule:
+    # 01:30 UTC = 07:00 IST. GitHub may start scheduled runs a few minutes late.
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+    inputs:
+      skip_scrape:
+        description: 'Only rebuild and redeploy the dashboard (no Apify or Gemini calls)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['web/**', 'shared/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-job-hunt
+  cancel-in-progress: false
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run agent (scrape, rank, store)
+        id: agent
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.skip_scrape)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: npm run agent
+
+      - name: Commit data
+        # Runs even if the scrape failed, so the run record (and the error banner) reaches the dashboard.
+        if: always() && steps.agent.outcome != 'skipped'
+        run: |
+          git config user.name "job-hunter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "data: daily update $(TZ=Asia/Kolkata date +%F)"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Build dashboard
+        if: always() && steps.agent.outcome != 'cancelled'
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: always() && steps.agent.outcome != 'cancelled'
+        with:
+          path: web/dist
+
+  deploy:
+    needs: hunt
+    if: always() && needs.hunt.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

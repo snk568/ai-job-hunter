@@ -1,0 +1,716 @@
+[
+ {
+  "jobId": "4100000000",
+  "jobTitle": "Backend Engineer (Node.js)",
+  "location": "Bengaluru, Karnataka, India",
+  "salaryInfo": [
+   "₹18,00,000.00",
+   "₹28,00,000.00"
+  ],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Backend Engineer (Node.js)",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100000000",
+  "companyName": "Lumora Labs",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "201-500 employees",
+  "jobDescription": "About Lumora Labs: SAMPLE POSTING for local testing only. We are hiring a Backend Engineer (Node.js) to build scalable services. Requirements: 2-4 years of experience with Node.js, NestJS, TypeScript, MongoDB, Redis, RabbitMQ, Docker, AWS. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "Over 100 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "2-4",
+    "context": "2-4 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100000000",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100007919",
+  "jobTitle": "Software Development Engineer II",
+  "location": "India (Remote)",
+  "salaryInfo": [],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Software Development Engineer II",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100007919",
+  "companyName": "Quillbyte",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Technology, Information and Internet",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About Quillbyte: SAMPLE POSTING for local testing only. We are hiring a Software Development Engineer II to build scalable services. Requirements: 4+ years of experience with Java, Spring Boot, Kafka, system design, AWS, microservices. You will design APIs, ship features end to end and work closely with product. Fully remote, work from anywhere including India. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "17 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "4+",
+    "context": "4+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100007919",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100015838",
+  "jobTitle": "Node.js Developer",
+  "location": "Chennai, Tamil Nadu, India",
+  "salaryInfo": [],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Node.js Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100015838",
+  "companyName": "Arcvale Systems",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "1,001-5,000 employees",
+  "jobDescription": "About Arcvale Systems: SAMPLE POSTING for local testing only. We are hiring a Node.js Developer to build scalable services. Requirements: 2-3 years of experience with Node.js, Express, MongoDB, Socket.IO, WebSockets, REST. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "30 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "2-3",
+    "context": "2-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100015838",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100023757",
+  "jobTitle": "Software Engineer - GenAI",
+  "location": "Remote",
+  "salaryInfo": [],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Software Engineer - GenAI",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100023757",
+  "companyName": "Northwind Outsourcing",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Outsourcing and Offshoring Consulting",
+  "companyEmployeeCountRange": "10,001+ employees",
+  "jobDescription": "About Northwind Outsourcing: SAMPLE POSTING for local testing only. We are hiring a Software Engineer - GenAI to build scalable services. Requirements: 2-5 years of experience with Python, FastAPI, LLM, RAG, LangChain, vector databases, OpenAI, GCP. You will design APIs, ship features end to end and work closely with product. Fully remote, work from anywhere including India. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "43 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2-5",
+    "context": "2-5 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100023757",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100031676",
+  "jobTitle": "Senior Frontend Engineer",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "salaryInfo": [
+   "₹18,00,000.00",
+   "₹28,00,000.00"
+  ],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Senior Frontend Engineer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100031676",
+  "companyName": "TalentBridge Partners",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Staffing and Recruiting",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About TalentBridge Partners: SAMPLE POSTING for local testing only. We are hiring a Senior Frontend Engineer to build scalable services. Requirements: 5+ years of experience with React, TypeScript, design systems, accessibility. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "56 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "5+",
+    "context": "5+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100031676",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100039595",
+  "jobTitle": "Full Stack Developer",
+  "location": "Hyderabad, Telangana, India",
+  "salaryInfo": [],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Full Stack Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100039595",
+  "companyName": "Pixelforge AI",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "11-50 employees",
+  "jobDescription": "About Pixelforge AI: SAMPLE POSTING for local testing only. We are hiring a Full Stack Developer to build scalable services. Requirements: 2+ years of experience with React, Next.js, Node.js, TypeScript, PostgreSQL, REST APIs. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "Over 100 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2+",
+    "context": "2+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100039595",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100047514",
+  "jobTitle": "AI Engineer",
+  "location": "United States (Remote)",
+  "salaryInfo": [],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "AI Engineer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100047514",
+  "companyName": "Kestrel Pay",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Financial Services",
+  "companyEmployeeCountRange": "501-1,000 employees",
+  "jobDescription": "About Kestrel Pay: SAMPLE POSTING for local testing only. We are hiring a AI Engineer to build scalable services. Requirements: 1-3 years of experience with Python, LLMs, embeddings, Pinecone, prompt engineering, evaluation, Docker. You will design APIs, ship features end to end and work closely with product. This is a remote role; candidates must be located in the United States and authorized to work in the US. We cannot sponsor visas. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "82 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "1-3",
+    "context": "1-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100047514",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100055433",
+  "jobTitle": "Backend Engineer (Node.js)",
+  "location": "Kochi, Kerala, India",
+  "salaryInfo": [],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Backend Engineer (Node.js)",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100055433",
+  "companyName": "Orbitline Health",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Hospitals and Health Care",
+  "companyEmployeeCountRange": "201-500 employees",
+  "jobDescription": "About Orbitline Health: SAMPLE POSTING for local testing only. We are hiring a Backend Engineer (Node.js) to build scalable services. Requirements: 2-4 years of experience with Node.js, NestJS, TypeScript, MongoDB, Redis, RabbitMQ, Docker, AWS. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "5 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2-4",
+    "context": "2-4 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100055433",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100063352",
+  "jobTitle": "Software Development Engineer II",
+  "location": "Bengaluru, Karnataka, India",
+  "salaryInfo": [
+   "₹18,00,000.00",
+   "₹28,00,000.00"
+  ],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Software Development Engineer II",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100063352",
+  "companyName": "Remotely Global Inc",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About Remotely Global Inc: SAMPLE POSTING for local testing only. We are hiring a Software Development Engineer II to build scalable services. Requirements: 4+ years of experience with Java, Spring Boot, Kafka, system design, AWS, microservices. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "18 applicants",
+  "contractType": "Contract",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "4+",
+    "context": "4+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100063352",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100071271",
+  "jobTitle": "Node.js Developer",
+  "location": "India (Remote)",
+  "salaryInfo": [],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Node.js Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100071271",
+  "companyName": "Cobalt Commerce",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Retail",
+  "companyEmployeeCountRange": "1,001-5,000 employees",
+  "jobDescription": "About Cobalt Commerce: SAMPLE POSTING for local testing only. We are hiring a Node.js Developer to build scalable services. Requirements: 2-3 years of experience with Node.js, Express, MongoDB, Socket.IO, WebSockets, REST. You will design APIs, ship features end to end and work closely with product. Fully remote, work from anywhere including India. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "31 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2-3",
+    "context": "2-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100071271",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100079190",
+  "jobTitle": "Software Engineer - GenAI",
+  "location": "Chennai, Tamil Nadu, India",
+  "salaryInfo": [],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Software Engineer - GenAI",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100079190",
+  "companyName": "Lumora Labs",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "201-500 employees",
+  "jobDescription": "About Lumora Labs: SAMPLE POSTING for local testing only. We are hiring a Software Engineer - GenAI to build scalable services. Requirements: 2-5 years of experience with Python, FastAPI, LLM, RAG, LangChain, vector databases, OpenAI, GCP. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "Over 100 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "2-5",
+    "context": "2-5 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100079190",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100087109",
+  "jobTitle": "Senior Frontend Engineer",
+  "location": "Remote",
+  "salaryInfo": [],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Senior Frontend Engineer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100087109",
+  "companyName": "Quillbyte",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Technology, Information and Internet",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About Quillbyte: SAMPLE POSTING for local testing only. We are hiring a Senior Frontend Engineer to build scalable services. Requirements: 5+ years of experience with React, TypeScript, design systems, accessibility. You will design APIs, ship features end to end and work closely with product. Fully remote, work from anywhere including India. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "57 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "5+",
+    "context": "5+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100087109",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100095028",
+  "jobTitle": "Full Stack Developer",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "salaryInfo": [
+   "₹18,00,000.00",
+   "₹28,00,000.00"
+  ],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Full Stack Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100095028",
+  "companyName": "Arcvale Systems",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "1,001-5,000 employees",
+  "jobDescription": "About Arcvale Systems: SAMPLE POSTING for local testing only. We are hiring a Full Stack Developer to build scalable services. Requirements: 2+ years of experience with React, Next.js, Node.js, TypeScript, PostgreSQL, REST APIs. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "70 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "2+",
+    "context": "2+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100095028",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100102947",
+  "jobTitle": "AI Engineer",
+  "location": "Hyderabad, Telangana, India",
+  "salaryInfo": [],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "AI Engineer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100102947",
+  "companyName": "Northwind Outsourcing",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Outsourcing and Offshoring Consulting",
+  "companyEmployeeCountRange": "10,001+ employees",
+  "jobDescription": "About Northwind Outsourcing: SAMPLE POSTING for local testing only. We are hiring a AI Engineer to build scalable services. Requirements: 1-3 years of experience with Python, LLMs, embeddings, Pinecone, prompt engineering, evaluation, Docker. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "83 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "1-3",
+    "context": "1-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100102947",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100110866",
+  "jobTitle": "Backend Engineer (Node.js)",
+  "location": "United States (Remote)",
+  "salaryInfo": [],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Backend Engineer (Node.js)",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100110866",
+  "companyName": "TalentBridge Partners",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Staffing and Recruiting",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About TalentBridge Partners: SAMPLE POSTING for local testing only. We are hiring a Backend Engineer (Node.js) to build scalable services. Requirements: 2-4 years of experience with Node.js, NestJS, TypeScript, MongoDB, Redis, RabbitMQ, Docker, AWS. You will design APIs, ship features end to end and work closely with product. This is a remote role; candidates must be located in the United States and authorized to work in the US. We cannot sponsor visas. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "6 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "2-4",
+    "context": "2-4 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100110866",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100118785",
+  "jobTitle": "Software Development Engineer II",
+  "location": "Kochi, Kerala, India",
+  "salaryInfo": [],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Software Development Engineer II",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100118785",
+  "companyName": "Pixelforge AI",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "11-50 employees",
+  "jobDescription": "About Pixelforge AI: SAMPLE POSTING for local testing only. We are hiring a Software Development Engineer II to build scalable services. Requirements: 4+ years of experience with Java, Spring Boot, Kafka, system design, AWS, microservices. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "Over 100 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "4+",
+    "context": "4+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100118785",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100126704",
+  "jobTitle": "Node.js Developer",
+  "location": "Bengaluru, Karnataka, India",
+  "salaryInfo": [
+   "₹18,00,000.00",
+   "₹28,00,000.00"
+  ],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Node.js Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100126704",
+  "companyName": "Kestrel Pay",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Financial Services",
+  "companyEmployeeCountRange": "501-1,000 employees",
+  "jobDescription": "About Kestrel Pay: SAMPLE POSTING for local testing only. We are hiring a Node.js Developer to build scalable services. Requirements: 2-3 years of experience with Node.js, Express, MongoDB, Socket.IO, WebSockets, REST. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "32 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "2-3",
+    "context": "2-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100126704",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100134623",
+  "jobTitle": "Software Engineer - GenAI",
+  "location": "India (Remote)",
+  "salaryInfo": [],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Software Engineer - GenAI",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100134623",
+  "companyName": "Orbitline Health",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Hospitals and Health Care",
+  "companyEmployeeCountRange": "201-500 employees",
+  "jobDescription": "About Orbitline Health: SAMPLE POSTING for local testing only. We are hiring a Software Engineer - GenAI to build scalable services. Requirements: 2-5 years of experience with Python, FastAPI, LLM, RAG, LangChain, vector databases, OpenAI, GCP. You will design APIs, ship features end to end and work closely with product. Fully remote, work from anywhere including India. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "45 applicants",
+  "contractType": "Contract",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2-5",
+    "context": "2-5 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100134623",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100142542",
+  "jobTitle": "Senior Frontend Engineer",
+  "location": "Chennai, Tamil Nadu, India",
+  "salaryInfo": [],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Senior Frontend Engineer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100142542",
+  "companyName": "Remotely Global Inc",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About Remotely Global Inc: SAMPLE POSTING for local testing only. We are hiring a Senior Frontend Engineer to build scalable services. Requirements: 5+ years of experience with React, TypeScript, design systems, accessibility. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "58 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "5+",
+    "context": "5+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100142542",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100150461",
+  "jobTitle": "Full Stack Developer",
+  "location": "Remote",
+  "salaryInfo": [],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Full Stack Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100150461",
+  "companyName": "Cobalt Commerce",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Retail",
+  "companyEmployeeCountRange": "1,001-5,000 employees",
+  "jobDescription": "About Cobalt Commerce: SAMPLE POSTING for local testing only. We are hiring a Full Stack Developer to build scalable services. Requirements: 2+ years of experience with React, Next.js, Node.js, TypeScript, PostgreSQL, REST APIs. You will design APIs, ship features end to end and work closely with product. Fully remote, work from anywhere including India. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "71 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2+",
+    "context": "2+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100150461",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100158380",
+  "jobTitle": "AI Engineer",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "salaryInfo": [
+   "₹18,00,000.00",
+   "₹28,00,000.00"
+  ],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "AI Engineer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100158380",
+  "companyName": "Lumora Labs",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "201-500 employees",
+  "jobDescription": "About Lumora Labs: SAMPLE POSTING for local testing only. We are hiring a AI Engineer to build scalable services. Requirements: 1-3 years of experience with Python, LLMs, embeddings, Pinecone, prompt engineering, evaluation, Docker. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "Over 100 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "1-3",
+    "context": "1-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100158380",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100166299",
+  "jobTitle": "Backend Engineer (Node.js)",
+  "location": "Hyderabad, Telangana, India",
+  "salaryInfo": [],
+  "postedTime": "1 days ago",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "searchString": "Backend Engineer (Node.js)",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100166299",
+  "companyName": "Quillbyte",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Technology, Information and Internet",
+  "companyEmployeeCountRange": "51-200 employees",
+  "jobDescription": "About Quillbyte: SAMPLE POSTING for local testing only. We are hiring a Backend Engineer (Node.js) to build scalable services. Requirements: 2-4 years of experience with Node.js, NestJS, TypeScript, MongoDB, Redis, RabbitMQ, Docker, AWS. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "7 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2-4",
+    "context": "2-4 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100166299",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100174218",
+  "jobTitle": "Software Development Engineer II",
+  "location": "United States (Remote)",
+  "salaryInfo": [],
+  "postedTime": "2 days ago",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "searchString": "Software Development Engineer II",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100174218",
+  "companyName": "Arcvale Systems",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Software Development",
+  "companyEmployeeCountRange": "1,001-5,000 employees",
+  "jobDescription": "About Arcvale Systems: SAMPLE POSTING for local testing only. We are hiring a Software Development Engineer II to build scalable services. Requirements: 4+ years of experience with Java, Spring Boot, Kafka, system design, AWS, microservices. You will design APIs, ship features end to end and work closely with product. This is a remote role; candidates must be located in the United States and authorized to work in the US. We cannot sponsor visas. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "20 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Mid-Senior level",
+  "yearsOfExperience": [
+   {
+    "years": "4+",
+    "context": "4+ years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://careers.example.com/jobs/4100174218",
+  "applyType": "EXTERNAL",
+  "dynamicFilterMatch": true
+ },
+ {
+  "jobId": "4100182137",
+  "jobTitle": "Node.js Developer",
+  "location": "Kochi, Kerala, India",
+  "salaryInfo": [],
+  "postedTime": "3 days ago",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "searchString": "Node.js Developer",
+  "jobUrl": "https://www.linkedin.com/jobs/view/4100182137",
+  "companyName": "Northwind Outsourcing",
+  "companyUrl": null,
+  "companyLogo": null,
+  "companyIndustry": "Outsourcing and Offshoring Consulting",
+  "companyEmployeeCountRange": "10,001+ employees",
+  "jobDescription": "About Northwind Outsourcing: SAMPLE POSTING for local testing only. We are hiring a Node.js Developer to build scalable services. Requirements: 2-3 years of experience with Node.js, Express, MongoDB, Socket.IO, WebSockets, REST. You will design APIs, ship features end to end and work closely with product. Hybrid, 3 days in office. Nice to have: Kubernetes, Go. Benefits: health insurance, learning budget.",
+  "applicationsCount": "33 applicants",
+  "contractType": "Full-time",
+  "experienceLevel": "Associate",
+  "yearsOfExperience": [
+   {
+    "years": "2-3",
+    "context": "2-3 years of experience",
+    "lang": "en"
+   }
+  ],
+  "applyUrl": "https://www.linkedin.com/jobs/view/4100182137",
+  "applyType": "EASY_APPLY",
+  "dynamicFilterMatch": true
+ }
+]

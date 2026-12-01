@@ -1,0 +1,182 @@
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { afterEach, describe, expect, it } from 'vitest';
+import { canScrape } from '../src/budget.js';
+import { classifyCompany } from '../src/classify.js';
+import { loadCompanyLists, loadProfile } from '../src/config.js';
+import { detectRegion, isExcludedTitle, normalizeJob, parseApplicants, type DraftJob } from '../src/normalize.js';
+import { detectWorkAuth, heuristicFit, minYears } from '../src/rank/heuristic.js';
+import { rankJobs } from '../src/rank/index.js';
+import { llmBatchSchema, type LlmProvider } from '../src/rank/provider.js';
+import { buildActorInput } from '../src/scrape/apify.js';
+import { buildSearches, rotate } from '../src/scrape/searches.js';
+import type { RawJob } from '../src/scrape/types.js';
+import { shiftDay, Store } from '../src/store.js';
+
+const profile = loadProfile();
+const lists = loadCompanyLists();
+const fixture = JSON.parse(readFileSync(path.join(__dirname, 'fixtures/apify-sample.json'), 'utf8')) as RawJob[];
+const DAY = '2026-12-01';
+const drafts = () => fixture.map((r) => normalizeJob(r, profile, lists, DAY)).filter((d): d is DraftJob => d !== null);
+
+describe('searches', () => {
+  it('builds one URL per title × location with seniority, freshness and remote filters', () => {
+    const s = buildSearches(profile, DAY);
+    expect(s).toHaveLength(profile.targetTitles.length * (profile.locations.length + profile.remote.length));
+    const remote = s.find((x) => x.region === 'remote-worldwide')!;
+    expect(remote.url).toContain('f_WT=2');
+    expect(remote.url).toContain('f_TPR=r86400');
+    expect(remote.url).toContain('f_E=3%2C4');
+    expect(s.find((x) => x.region === 'chennai')!.url).not.toContain('f_WT');
+  });
+
+  it('rotates the start point day by day but keeps every search', () => {
+    const items = Array.from({ length: 42 }, (_, i) => i);
+    const a = rotate(items, '2026-12-01');
+    const b = rotate(items, '2026-12-02');
+    expect(a[0]).not.toBe(b[0]);
+    expect([...a].sort((x, y) => x - y)).toEqual(items);
+  });
+
+  it('caps cost in the actor input', () => {
+    const input = buildActorInput(profile, buildSearches(profile, DAY));
+    expect(input.maxItems).toBe(150);
+    expect(input.resumeKeywords.length).toBe(profile.skills.length);
+  });
+});
+
+describe('normalize', () => {
+  it('normalizes every fixture item', () => {
+    expect(drafts()).toHaveLength(fixture.length);
+  });
+
+  it('maps locations to regions', () => {
+    const r = (location: string, mode: 'remote' | 'hybrid' = 'hybrid') => detectRegion({ location }, mode, profile);
+    expect(r('Bangalore Urban, Karnataka, India')).toBe('bengaluru');
+    expect(r('Cochin, Kerala')).toBe('kochi');
+    expect(r('India (Remote)', 'remote')).toBe('remote-india');
+    expect(r('United States (Remote)', 'remote')).toBe('remote-worldwide');
+    expect(r('Pune, Maharashtra, India')).toBe('other');
+  });
+
+  it('parses applicant counts', () => {
+    expect(parseApplicants('Over 100 applicants')).toBe(100);
+    expect(parseApplicants('1,234 applicants')).toBe(1234);
+    expect(parseApplicants(null)).toBeUndefined();
+  });
+
+  it('excludes titles by whole word', () => {
+    expect(isExcludedTitle('Tech Lead - Backend', profile.titleExcludeTerms)).toBe(true);
+    expect(isExcludedTitle('Software Engineer (Leadership track)', ['lead'])).toBe(false);
+  });
+});
+
+describe('classify', () => {
+  it('tags service, staffing and product companies', () => {
+    expect(classifyCompany('Infosys Limited', undefined, lists)).toBe('service');
+    expect(classifyCompany('Tata Consultancy Services', undefined, lists)).toBe('service');
+    expect(classifyCompany('TeamLease Services', undefined, lists)).toBe('staffing');
+    expect(classifyCompany('Acme', 'Staffing and Recruiting', lists)).toBe('staffing');
+    expect(classifyCompany('Razorpay', 'IT Services and IT Consulting', lists)).toBe('product');
+    expect(classifyCompany('Sustain Labs', undefined, lists)).toBe('product'); // "ust" must not match inside a word
+  });
+});
+
+describe('heuristic ranking', () => {
+  it('parses minimum years', () => {
+    expect(minYears('2-4')).toBe(2);
+    expect(minYears('5+, 3')).toBe(3);
+    expect(minYears(undefined)).toBeUndefined();
+  });
+
+  it('ranks a Node backend role above a Java SDE-II role needing 4+ years', () => {
+    const all = drafts();
+    const node = all.find((d) => d.title.startsWith('Backend Engineer') && d.region !== 'remote-worldwide')!;
+    const java = all.find((d) => d.title.startsWith('Software Development Engineer II'))!;
+    expect(heuristicFit(node, profile).score).toBeGreaterThan(heuristicFit(java, profile).score);
+  });
+
+  it('flags country-restricted worldwide remote roles', () => {
+    expect(detectWorkAuth({ region: 'remote-worldwide', description: 'Candidates must be located in the United States.' })).toBe('restricted');
+    expect(detectWorkAuth({ region: 'remote-worldwide', description: 'Work from anywhere in the world.' })).toBe('open');
+    expect(detectWorkAuth({ region: 'remote-worldwide', description: 'Great team.' })).toBe('not-stated');
+    expect(detectWorkAuth({ region: 'chennai', description: 'US citizens only' })).toBe('n/a');
+  });
+
+  it('scores stay within 0-100', () => {
+    for (const d of drafts()) {
+      const s = heuristicFit(d, profile).score;
+      expect(s).toBeGreaterThanOrEqual(0);
+      expect(s).toBeLessThanOrEqual(100);
+    }
+  });
+});
+
+describe('LLM ranking', () => {
+  it('uses LLM scores, caps batches, and keeps heuristics when a batch fails', async () => {
+    let calls = 0;
+    const fake: LlmProvider = {
+      name: 'fake',
+      async rankBatch(_p, jobs) {
+        calls++;
+        if (calls === 2) throw new Error('quota');
+        return jobs.map((j) => ({ id: j.id, score: 91, matched: ['Node.js'], stretch: [], why: 'w', watchOut: 'o', workAuth: 'open' as const }));
+      },
+    };
+    const all = drafts();
+    const res = await rankJobs(all, profile, fake);
+    expect(res.llmRanked).toBeGreaterThan(0);
+    expect(res.notes.some((n) => n.includes('quota'))).toBe(true);
+    const llm = [...res.fits.values()].filter((f) => f.source === 'llm');
+    expect(llm.every((f) => f.score === 91)).toBe(true);
+    // A job the rules flag as country-restricted can never be marked "open" by the LLM.
+    for (const d of all) {
+      const f = res.fits.get(d.id)!;
+      if (f.source === 'llm' && detectWorkAuth(d) === 'restricted') expect(f.workAuth).toBe('restricted');
+      if (d.region !== 'remote-worldwide') expect(f.workAuth).toBe('n/a');
+    }
+  });
+
+  it('rejects malformed LLM output', () => {
+    expect(() => llmBatchSchema.parse({ results: [{ id: '1', score: 140 }] })).toThrow();
+  });
+});
+
+describe('budget', () => {
+  it('blocks scraping near the monthly budget', () => {
+    expect(canScrape({ monthUsageUsd: 4.4 }, 4.5, 0.13)).toBe(false);
+    expect(canScrape({ monthUsageUsd: 3.0 }, 4.5, 0.13)).toBe(true);
+    expect(canScrape(null, 4.5, 0.13)).toBe(true);
+  });
+});
+
+describe('store', () => {
+  let dir = '';
+  afterEach(() => dir && rmSync(dir, { recursive: true, force: true }));
+
+  it('dedupes across days, keeps first-seen, and prunes after 30 days', async () => {
+    dir = mkdtempSync(path.join(tmpdir(), 'ajh-'));
+    const store = new Store(dir);
+    const day1 = drafts();
+    const r1 = await rankJobs(day1, profile, null);
+    const s1 = store.splitNew(day1, store.loadJobs());
+    const f1 = store.save(store.loadJobs(), s1.fresh, r1.fits, s1.reseen, DAY, `${DAY}T01:30:00Z`);
+    expect(f1.jobs.length).toBeGreaterThan(0);
+
+    const day2 = shiftDay(DAY, 1);
+    const again = fixture.slice(0, 3).map((r) => normalizeJob(r, profile, lists, day2)!);
+    const s2 = store.splitNew(again, store.loadJobs());
+    expect(s2.fresh).toHaveLength(0);
+    const f2 = store.save(store.loadJobs(), s2.fresh, new Map(), s2.reseen, day2, `${day2}T01:30:00Z`);
+    const kept = f2.jobs.find((j) => j.id === again[0]!.id);
+    if (kept) {
+      expect(kept.firstSeen).toBe(DAY);
+      expect(kept.lastSeen).toBe(day2);
+    }
+
+    const later = shiftDay(DAY, 40);
+    const f3 = store.save(store.loadJobs(), [], new Map(), [], later, `${later}T01:30:00Z`);
+    expect(f3.jobs).toHaveLength(0);
+  });
+});
