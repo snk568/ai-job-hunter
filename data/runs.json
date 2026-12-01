@@ -1,0 +1,24 @@
+{
+ "schemaVersion": 1,
+ "runs": [
+  {
+   "at": "2026-12-01T12:55:29.966Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 133,
+   "llmRanked": 0,
+   "heuristicRanked": 150,
+   "llmModel": "gemini:gemini-2.5-flash",
+   "apifyMonthUsageUsd": 0.00003865901380777359,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "LLM batch 1 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
+    "LLM batch 2 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
+    "LLM batch 3 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
+    "LLM batch 4 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
+    "LLM batch 5 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
+    "LLM batch 6 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f"
+   ]
+  }
+ ]
+}
