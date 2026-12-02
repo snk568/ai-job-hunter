@@ -2,6 +2,20 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-02T16:30:59.219Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 122,
+   "llmRanked": 0,
+   "heuristicRanked": 149,
+   "apifyMonthUsageUsd": 0.12522104127044875,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run.",
+    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run."
+   ]
+  },
+  {
    "at": "2026-12-01T13:02:07.511Z",
    "status": "ok",
    "scraped": 0,
