@@ -18,6 +18,18 @@ export function minYears(yearsRequired: string | undefined): number | undefined 
   return lows.length ? Math.max(...lows) : undefined;
 }
 
+const SENIOR_TITLE = /\b(senior|sr\.?)\b|\b(engineer|developer|sde)[\s-]*(iii|iv|3|4)\b/i;
+
+/**
+ * True if the job is above the candidate's level: its minimum experience is above
+ * profile.maxYearsRequired, or (when no years are stated) the title is Senior / level III+.
+ */
+export function isTooSenior(job: Pick<DraftJob, 'title' | 'yearsRequired'>, profile: Pick<Profile, 'maxYearsRequired'>): boolean {
+  const yrs = minYears(job.yearsRequired);
+  if (yrs !== undefined) return yrs > profile.maxYearsRequired;
+  return SENIOR_TITLE.test(job.title);
+}
+
 /** Rules alone never claim a near-perfect fit; only the LLM can score above this. */
 export const HEURISTIC_MAX = 85;
 

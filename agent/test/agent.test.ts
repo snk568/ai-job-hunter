@@ -6,8 +6,8 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { canScrape } from '../src/budget.js';
 import { classifyCompany } from '../src/classify.js';
 import { loadCompanyLists, loadProfile, yearsSince } from '../src/config.js';
-import { detectRegion, isExcludedTitle, normalizeJob, parseApplicants, type DraftJob } from '../src/normalize.js';
-import { detectWorkAuth, heuristicFit, minYears } from '../src/rank/heuristic.js';
+import { detectRegion, isExcludedTitle, normalizeJob, parseApplicants, yearsFromText, type DraftJob } from '../src/normalize.js';
+import { detectWorkAuth, heuristicFit, isTooSenior, minYears } from '../src/rank/heuristic.js';
 import { pickFlashModel, rankFlashModels } from '../src/rank/gemini.js';
 import { rankJobs } from '../src/rank/index.js';
 import { llmBatchSchema, type LlmProvider } from '../src/rank/provider.js';
@@ -108,6 +108,31 @@ describe('heuristic ranking', () => {
     expect(detectWorkAuth({ region: 'remote-worldwide', description: 'Work from anywhere in the world.' })).toBe('open');
     expect(detectWorkAuth({ region: 'remote-worldwide', description: 'Great team.' })).toBe('not-stated');
     expect(detectWorkAuth({ region: 'chennai', description: 'US citizens only' })).toBe('n/a');
+  });
+
+  it('reads experience from the description when the field is empty', () => {
+    expect(yearsFromText('We need 3 to 5 years of experience in Node.js.')).toBe('3-5');
+    expect(yearsFromText('Experience: 4+ yrs building APIs')).toBe('4+');
+    expect(yearsFromText('Minimum 2 years experience. 5+ years of experience preferred.')).toBe('2+, 5+');
+    expect(yearsFromText('A company with 90 years of history.')).toBeUndefined();
+    expect(yearsFromText('Great team, flexible hours.')).toBeUndefined();
+  });
+
+  it('hides jobs above the experience limit (3 years)', () => {
+    const p = { maxYearsRequired: 3 };
+    const job = (title: string, yearsRequired?: string) => ({ title, yearsRequired });
+    expect(isTooSenior(job('Software Engineer', '2+'), p)).toBe(false);
+    expect(isTooSenior(job('Software Engineer', '3+'), p)).toBe(false);
+    expect(isTooSenior(job('Backend Engineer', '3-5'), p)).toBe(false);
+    expect(isTooSenior(job('Senior Software Engineer', '3-6'), p)).toBe(false); // stated years win over the title
+    expect(isTooSenior(job('Software Engineer', '4+'), p)).toBe(true);
+    expect(isTooSenior(job('Full Stack Developer', '4-7'), p)).toBe(true);
+    expect(isTooSenior(job('Software Engineer', '6+, 2+'), p)).toBe(true); // "2+" is one skill, 6+ is the role
+    expect(isTooSenior(job('Senior Software Engineer'), p)).toBe(true); // no years stated
+    expect(isTooSenior(job('Development Engineer 3'), p)).toBe(true);
+    expect(isTooSenior(job('Software Engineer II'), p)).toBe(false);
+    expect(isTooSenior(job('Backend Engineer'), p)).toBe(false);
+    expect(profile.maxYearsRequired).toBe(3);
   });
 
   it('scores stay within 0-100', () => {

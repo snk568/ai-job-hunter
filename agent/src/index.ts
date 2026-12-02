@@ -3,8 +3,8 @@ import path from 'node:path';
 import type { JobsFile, RunInfo, RunStatus } from '../../shared/types.js';
 import { getApifyUsage, canScrape, type ApifyUsage } from './budget.js';
 import { agentConfig, DATA_DIR, loadCompanyLists, loadProfile, ROOT } from './config.js';
-import { detectRegion, impliedWorkMode, isExcludedTitle, normalizeJob, type DraftJob } from './normalize.js';
-import { heuristicFit } from './rank/heuristic.js';
+import { detectRegion, impliedWorkMode, isExcludedTitle, normalizeJob, yearsFromText, type DraftJob } from './normalize.js';
+import { heuristicFit, isTooSenior } from './rank/heuristic.js';
 import type { Profile } from './config.js';
 import { createProvider, rankJobs } from './rank/index.js';
 import { scrapeJobs } from './scrape/apify.js';
@@ -31,16 +31,23 @@ function parseArgs(argv: string[]): Args {
   };
 }
 
-function refreshStored(file: JobsFile, profile: Profile, store: Store): JobsFile {
+function refreshStored(file: JobsFile, profile: Profile, store: Store): { file: JobsFile; removed: number } {
   const jobs = file.jobs.map((j) => {
     const region = detectRegion({ location: j.location, jobTitle: j.title }, j.workMode, profile);
     const workMode = impliedWorkMode(region, j.workMode);
-    const moved = { ...j, region, workMode };
+    const description = store.loadDescription(j.descDay, j.id) || j.snippet;
+    const moved = { ...j, region, workMode, yearsRequired: j.yearsRequired ?? yearsFromText(description) };
     if (j.fit.source !== 'heuristic') return moved;
-    const draft: DraftJob = { ...moved, description: store.loadDescription(j.descDay, j.id) || j.snippet, matchedKeywords: j.fit.matched };
+    const draft: DraftJob = { ...moved, description, matchedKeywords: j.fit.matched };
     return { ...moved, fit: heuristicFit(draft, profile) };
   });
-  return { ...file, jobs: jobs.sort((a, b) => b.fit.score - a.fit.score) };
+  // Drop stored jobs above the experience limit (e.g. after the limit was introduced or lowered).
+  const kept = jobs.filter((j) => !isTooSenior(j, profile));
+  const keptIds = new Set(kept.map((j) => j.id));
+  return {
+    file: { ...file, jobs: kept.sort((a, b) => b.fit.score - a.fit.score), todayIds: file.todayIds.filter((id) => keptIds.has(id)) },
+    removed: jobs.length - kept.length,
+  };
 }
 
 async function main() {
@@ -83,16 +90,20 @@ async function main() {
     }
   }
 
-  const drafts = raw
+  const usable = raw
     .filter((r) => r.dynamicFilterMatch !== false)
     .map((r) => normalizeJob(r, profile, lists, day))
     .filter((d): d is DraftJob => d !== null)
     .filter((d) => !isExcludedTitle(d.title, profile.titleExcludeTerms));
+  const drafts = usable.filter((d) => !isTooSenior(d, profile));
+  const tooSenior = usable.length - drafts.length;
+  if (tooSenior) notes.push(`Hid ${tooSenior} job(s) asking for more than ${profile.maxYearsRequired} years of experience (or Senior titles with no years stated).`);
 
-  // Re-apply the current location and rule-scoring logic to stored jobs, so fixes reach old data too.
-  const existing = refreshStored(store.loadJobs(), profile, store);
+  // Re-apply the current location, experience and rule-scoring logic to stored jobs, so fixes reach old data too.
+  const { file: existing, removed } = refreshStored(store.loadJobs(), profile, store);
+  if (removed) notes.push(`Removed ${removed} stored job(s) above the ${profile.maxYearsRequired}-year experience limit.`);
   const { fresh, reseen } = store.splitNew(drafts, existing);
-  console.log(`[agent] scraped=${raw.length} usable=${drafts.length} new=${fresh.length} seen-before=${reseen.length}`);
+  console.log(`[agent] scraped=${raw.length} usable=${usable.length} too-senior=${tooSenior} new=${fresh.length} seen-before=${reseen.length}`);
 
   const provider = args.fixture ? null : createProvider();
   const ranked = await rankJobs(fresh, profile, provider);

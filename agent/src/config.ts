@@ -52,6 +52,8 @@ const profileSchema = z
   .object({
     headline: z.string(),
     experienceStart: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/, 'experienceStart must be YYYY-MM'),
+    /** Jobs asking for more than this many years (minimum requirement) are dropped. */
+    maxYearsRequired: z.number().min(0).max(30).default(3),
   summary: z.string(),
   targetTitles: z.array(z.string()).min(1),
   titleIncludeTerms: z.array(z.string()),

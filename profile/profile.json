@@ -3,6 +3,8 @@
   "headline": "Software Engineer — Backend, Full-stack & Applied AI",
   "$experienceComment": "Full-time start month (YYYY-MM). Years of experience are computed from this on every run.",
   "experienceStart": "2024-09",
+  "$maxYearsComment": "Hide jobs whose minimum experience requirement is above this. 3 = keep 0-3+ yr roles (3+ is a reasonable stretch at ~2.3 yrs), hide 4+.",
+  "maxYearsRequired": 3,
   "summary": "Executive Software Engineer at a software company since Sep 2024 (plus a web development internship). Builds full-stack features end to end: backend APIs and integrations with Node.js, NestJS, Express and Python/FastAPI (REST and GraphQL); frontends in React, Next.js and Angular/AngularJS. Ships LLM features with OpenAI and Gemini APIs: prompt engineering, automated content/question generation, RAG and vector-database retrieval. Works with MongoDB, MySQL, Redis and Firebase/Firestore, asynchronous processing with RabbitMQ, real-time features with WebSockets/Socket.IO, search indexing with Algolia, and analytics with BigQuery. Deploys on GCP and AWS (S3, CloudFront) with Docker on Linux. Projects: a career-services platform, an AI content and assessment studio, an e-commerce app (Next.js + NestJS on GCP), and a digital display management app. Java is basic/learning.",
   "targetTitles": [
     "Software Engineer",

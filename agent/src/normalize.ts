@@ -8,6 +8,26 @@ export type DraftJob = Omit<Job, 'fit'> & { description: string; matchedKeywords
 
 const clean = (s: string | null | undefined) => (s ?? '').replace(/\s+/g, ' ').trim();
 
+/**
+ * Experience asked for in free text, e.g. "3 to 5 years of experience" -> "3-5", "4+ yrs exp" -> "4+".
+ * Only counts numbers tied to the word "experience" nearby, so "90 years in business" is ignored.
+ * Returns every mention joined by ", " (minYears() then takes the largest lower bound).
+ */
+export function yearsFromText(text: string): string | undefined {
+  const re = /(\d{1,2})(?:\.\d)?\s*(\+|plus)?\s*(?:(?:-|–|—|to)\s*(\d{1,2})\s*\+?)?\s*(?:years?|yrs?)\b/gi;
+  const found: string[] = [];
+  for (const m of text.matchAll(re)) {
+    const lo = Number(m[1]);
+    const hi = m[3] ? Number(m[3]) : undefined;
+    if (lo > 15 || (hi !== undefined && (hi < lo || hi > 20))) continue;
+    const before = text.slice(Math.max(0, m.index - 40), m.index).toLowerCase();
+    const after = text.slice(m.index + m[0].length, m.index + m[0].length + 60).toLowerCase();
+    if (!/experience|\bexp\b/.test(before + ' ' + after)) continue;
+    found.push(hi !== undefined ? `${lo}-${hi}` : `${lo}+`);
+  }
+  return found.length ? [...new Set(found)].join(', ') : undefined;
+}
+
 export function jobIdFrom(raw: RawJob): string | null {
   if (raw.jobId) return String(raw.jobId);
   const m = raw.jobUrl?.match(/(\d{8,})/);
@@ -109,7 +129,7 @@ export function normalizeJob(raw: RawJob, profile: Profile, lists: CompanyLists,
     jobUrl,
     applyUrl: raw.applyUrl || jobUrl,
     applyType: applyTypeOf(raw.applyType),
-    yearsRequired: years && years.length ? years.join(', ') : undefined,
+    yearsRequired: years && years.length ? years.join(', ') : yearsFromText(description),
     snippet: description.slice(0, agentConfig.snippetChars),
     description,
     descDay: day,
