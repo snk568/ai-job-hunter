@@ -1,6 +1,6 @@
 # AI Job Hunter
 
-A daily agent that finds fresh LinkedIn job postings for backend, full-stack and AI engineering roles, scores each one against my skills with Gemini, and publishes a filterable dashboard to GitHub Pages. It runs on GitHub Actions every morning at **7:00 AM IST**, with no server and no database.
+A daily agent that finds fresh LinkedIn job postings for backend, full-stack and AI engineering roles, scores each one against my skills with Gemini, and publishes a filterable dashboard to GitHub Pages. It runs on GitHub Actions every morning at **7:00 AM IST** (with a 9:00 AM backup), plus a free 2:00 PM IST "AI re-rank only" pass that retries Gemini scoring if the free tier was busy in the morning. No server, no database.
 
 ```
  GitHub Actions (cron 07:00 IST)

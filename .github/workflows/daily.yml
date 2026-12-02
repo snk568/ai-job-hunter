@@ -6,6 +6,9 @@ on:
     - cron: '30 1 * * *'
     # Backup at 03:30 UTC = 09:00 IST. Does nothing if the 07:00 run already scraped today (--skip-if-done).
     - cron: '30 3 * * *'
+    # 08:30 UTC = 14:00 IST. AI re-rank only (no scraping, no Apify cost): retries Gemini scoring for
+    # jobs that only got rule-based scores because the free tier was busy in the morning.
+    - cron: '30 8 * * *'
   # Note: never put "[skip ci]" in a commit message on main. GitHub then also skips the scheduled
   # runs while that commit is the newest one, which silently stopped the 2026-12-02 run.
   workflow_dispatch:
@@ -52,7 +55,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: npm run agent -- ${{ (github.event_name == 'workflow_dispatch' && inputs.rerank_only) && '--no-scrape' || '' }} ${{ github.event_name == 'schedule' && '--skip-if-done' || '' }}
+        run: npm run agent -- ${{ ((github.event_name == 'workflow_dispatch' && inputs.rerank_only) || github.event.schedule == '30 8 * * *') && '--no-scrape' || '' }} ${{ (github.event_name == 'schedule' && github.event.schedule != '30 8 * * *') && '--skip-if-done' || '' }}
 
       - name: Commit data
         # Runs even if the scrape failed, so the run record (and the error banner) reaches the dashboard.
