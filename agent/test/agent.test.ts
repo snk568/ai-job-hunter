@@ -210,6 +210,12 @@ describe('store', () => {
       expect(kept.lastSeen).toBe(day2);
     }
 
+    // Backup-schedule guard: only a successful scrape on that IST day counts.
+    expect(store.scrapedOn(DAY)).toBe(false);
+    store.appendRun({ at: '2026-12-01T01:35:00Z', status: 'ok', scraped: 120, newJobs: 90, llmRanked: 0, heuristicRanked: 90, notes: [] });
+    expect(store.scrapedOn(DAY)).toBe(true);
+    expect(store.scrapedOn(day2)).toBe(false);
+
     const later = shiftDay(DAY, 40);
     const f3 = store.save(store.loadJobs(), [], new Map(), [], later, `${later}T01:30:00Z`);
     expect(f3.jobs).toHaveLength(0);

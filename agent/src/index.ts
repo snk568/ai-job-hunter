@@ -16,6 +16,8 @@ interface Args {
   fixture: boolean;
   /** Skip Apify; only re-rank stored jobs that missed AI scoring. */
   noScrape: boolean;
+  /** Exit without doing anything if today's (IST) scrape already succeeded. Used by the backup schedule. */
+  skipIfDone: boolean;
   dataDir: string;
 }
 
@@ -24,6 +26,7 @@ function parseArgs(argv: string[]): Args {
   return {
     fixture: argv.includes('--fixture'),
     noScrape: argv.includes('--no-scrape'),
+    skipIfDone: argv.includes('--skip-if-done'),
     dataDir: dataIdx >= 0 && argv[dataIdx + 1] ? path.resolve(argv[dataIdx + 1]!) : DATA_DIR,
   };
 }
@@ -47,6 +50,10 @@ async function main() {
   const store = new Store(args.dataDir);
   const now = new Date();
   const day = istDay(now);
+  if (args.skipIfDone && store.scrapedOn(day)) {
+    console.log(`[agent] today's (${day} IST) scrape already succeeded; backup run has nothing to do.`);
+    return;
+  }
   const notes: string[] = [];
   let status: RunStatus = 'ok';
   let usage: ApifyUsage | null = null;

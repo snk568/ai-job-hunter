@@ -110,6 +110,12 @@ export class Store {
     }
   }
 
+  /** True if a run on this IST day actually scraped jobs. */
+  scrapedOn(day: string): boolean {
+    const file = readJson<RunsFile>(this.runsPath, { schemaVersion: SCHEMA_VERSION, runs: [] });
+    return file.runs.some((r) => r.status === 'ok' && r.scraped > 0 && istDay(new Date(r.at)) === day);
+  }
+
   appendRun(run: RunInfo) {
     const file = readJson<RunsFile>(this.runsPath, { schemaVersion: SCHEMA_VERSION, runs: [] });
     file.runs = [run, ...file.runs].slice(0, 60);
