@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T09:20:29.498Z",
+ "generatedAt": "2026-12-05T17:21:32.496Z",
  "todayIds": [
   "4497731194",
   "4490593603",
@@ -3859,6 +3859,50 @@
    }
   },
   {
+   "id": "4497721574",
+   "title": "Full Stack Engineer ($200/hr)",
+   "company": "Begun",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQGJZ29_-rl1yw/company-logo_200_200/B4DaIOH3BjIcAE-/0/1795533271364/begunai_logo?e=2147483647&v=beta&t=YvUeI70r_ksBKf7X7Uqz8Ro8BQlWvs3Wv6l5RKL5UbY",
+   "companyUrl": "https://www.linkedin.com/company/begunai?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "51-200 employees",
+   "location": "Kochi, Kerala, India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Contract",
+   "salary": "$200 – $200",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-%24200-hr-at-begun-4497721574?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-%24200-hr-at-begun-4497721574?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Ethos has rebranded to Begun About The Role Full stack engineers who ship with AI coding tools every day: join a small, paid panel on which models work best, and why. You'd share how you really work with AI: which models and coding tools you use and how much, where each one is st",
+   "descDay": "2026-12-05",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "fit": {
+    "score": 75,
+    "matched": [
+     "React",
+     "Node.js",
+     "Python",
+     "LLM",
+     "Docker"
+    ],
+    "stretch": [
+     "Open-source contributions"
+    ],
+    "why": "Great fit for an engineer actively building and shipping with LLMs, prompt engineering, and modern full-stack tools.",
+    "watchOut": "Role is a flexible paid testing panel rather than a standard full-time engineering role.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4496371082",
    "title": "AI Engineer",
    "company": "H2O.ai",
@@ -5175,6 +5219,100 @@
    }
   },
   {
+   "id": "4497594999",
+   "title": "Software Engineer-II",
+   "company": "Spreetail",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFFeaSDiRv0mA/company-logo_200_200/B4EZ_TLhu6IAAI-/0/1785954442852/spreetail_logo?e=2147483647&v=beta&t=2Mu7AuH53TIVgca1cAYPb8TPEtiCj27EnsdE6I2mHcg",
+   "companyUrl": "https://www.linkedin.com/company/spreetail?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Retail",
+   "companySize": "1,001-5,000 employees",
+   "location": "India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 73,
+   "applicantsText": "73",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497594999?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497594999?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3-5",
+   "snippet": "Spreetail propels brands to increase their ecommerce market share across the globe while improving their operational costs. Learn how we are building one of the fastest-growing ecommerce companies in history: www.spreetail.com. The Software Engineer II for Ads builds the data, an",
+   "descDay": "2026-12-05",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "fit": {
+    "score": 68,
+    "matched": [
+     "React",
+     "TypeScript",
+     "Node.js",
+     "Python",
+     "REST API",
+     "BigQuery",
+     "SQL"
+    ],
+    "stretch": [
+     "AdTech",
+     "Analytics engineering"
+    ],
+    "why": "Candidate has solid full-stack and e-commerce experience suitable for building merchant-facing analytics and product interfaces.",
+    "watchOut": "Requires 3-5 years of experience; candidate has 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4497709335",
+   "title": "Software Engineer-II",
+   "company": "Spreetail",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFFeaSDiRv0mA/company-logo_200_200/B4EZ_TLhu6IAAI-/0/1785954442852/spreetail_logo?e=2147483647&v=beta&t=2Mu7AuH53TIVgca1cAYPb8TPEtiCj27EnsdE6I2mHcg",
+   "companyUrl": "https://www.linkedin.com/company/spreetail?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Retail",
+   "companySize": "1,001-5,000 employees",
+   "location": "Greater Delhi Area",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 112,
+   "applicantsText": "112",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497709335?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497709335?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3-5",
+   "snippet": "Spreetail propels brands to increase their ecommerce market share across the globe while improving their operational costs. Learn how we are building one of the fastest-growing ecommerce companies in history: www.spreetail.com. The Software Engineer II for Ads builds the data, an",
+   "descDay": "2026-12-05",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "fit": {
+    "score": 68,
+    "matched": [
+     "React",
+     "TypeScript",
+     "Node.js",
+     "Python",
+     "REST API",
+     "BigQuery",
+     "SQL"
+    ],
+    "stretch": [
+     "AdTech",
+     "Analytics engineering"
+    ],
+    "why": "Candidate has strong full-stack and e-commerce platform expertise relevant to analytics UI and backend services.",
+    "watchOut": "Candidate is slightly junior for the 3-5 years experience requirement.",
+    "workAuth": "open",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4495985441",
    "title": "Development Engineer 2",
    "company": "Comcast",
@@ -5532,6 +5670,98 @@
     "why": "Strong intersection of full-stack engineering and building native AI/LLM developer interfaces.",
     "watchOut": "Location indicates Canada and candidate has only 2.25 years compared to standard expectations.",
     "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4498115011",
+   "title": "Full-Stack Software Engineer, Signals",
+   "company": "Reddit, Inc.",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFQPgrgVb19Kw/company-logo_200_200/company-logo_200_200/0/1701361977074/reddit_com_logo?e=2147483647&v=beta&t=3ZSqgHcCd4HLDOoUzbuGOIVXzKrsE0P9GsPlWs0yvd4",
+   "companyUrl": "https://www.linkedin.com/company/reddit-com?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Social Networking Platforms",
+   "companySize": "1,001-5,000 employees",
+   "location": "New York, NY",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "salary": "$190800 – $267100",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-03T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498115011?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498115011?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communiti",
+   "descDay": "2026-12-04",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "fit": {
+    "score": 65,
+    "matched": [
+     "React",
+     "TypeScript",
+     "Node.js",
+     "Python",
+     "REST API",
+     "GraphQL"
+    ],
+    "stretch": [
+     "Event tracking systems",
+     "Ad signals"
+    ],
+    "why": "Candidate possesses strong full-stack web, API, and event-handling skills aligned with building advertiser dashboards.",
+    "watchOut": "Listed under US location with unstated remote flexibility or sponsorship for India-based candidates.",
+    "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4498103725",
+   "title": "Full-Stack Software Engineer, Signals",
+   "company": "Reddit, Inc.",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFQPgrgVb19Kw/company-logo_200_200/company-logo_200_200/0/1701361977074/reddit_com_logo?e=2147483647&v=beta&t=3ZSqgHcCd4HLDOoUzbuGOIVXzKrsE0P9GsPlWs0yvd4",
+   "companyUrl": "https://www.linkedin.com/company/reddit-com?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Social Networking Platforms",
+   "companySize": "1,001-5,000 employees",
+   "location": "San Francisco, CA",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "salary": "$190800 – $267100",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-03T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498103725?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498103725?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communiti",
+   "descDay": "2026-12-04",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "fit": {
+    "score": 65,
+    "matched": [
+     "React",
+     "TypeScript",
+     "Node.js",
+     "Python",
+     "REST API",
+     "GraphQL"
+    ],
+    "stretch": [
+     "Event tracking systems",
+     "Ad signals"
+    ],
+    "why": "Candidate brings solid end-to-end full-stack capabilities across React, backend APIs, and distributed integrations.",
+    "watchOut": "Listed under US location without explicit confirmation of hiring candidates based in India.",
+    "workAuth": "not-stated",
     "source": "llm"
    }
   },
@@ -9282,40 +9512,46 @@
    }
   },
   {
-   "id": "4490718314",
-   "title": "Software Developer - C++",
-   "company": "Dassault Systèmes",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHroRzeNTva6Q/company-logo_200_200/company-logo_200_200/0/1631330934922?e=2147483647&v=beta&t=l2cl_uJRsTX9kx1xRl5_BndxQpZoLQRxNzE7cDUiuGM",
-   "companyUrl": "https://fr.linkedin.com/company/dassaultsystemes?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Développement de logiciels",
-   "companySize": "+ de 10 000 employés",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Entry level",
+   "id": "4498822477",
+   "title": "AADC-Industry & Function-AI & Data-S&P - Analyst 3",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "onsite",
+   "seniority": "Not Applicable",
    "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
+   "applicants": 25,
+   "applicantsText": "25",
    "postedAt": "2026-12-04T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-developer-c%2B%2B-at-dassault-syst%C3%A8mes-4490718314?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-c%2B%2B-at-dassault-syst%C3%A8mes-4490718314?trk=public_jobs_topcard-title",
+   "jobUrl": "https://in.linkedin.com/jobs/view/aadc-industry-function-ai-data-s-p-analyst-3-at-accenture-in-india-4498822477?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/aadc-industry-function-ai-data-s-p-analyst-3-at-accenture-in-india-4498822477?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "snippet": "Unlock your potential with Dassault Systèmes, a global leader in Scientific Software Engineering as a Software Developer - C++ in Bangalore! Role Description & Responsibilities Software Design & Development: Write clean, efficient, and maintainable code using Modern C++ (C++14/17",
+   "snippet": "Entity: - AI & Data Practice: - CMT – Software & Platforms Title: - 11 - Ind & Func AI Decision Science Analyst Job location: - Hyderabad/Bangalore About - AI & Data practice help our clients grow their business in entirely new ways. Analytics enables our clients to achieve high ",
    "descDay": "2026-12-05",
-   "keywordScore": 5,
+   "keywordScore": 0,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
    "fit": {
-    "score": 36,
+    "score": 38,
     "matched": [
-     "Python"
+     "Python",
+     "BigQuery",
+     "LLM"
     ],
-    "stretch": [],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
+    "stretch": [
+     "Statistical modeling",
+     "Predictive modeling",
+     "Decision science analytics"
+    ],
+    "why": "Touches on AI and data solutions for SaaS/PaaS platforms where candidate has applied AI familiarity.",
+    "watchOut": "This is a decision science and analytics consulting role rather than a software engineering position.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -9344,18 +9580,23 @@
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
    "fit": {
-    "score": 36,
+    "score": 35,
     "matched": [
-     "REST API"
+     "REST API",
+     "Docker",
+     "SQL"
     ],
     "stretch": [
      "Java",
-     "Terraform"
+     "SOLID",
+     "Microservices",
+     "IaC",
+     "TDD"
     ],
-    "why": "1 of your skills appear (REST API); title matches your target roles.",
-    "watchOut": "also wants Java, Terraform",
+    "why": "Shares microservice concepts and backend design, but centers on advanced Java.",
+    "watchOut": "Candidate only has basic Java exposure while this role demands hands-on mastery of Java 17/21.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -9732,82 +9973,6 @@
    }
   },
   {
-   "id": "4497594999",
-   "title": "Software Engineer-II",
-   "company": "Spreetail",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFFeaSDiRv0mA/company-logo_200_200/B4EZ_TLhu6IAAI-/0/1785954442852/spreetail_logo?e=2147483647&v=beta&t=2Mu7AuH53TIVgca1cAYPb8TPEtiCj27EnsdE6I2mHcg",
-   "companyUrl": "https://www.linkedin.com/company/spreetail?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Retail",
-   "companySize": "1,001-5,000 employees",
-   "location": "India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 73,
-   "applicantsText": "73",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497594999?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497594999?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3-5",
-   "snippet": "Spreetail propels brands to increase their ecommerce market share across the globe while improving their operational costs. Learn how we are building one of the fastest-growing ecommerce companies in history: www.spreetail.com. The Software Engineer II for Ads builds the data, an",
-   "descDay": "2026-12-05",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [
-     "System Design"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3-5 yrs — within reach.",
-    "watchOut": "also wants System Design",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497709335",
-   "title": "Software Engineer-II",
-   "company": "Spreetail",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFFeaSDiRv0mA/company-logo_200_200/B4EZ_TLhu6IAAI-/0/1785954442852/spreetail_logo?e=2147483647&v=beta&t=2Mu7AuH53TIVgca1cAYPb8TPEtiCj27EnsdE6I2mHcg",
-   "companyUrl": "https://www.linkedin.com/company/spreetail?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Retail",
-   "companySize": "1,001-5,000 employees",
-   "location": "Greater Delhi Area",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 112,
-   "applicantsText": "112",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497709335?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-spreetail-4497709335?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3-5",
-   "snippet": "Spreetail propels brands to increase their ecommerce market share across the globe while improving their operational costs. Learn how we are building one of the fastest-growing ecommerce companies in history: www.spreetail.com. The Software Engineer II for Ads builds the data, an",
-   "descDay": "2026-12-05",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [
-     "System Design"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3-5 yrs — within reach.",
-    "watchOut": "also wants System Design",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4497727213",
    "title": "DevOps Engineer",
    "company": "Talentgigs",
@@ -9945,42 +10110,6 @@
     "watchOut": "Mandatory expert-level Java, Oracle, and PL/SQL are significant mismatches for the candidate.",
     "workAuth": "restricted",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4497721574",
-   "title": "Full Stack Engineer ($200/hr)",
-   "company": "Begun",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQGJZ29_-rl1yw/company-logo_200_200/B4DaIOH3BjIcAE-/0/1795533271364/begunai_logo?e=2147483647&v=beta&t=YvUeI70r_ksBKf7X7Uqz8Ro8BQlWvs3Wv6l5RKL5UbY",
-   "companyUrl": "https://www.linkedin.com/company/begunai?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "51-200 employees",
-   "location": "Kochi, Kerala, India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Contract",
-   "salary": "$200 – $200",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-%24200-hr-at-begun-4497721574?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-%24200-hr-at-begun-4497721574?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Ethos has rebranded to Begun About The Role Full stack engineers who ship with AI coding tools every day: join a small, paid panel on which models work best, and why. You'd share how you really work with AI: which models and coding tools you use and how much, where each one is st",
-   "descDay": "2026-12-05",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
-   "fit": {
-    "score": 33,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -10555,91 +10684,6 @@
    }
   },
   {
-   "id": "4497311457",
-   "title": "Core Platform Product & Integration - Sr Engineer",
-   "company": "Qualcomm",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFOe36gT9mXIQ/company-logo_100_100/company-logo_100_100/0/1709233599959/qualcomm_logo?e=2147483647&v=beta&t=iGqgBDuzGG9XMxMrP62LF-NaNkyTgXbw1_Xp_Sghqdk",
-   "companyUrl": "https://www.linkedin.com/company/qualcomm?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "",
-   "companySize": "",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-03T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/core-platform-product-integration-sr-engineer-at-qualcomm-4497311457?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/core-platform-product-integration-sr-engineer-at-qualcomm-4497311457?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2+, 1+",
-   "snippet": "Company: Qualcomm India Private Limited Job Area: Engineering Group, Engineering Group > Software Engineering General Summary: Qualcomm is seeking a Senior Software Engineer for the Product & Integration (P&I) system triage team to support chipset bring-up, platform enablement an",
-   "descDay": "2026-12-04",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-04",
-   "fit": {
-    "score": 29,
-    "matched": [
-     "Python",
-     "LLM",
-     "REST API"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "3 of your skills appear (Python, LLM, REST API); asks for 2+, 1+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; \"Senior\" title — usually expects 5+ years; also wants Java",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4463507302",
-   "title": "Senior Engineer",
-   "company": "Qualcomm",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFOe36gT9mXIQ/company-logo_100_100/company-logo_100_100/0/1709233599959/qualcomm_logo?e=2147483647&v=beta&t=iGqgBDuzGG9XMxMrP62LF-NaNkyTgXbw1_Xp_Sghqdk",
-   "companyUrl": "https://www.linkedin.com/company/qualcomm?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "",
-   "companySize": "",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-03T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/senior-engineer-at-qualcomm-4463507302?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/senior-engineer-at-qualcomm-4463507302?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2+, 1+",
-   "snippet": "Company Qualcomm India Private Limited Job Area Engineering Group, Engineering Group > Systems Test Engineering General Summary Qualcomm is looking for an experienced software QA to work within an existing team to add firmware support for machine learning Edge and Datacenter use ",
-   "descDay": "2026-12-04",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-04",
-   "fit": {
-    "score": 29,
-    "matched": [
-     "Python",
-     "LLM",
-     "REST API"
-    ],
-    "stretch": [
-     "Go",
-     "CI/CD"
-    ],
-    "why": "3 of your skills appear (Python, LLM, REST API); asks for 2+, 1+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; \"Senior\" title — usually expects 5+ years; also wants Go, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4495181636",
    "title": ".NET Software Engineer",
    "company": "Evolent",
@@ -10716,113 +10760,6 @@
     "why": "0 of your skills appear (few); title matches your target roles.",
     "watchOut": "also wants CI/CD",
     "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497626623",
-   "title": "Software Engineer, Java",
-   "company": "NatWest Group",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEA8k9x0NLXVw/company-logo_200_200/company-logo_200_200/0/1658409007559/natwest_group_logo?e=2147483647&v=beta&t=UcwcAuV4utbNp1MiTTS8oeWSPY-LXds0CMQkL4SDAf8",
-   "companyUrl": "https://uk.linkedin.com/company/natwest-group?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Banking",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 124,
-   "applicantsText": "124",
-   "postedAt": "2026-12-02T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-java-at-natwest-group-4497626623?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-java-at-natwest-group-4497626623?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Join us as a Software Engineer This is an opportunity for a technically minded individual to join us as a Software Engineer You’ll be designing, producing, testing and implementing working software, working across the lifecycle of the system Hone your existing software engineerin",
-   "descDay": "2026-12-03",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
-   "fit": {
-    "score": 28,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498115011",
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit, Inc.",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFQPgrgVb19Kw/company-logo_200_200/company-logo_200_200/0/1701361977074/reddit_com_logo?e=2147483647&v=beta&t=3ZSqgHcCd4HLDOoUzbuGOIVXzKrsE0P9GsPlWs0yvd4",
-   "companyUrl": "https://www.linkedin.com/company/reddit-com?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Social Networking Platforms",
-   "companySize": "1,001-5,000 employees",
-   "location": "New York, NY",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "salary": "$190800 – $267100",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-03T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498115011?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498115011?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communiti",
-   "descDay": "2026-12-04",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-04",
-   "fit": {
-    "score": 28,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498103725",
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit, Inc.",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFQPgrgVb19Kw/company-logo_200_200/company-logo_200_200/0/1701361977074/reddit_com_logo?e=2147483647&v=beta&t=3ZSqgHcCd4HLDOoUzbuGOIVXzKrsE0P9GsPlWs0yvd4",
-   "companyUrl": "https://www.linkedin.com/company/reddit-com?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Social Networking Platforms",
-   "companySize": "1,001-5,000 employees",
-   "location": "San Francisco, CA",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "salary": "$190800 – $267100",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-03T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498103725?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-signals-at-reddit-inc-4498103725?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communiti",
-   "descDay": "2026-12-04",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-04",
-   "fit": {
-    "score": 28,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
     "source": "heuristic"
    }
   },
@@ -10915,38 +10852,92 @@
    }
   },
   {
-   "id": "4498822477",
-   "title": "AADC-Industry & Function-AI & Data-S&P - Analyst 3",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "onsite",
+   "id": "4497808222",
+   "title": "Global Contract Logistics IT - Solution Engineer (Development)",
+   "company": "Kuehne+Nagel",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEn3gzOp53P7Q/company-logo_200_200/B4EaBrmZ1eJ0AM-/0/1788511624964/kuehne_nagel_logo?e=2147483647&v=beta&t=v3onM-sgjS-O2nXAhp2KQwFJPZidQOMhsOB3ZKLlY1s",
+   "companyUrl": "https://ch.linkedin.com/company/kuehne-nagel?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Transport, Logistik, Lieferkette und Lagerhaltung",
+   "companySize": "10.001+ Beschäftigte",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
    "seniority": "Not Applicable",
    "contractType": "Full-time",
    "applicants": 25,
-   "applicantsText": "25",
-   "postedAt": "2026-12-04T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/aadc-industry-function-ai-data-s-p-analyst-3-at-accenture-in-india-4498822477?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/aadc-industry-function-ai-data-s-p-analyst-3-at-accenture-in-india-4498822477?trk=public_jobs_topcard-title",
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-02T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/global-contract-logistics-it-solution-engineer-development-at-kuehne%2Bnagel-4497808222?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/global-contract-logistics-it-solution-engineer-development-at-kuehne%2Bnagel-4497808222?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "snippet": "Entity: - AI & Data Practice: - CMT – Software & Platforms Title: - 11 - Ind & Func AI Decision Science Analyst Job location: - Hyderabad/Bangalore About - AI & Data practice help our clients grow their business in entirely new ways. Analytics enables our clients to achieve high ",
-   "descDay": "2026-12-05",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-05",
+   "yearsRequired": "3+",
+   "snippet": "It's more than a job As a Solution Engineer you will collaborate with cross-functional teams to design, implement, and optimize solutions that enhance warehouse operations. This role combines generic responsibilities with role-specific expertise. How You Create Impact Solution De",
+   "descDay": "2026-12-03",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
    "fit": {
     "score": 28,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
+    "matched": [
+     "Docker",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Blue Yonder WMS",
+     "KN SwiftLOG",
+     "Logistics IT architecture"
+    ],
+    "why": "Candidate brings core backend engineering and API design fundamentals.",
+    "watchOut": "Heavily specialized proprietary WMS and enterprise supply-chain tooling required.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4463507302",
+   "title": "Senior Engineer",
+   "company": "Qualcomm",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFOe36gT9mXIQ/company-logo_100_100/company-logo_100_100/0/1709233599959/qualcomm_logo?e=2147483647&v=beta&t=iGqgBDuzGG9XMxMrP62LF-NaNkyTgXbw1_Xp_Sghqdk",
+   "companyUrl": "https://www.linkedin.com/company/qualcomm?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "",
+   "companySize": "",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-03T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/senior-engineer-at-qualcomm-4463507302?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-engineer-at-qualcomm-4463507302?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2+, 1+",
+   "snippet": "Company Qualcomm India Private Limited Job Area Engineering Group, Engineering Group > Systems Test Engineering General Summary Qualcomm is looking for an experienced software QA to work within an existing team to add firmware support for machine learning Edge and Datacenter use ",
+   "descDay": "2026-12-04",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "Python",
+     "LLM"
+    ],
+    "stretch": [
+     "Embedded systems",
+     "C++",
+     "DMA",
+     "vLLM",
+     "Hardware validation"
+    ],
+    "why": "Touches on LLM inference architectures, which intersects with candidate's AI interest.",
+    "watchOut": "Focused heavily on low-level silicon accelerators, PCIe hardware bring-up, and embedded QA.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -10976,21 +10967,23 @@
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
    "fit": {
-    "score": 27,
+    "score": 25,
     "matched": [
      "TypeScript",
-     "JavaScript",
      "Angular",
-     "SQL",
-     "REST API"
+     "RESTful"
     ],
     "stretch": [
-     "Vue"
+     ".NET",
+     "C#",
+     "ASP.NET Core",
+     "Azure",
+     "EF Core"
     ],
-    "why": "5 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Vue; remote role looks restricted to another country; posted by a staffing agency",
+    "why": "Candidate shares frontend skills with TypeScript and Angular, but core backend stack is completely mismatched.",
+    "watchOut": "Requires deep C#/.NET experience and explicitly demands UK work authorization and base.",
     "workAuth": "restricted",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -11339,46 +11332,6 @@
    }
   },
   {
-   "id": "4497808222",
-   "title": "Global Contract Logistics IT - Solution Engineer (Development)",
-   "company": "Kuehne+Nagel",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEn3gzOp53P7Q/company-logo_200_200/B4EaBrmZ1eJ0AM-/0/1788511624964/kuehne_nagel_logo?e=2147483647&v=beta&t=v3onM-sgjS-O2nXAhp2KQwFJPZidQOMhsOB3ZKLlY1s",
-   "companyUrl": "https://ch.linkedin.com/company/kuehne-nagel?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Transport, Logistik, Lieferkette und Lagerhaltung",
-   "companySize": "10.001+ Beschäftigte",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-02T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/global-contract-logistics-it-solution-engineer-development-at-kuehne%2Bnagel-4497808222?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/global-contract-logistics-it-solution-engineer-development-at-kuehne%2Bnagel-4497808222?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "It's more than a job As a Solution Engineer you will collaborate with cross-functional teams to design, implement, and optimize solutions that enhance warehouse operations. This role combines generic responsibilities with role-specific expertise. How You Create Impact Solution De",
-   "descDay": "2026-12-03",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-03",
-   "fit": {
-    "score": 23,
-    "matched": [
-     "SQL"
-    ],
-    "stretch": [
-     "Go"
-    ],
-    "why": "1 of your skills appear (SQL); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Go",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4495068564",
    "title": ".NET Developer - AWS",
    "company": "UST",
@@ -11500,6 +11453,48 @@
    }
   },
   {
+   "id": "4497626623",
+   "title": "Software Engineer, Java",
+   "company": "NatWest Group",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEA8k9x0NLXVw/company-logo_200_200/company-logo_200_200/0/1658409007559/natwest_group_logo?e=2147483647&v=beta&t=UcwcAuV4utbNp1MiTTS8oeWSPY-LXds0CMQkL4SDAf8",
+   "companyUrl": "https://uk.linkedin.com/company/natwest-group?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Banking",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 124,
+   "applicantsText": "124",
+   "postedAt": "2026-12-02T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-java-at-natwest-group-4497626623?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-java-at-natwest-group-4497626623?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Join us as a Software Engineer This is an opportunity for a technically minded individual to join us as a Software Engineer You’ll be designing, producing, testing and implementing working software, working across the lifecycle of the system Hone your existing software engineerin",
+   "descDay": "2026-12-03",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-03",
+   "fit": {
+    "score": 20,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "Java",
+     "Enterprise architecture"
+    ],
+    "why": "General software engineering role covering full-stack web and backend patterns.",
+    "watchOut": "Requires Java expertise and is offered at Vice President level, far exceeding candidate's 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4456219368",
    "title": "Enterprise Java Engineer",
    "company": "Quess IT Solutions",
@@ -11525,18 +11520,21 @@
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-03",
    "fit": {
-    "score": 21,
+    "score": 20,
     "matched": [
-     "REST API"
+     "REST microservices"
     ],
     "stretch": [
-     "Java",
-     "Spring Boot"
+     "Java 8",
+     "Spring Boot",
+     "Spring Security",
+     "Gradle",
+     "6+ years experience"
     ],
-    "why": "1 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Java, Spring Boot; posted by a staffing agency",
+    "why": "Involves backend REST microservices development.",
+    "watchOut": "Requires 6-10 years of enterprise Java and Spring Boot; candidate has 2.25 years and basic Java.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -11579,6 +11577,50 @@
     ],
     "why": "Job requires SAP ABAP development which is a completely different enterprise software ecosystem.",
     "watchOut": "No overlap with candidate's Node.js, Python, React, and GenAI skill set.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4490718314",
+   "title": "Software Developer - C++",
+   "company": "Dassault Systèmes",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHroRzeNTva6Q/company-logo_200_200/company-logo_200_200/0/1631330934922?e=2147483647&v=beta&t=l2cl_uJRsTX9kx1xRl5_BndxQpZoLQRxNzE7cDUiuGM",
+   "companyUrl": "https://fr.linkedin.com/company/dassaultsystemes?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Développement de logiciels",
+   "companySize": "+ de 10 000 employés",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-04T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-developer-c%2B%2B-at-dassault-syst%C3%A8mes-4490718314?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-c%2B%2B-at-dassault-syst%C3%A8mes-4490718314?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Unlock your potential with Dassault Systèmes, a global leader in Scientific Software Engineering as a Software Developer - C++ in Bangalore! Role Description & Responsibilities Software Design & Development: Write clean, efficient, and maintainable code using Modern C++ (C++14/17",
+   "descDay": "2026-12-05",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "fit": {
+    "score": 15,
+    "matched": [
+     "Docker",
+     "REST API"
+    ],
+    "stretch": [
+     "C++",
+     "CMake",
+     "Valgrind",
+     "Multithreading",
+     "RAII"
+    ],
+    "why": "Requires systems programming in Modern C++, whereas the candidate's core background is web, full-stack, and applied AI.",
+    "watchOut": "Completely different tech stack and low-level systems domain requiring 3-6 years of modern C++ experience.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -11664,6 +11706,50 @@
     ],
     "why": "Candidate has solid database and SQL fundamentals.",
     "watchOut": "Mandatory core requirement is specialized IBM InfoSphere DataStage tooling.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4497311457",
+   "title": "Core Platform Product & Integration - Sr Engineer",
+   "company": "Qualcomm",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFOe36gT9mXIQ/company-logo_100_100/company-logo_100_100/0/1709233599959/qualcomm_logo?e=2147483647&v=beta&t=iGqgBDuzGG9XMxMrP62LF-NaNkyTgXbw1_Xp_Sghqdk",
+   "companyUrl": "https://www.linkedin.com/company/qualcomm?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "",
+   "companySize": "",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-03T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/core-platform-product-integration-sr-engineer-at-qualcomm-4497311457?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/core-platform-product-integration-sr-engineer-at-qualcomm-4497311457?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2+, 1+",
+   "snippet": "Company: Qualcomm India Private Limited Job Area: Engineering Group, Engineering Group > Software Engineering General Summary: Qualcomm is seeking a Senior Software Engineer for the Product & Integration (P&I) system triage team to support chipset bring-up, platform enablement an",
+   "descDay": "2026-12-04",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "fit": {
+    "score": 10,
+    "matched": [
+     "Docker"
+    ],
+    "stretch": [
+     "Embedded systems",
+     "ARM SoC",
+     "Device drivers",
+     "RTOS",
+     "TRACE32"
+    ],
+    "why": "Mismatch in domain as this is a hardware-software embedded systems triage role.",
+    "watchOut": "Candidate has web and cloud AI experience rather than embedded firmware and kernel development skills.",
     "workAuth": "n/a",
     "source": "llm"
    }
