@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-06T09:01:36.566Z",
+ "generatedAt": "2026-12-06T17:19:17.356Z",
  "todayIds": [
   "4498951217",
   "4455798092",
@@ -6344,6 +6344,96 @@
    }
   },
   {
+   "id": "4488920685",
+   "title": "Application Developer-Commerce Transformation",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 31,
+   "applicantsText": "31",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488920685?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488920685?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
+   "descDay": "2026-12-06",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "fit": {
+    "score": 68,
+    "matched": [
+     "React",
+     "Next.js",
+     "Node.js",
+     "REST API",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "Enterprise Commerce Platforms",
+     "Headless Commerce Engines"
+    ],
+    "why": "Strong alignment with candidate's full-stack e-commerce project using Next.js and API-driven architecture.",
+    "watchOut": "Mid-Senior level expectation and enterprise commerce tooling experience may require catching up.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4488917756",
+   "title": "Application Developer-Commerce Transformation",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488917756?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488917756?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
+   "descDay": "2026-12-06",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "fit": {
+    "score": 68,
+    "matched": [
+     "React",
+     "Next.js",
+     "Node.js",
+     "REST API",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "Enterprise Commerce Platforms",
+     "Headless Commerce Engines"
+    ],
+    "why": "Candidate has built e-commerce platforms using modern headless web frameworks and APIs.",
+    "watchOut": "Seniority gap and specific enterprise commerce software integrations.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4495985441",
    "title": "Development Engineer 2",
    "company": "Comcast",
@@ -11580,6 +11670,50 @@
    }
   },
   {
+   "id": "4489809123",
+   "title": "V&V Engineer",
+   "company": "GE Vernova",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQG3fXAI-jYu5A/company-logo_200_200/company-logo_200_200/0/1681910638687/gevernova_logo?e=2147483647&v=beta&t=qWG7k46QGJuCEh9BhRHtK-VBxiUI1NuZjHiliykEdQI",
+   "companyUrl": "https://www.linkedin.com/company/gevernova?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Energy Technology",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 150,
+   "applicantsText": "150",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/v-v-engineer-at-ge-vernova-4489809123?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/v-v-engineer-at-ge-vernova-4489809123?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "Job Description Summary Job Description V&V Engineer in AI/ML team will be responsible for defining, executing, maintaining verification and validation activities for AI/ML-enabled software solutions used in commercial products and internal processes. V&V Engineer will work close",
+   "descDay": "2026-12-06",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "fit": {
+    "score": 38,
+    "matched": [
+     "LLM",
+     "Python"
+    ],
+    "stretch": [
+     "V&V",
+     "QA Automation",
+     "Test Protocols",
+     "Model Validation"
+    ],
+    "why": "Candidate has hands-on LLM development background useful for AI verification concepts.",
+    "watchOut": "This is a dedicated QA/V&V role rather than software engineering.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4497521582",
    "title": "Software development Engineer II",
    "company": "Tesco Bengaluru",
@@ -12272,42 +12406,47 @@
    }
   },
   {
-   "id": "4472837982",
-   "title": "OIC/SOA Developer",
-   "company": "Infosys",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
-   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
+   "id": "4488929223",
+   "title": "Application Developer-Contact Center",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
    "companyType": "service",
    "companyIndustry": "IT Services and IT Consulting",
    "companySize": "10,001+ employees",
-   "location": "Bengaluru East, Karnataka, India",
+   "location": "Bengaluru, Karnataka, India",
    "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 157,
-   "applicantsText": "157",
+   "applicants": 28,
+   "applicantsText": "28",
    "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/oic-soa-developer-at-infosys-4472837982?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/oic-soa-developer-at-infosys-4472837982?trk=public_jobs_topcard-title",
+   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-contact-center-at-ibm-4488929223?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-contact-center-at-ibm-4488929223?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "snippet": "Expert-level understanding of: OIC development and deployment using various connectors and adapters. Data mapping and transformation techniques using tools like Oracle Data Integrator (ODI). Writing complex SQL queries and optimization techniques. Scripting languages like Shell o",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
    "descDay": "2026-12-06",
-   "keywordScore": 14,
+   "keywordScore": 5,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-06",
    "fit": {
     "score": 32,
     "matched": [
-     "Python",
-     "SQL",
-     "REST API"
+     "REST API",
+     "Node.js",
+     "WebSockets"
     ],
-    "stretch": [],
-    "why": "3 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
+    "stretch": [
+     "IVR Flows",
+     "Contact Center Platforms",
+     "CRM Integration",
+     "Telephony"
+    ],
+    "why": "Candidate knows real-time systems and API integrations.",
+    "watchOut": "Requires specialized domain knowledge in IVR systems and contact center platforms.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -12347,86 +12486,6 @@
     "why": "2 of your skills appear (Python, Next.js); asks for 3-5 yrs — within reach.",
     "watchOut": "title is outside your usual target roles",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4489809123",
-   "title": "V&V Engineer",
-   "company": "GE Vernova",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQG3fXAI-jYu5A/company-logo_200_200/company-logo_200_200/0/1681910638687/gevernova_logo?e=2147483647&v=beta&t=qWG7k46QGJuCEh9BhRHtK-VBxiUI1NuZjHiliykEdQI",
-   "companyUrl": "https://www.linkedin.com/company/gevernova?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Energy Technology",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 150,
-   "applicantsText": "150",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/v-v-engineer-at-ge-vernova-4489809123?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/v-v-engineer-at-ge-vernova-4489809123?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "Job Description Summary Job Description V&V Engineer in AI/ML team will be responsible for defining, executing, maintaining verification and validation activities for AI/ML-enabled software solutions used in commercial products and internal processes. V&V Engineer will work close",
-   "descDay": "2026-12-06",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "fit": {
-    "score": 31,
-    "matched": [
-     "Python",
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (Python, AWS); asks for 3-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4464918442",
-   "title": "Wireless Network Development Engineer, Corporate Network Engineering",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/wireless-network-development-engineer-corporate-network-engineering-at-amazon-4464918442?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/wireless-network-development-engineer-corporate-network-engineering-at-amazon-4464918442?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2+",
-   "snippet": "Description Do you like to use network and Unix systems engineering to deliver simple, sustainable and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next-generation IP networks? Amazon Corporate Network Engineering team own",
-   "descDay": "2026-12-06",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "fit": {
-    "score": 31,
-    "matched": [
-     "Python",
-     "AWS"
-    ],
-    "stretch": [],
-    "why": "2 of your skills appear (Python, AWS); asks for 2+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -12793,44 +12852,6 @@
    }
   },
   {
-   "id": "4426380665",
-   "title": "Software Engineer (Application Engineering) - Senior Member",
-   "company": "D. E. Shaw India Private Limited",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHDSKxLL5iDGA/company-logo_200_200/company-logo_200_200/0/1630564112745/d_e_shaw_india_private_limited_logo?e=2147483647&v=beta&t=OMTrW9QVOwCy3i2_p-dVAuwljDxCLHRzSrhuRRI9z78",
-   "companyUrl": "https://in.linkedin.com/company/d.-e.-shaw-india-private-limited?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Financial Services",
-   "companySize": "1,001-5,000 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-application-engineering-senior-member-at-d-e-shaw-india-private-limited-4426380665?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-application-engineering-senior-member-at-d-e-shaw-india-private-limited-4426380665?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "1-5",
-   "snippet": "The D. E. Shaw group is a global investment and technology development firm with more than $100 billion in investment capital as of June 1, 2026, and offices in North America, Europe, and Asia. Since our founding in 1988, our firm has earned an international reputation for succes",
-   "descDay": "2026-12-06",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "fit": {
-    "score": 30,
-    "matched": [],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 1-5 yrs — within reach.",
-    "watchOut": "\"Senior\" title — usually expects 5+ years; also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4462968318",
    "title": "Engineer, Senior- Audio/DSP Development",
    "company": "Qualcomm",
@@ -12908,6 +12929,50 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4472837982",
+   "title": "OIC/SOA Developer",
+   "company": "Infosys",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
+   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru East, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 157,
+   "applicantsText": "157",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/oic-soa-developer-at-infosys-4472837982?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/oic-soa-developer-at-infosys-4472837982?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Expert-level understanding of: OIC development and deployment using various connectors and adapters. Data mapping and transformation techniques using tools like Oracle Data Integrator (ODI). Writing complex SQL queries and optimization techniques. Scripting languages like Shell o",
+   "descDay": "2026-12-06",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "fit": {
+    "score": 28,
+    "matched": [
+     "SQL",
+     "Python",
+     "REST API"
+    ],
+    "stretch": [
+     "OIC",
+     "SOA",
+     "Oracle Data Integrator",
+     "SOAP"
+    ],
+    "why": "Candidate brings Python and SQL skills, but the role centres around Oracle Integration Cloud.",
+    "watchOut": "Completely different enterprise integration tooling (OIC/SOA/ODI) with zero candidate background.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -13162,6 +13227,50 @@
     ],
     "why": "Candidate brings core backend engineering and API design fundamentals.",
     "watchOut": "Heavily specialized proprietary WMS and enterprise supply-chain tooling required.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4426380665",
+   "title": "Software Engineer (Application Engineering) - Senior Member",
+   "company": "D. E. Shaw India Private Limited",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHDSKxLL5iDGA/company-logo_200_200/company-logo_200_200/0/1630564112745/d_e_shaw_india_private_limited_logo?e=2147483647&v=beta&t=OMTrW9QVOwCy3i2_p-dVAuwljDxCLHRzSrhuRRI9z78",
+   "companyUrl": "https://in.linkedin.com/company/d.-e.-shaw-india-private-limited?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Financial Services",
+   "companySize": "1,001-5,000 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-application-engineering-senior-member-at-d-e-shaw-india-private-limited-4426380665?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-application-engineering-senior-member-at-d-e-shaw-india-private-limited-4426380665?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "1-5",
+   "snippet": "The D. E. Shaw group is a global investment and technology development firm with more than $100 billion in investment capital as of June 1, 2026, and offices in North America, Europe, and Asia. Since our founding in 1988, our firm has earned an international reputation for succes",
+   "descDay": "2026-12-06",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "C#",
+     ".NET",
+     "ASP.NET Core"
+    ],
+    "why": "Backend web architecture concepts align, but core language requirement is completely missed.",
+    "watchOut": "Requires dedicated C# and ASP.NET Core expertise which the candidate lacks.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -13717,15 +13826,22 @@
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-06",
    "fit": {
-    "score": 23,
+    "score": 22,
     "matched": [
      "Python"
     ],
-    "stretch": [],
-    "why": "1 of your skills appear (Python); asks for 2-3 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
+    "stretch": [
+     "BIM",
+     "C#",
+     ".NET",
+     "Revit API",
+     "WPF/MVVM",
+     "Computer Graphics"
+    ],
+    "why": "Shares Python knowledge and basic algorithmic foundation.",
+    "watchOut": "Niche civil/CAD engineering plugin development requiring Revit API and C#/.NET.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -13845,119 +13961,6 @@
     "stretch": [],
     "why": "1 of your skills appear in the description.",
     "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4488920685",
-   "title": "Application Developer-Commerce Transformation",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 31,
-   "applicantsText": "31",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488920685?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488920685?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-06",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "fit": {
-    "score": 21,
-    "matched": [
-     "WebSockets"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4488917756",
-   "title": "Application Developer-Commerce Transformation",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488917756?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-commerce-transformation-at-ibm-4488917756?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-06",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "fit": {
-    "score": 21,
-    "matched": [
-     "WebSockets"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4488929223",
-   "title": "Application Developer-Contact Center",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 28,
-   "applicantsText": "28",
-   "postedAt": "2026-12-05T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-contact-center-at-ibm-4488929223?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-contact-center-at-ibm-4488929223?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-06",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "fit": {
-    "score": 21,
-    "matched": [
-     "WebSockets"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "1 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Java",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -14174,6 +14177,49 @@
     ],
     "why": "Role requires low-level embedded kernel, driver, and RTOS development rather than web and AI applications.",
     "watchOut": "Complete domain mismatch with hardware-level embedded system requirements.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4464918442",
+   "title": "Wireless Network Development Engineer, Corporate Network Engineering",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-05T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/wireless-network-development-engineer-corporate-network-engineering-at-amazon-4464918442?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/wireless-network-development-engineer-corporate-network-engineering-at-amazon-4464918442?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2+",
+   "snippet": "Description Do you like to use network and Unix systems engineering to deliver simple, sustainable and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next-generation IP networks? Amazon Corporate Network Engineering team own",
+   "descDay": "2026-12-06",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "fit": {
+    "score": 12,
+    "matched": [
+     "Docker"
+    ],
+    "stretch": [
+     "Wireless Networks",
+     "IP Routing",
+     "Unix Systems Engineering",
+     "Network Security"
+    ],
+    "why": "General software engineering fundamentals overlap slightly with automation needs.",
+    "watchOut": "Hardware and wireless enterprise network engineering domain is far removed from web development.",
     "workAuth": "n/a",
     "source": "llm"
    }
