@@ -2,6 +2,21 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-07T10:02:09.567Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 58,
+   "llmRanked": 0,
+   "heuristicRanked": 64,
+   "apifyMonthUsageUsd": 0.7518632544016546,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "Hid 86 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
+    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run.",
+    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run."
+   ]
+  },
+  {
    "at": "2026-12-06T17:19:17.356Z",
    "status": "ok",
    "scraped": 0,
