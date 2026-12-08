@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T11:58:03.915Z",
+ "generatedAt": "2026-12-08T20:39:20.508Z",
  "todayIds": [
   "4498086834",
   "4494638809",
@@ -3493,6 +3493,51 @@
    }
   },
   {
+   "id": "4498086834",
+   "title": "Fullstack Engineer",
+   "company": "Fabric",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHfW21TQphYbQ/company-logo_200_200/B56ZwiL5woJEAI-/0/1770100072094/fabrichq_logo?e=2147483647&v=beta&t=JgD0pRR_jMGaWm75SF2aJbejd_SfBlzkYjxDGqX8nmw",
+   "companyUrl": "https://in.linkedin.com/company/fabrichq?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "11-50 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/fullstack-engineer-at-fabric-4498086834?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/fullstack-engineer-at-fabric-4498086834?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "About Fabric: Fabric is an AI hiring platform. Companies use our AI interviews, sourcing agents, and cheating detection to screen and hire at scale. We've run over 100,000 interviews for customers including Meesho, CRED, and Kearney. About the Role: Fabric is looking for a Full S",
+   "descDay": "2026-12-07",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "Python",
+     "Node.js",
+     "React",
+     "RabbitMQ",
+     "SQL",
+     "LLM"
+    ],
+    "stretch": [
+     "Django",
+     "Celery"
+    ],
+    "why": "Great alignment on Python, Node.js, React, async processing, and applied AI product context.",
+    "watchOut": "Candidate has primarily used FastAPI rather than Django and Celery for Python backends.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4495156392",
    "title": "Full Stack Engineer",
    "company": "Trupeer AI",
@@ -5618,6 +5663,50 @@
    }
   },
   {
+   "id": "4498093596",
+   "title": "Full Stack Developer",
+   "company": "Aikido Security",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQESQ8D_3XXuOw/company-logo_200_200/B56ZzykHivHIAI-/0/1773596080557/aikido_security_logo?e=2147483647&v=beta&t=KFIOA7JeLYUCrggyNZr4zM-amR6eiQgtzPUpOMdzjFU",
+   "companyUrl": "https://www.linkedin.com/company/aikido-security?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "201-500 employees",
+   "location": "Ghent, Flemish Region, Belgium",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://be.linkedin.com/jobs/view/full-stack-developer-at-aikido-security-4498093596?trk=public_jobs_topcard-title",
+   "applyUrl": "https://be.linkedin.com/jobs/view/full-stack-developer-at-aikido-security-4498093596?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "🌍 We’re making security suck less for developers. AI made finding vulnerabilities cheap, for defenders and attackers alike, and the hard part is now getting the fix into production. Security tools find problems. Aikido actually fixes them. We’re building a platform that finds th",
+   "descDay": "2026-12-07",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 74,
+    "matched": [
+     "JavaScript",
+     "Node.js",
+     "Python",
+     "AWS",
+     "REST API"
+    ],
+    "stretch": [
+     "Vue.js",
+     "AWS Lambda"
+    ],
+    "why": "Matches full-stack expectations across Node.js, Python, asynchronous design, and cloud deployments.",
+    "watchOut": "Frontend requirement specifies Vue.js while candidate has focused on React and Angular.",
+    "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4498944728",
    "title": "Software Engineer",
    "company": "Cisco",
@@ -6162,6 +6251,49 @@
    }
   },
   {
+   "id": "4498672326",
+   "title": "Python Developer",
+   "company": "Droisys",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEBpP0KVrYjgg/company-logo_200_200/company-logo_200_200/0/1647370288757/droisys_logo?e=2147483647&v=beta&t=4zxUDFOWPwokhHQWfhuQeewHtQb_WXsisBaGrj3_6ZY",
+   "companyUrl": "https://www.linkedin.com/company/droisys?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "201-500 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "onsite",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/python-developer-at-droisys-4498672326?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/python-developer-at-droisys-4498672326?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "About Company, Droisys is an innovation technology company focused on helping companies accelerate their digital initiatives from strategy and planning through execution. We leverage deep technical expertise, Agile methodologies, and data-driven intelligence to modernize systems ",
+   "descDay": "2026-12-08",
+   "keywordScore": 36,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 72,
+    "matched": [
+     "Python",
+     "REST API",
+     "SQL",
+     "MongoDB",
+     "Docker"
+    ],
+    "stretch": [
+     "Advanced Python"
+    ],
+    "why": "Matches day-to-day requirements for Python backend development, REST API design, and database integration.",
+    "watchOut": "Requires 100% onsite presence in Bengaluru and candidate's primary backend experience is Node/NestJS.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4496297262",
    "title": "Java Full Stack Engineer",
    "company": "Scoutit",
@@ -6569,56 +6701,6 @@
    }
   },
   {
-   "id": "4496844408",
-   "title": "Snowflake Engineer",
-   "company": "Neurensic",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEvm3sewdWJrA/company-logo_200_200/company-logo_200_200/0/1631324585184?e=2147483647&v=beta&t=Zqn_hjyVeeSODABjNkquBATiY7hXMlAUuSpMbMDvYCE",
-   "companyUrl": "https://www.linkedin.com/company/neurensic-inc-?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "201-500 employees",
-   "location": "Greater Ahmedabad Area",
-   "region": "other",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 37,
-   "applicantsText": "37",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/snowflake-engineer-at-neurensic-4496844408?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/snowflake-engineer-at-neurensic-4496844408?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-6",
-   "snippet": "Permanent - Full Time Ahmedabad/GiftCity Posted 6 hours ago Website Trading Technologies Multi-asset platform for capital markets We are looking for a Snowflake Full-Stack Engineer to join our Core Data Platform team. In this role, you will own and evolve the Snowflake-native app",
-   "descDay": "2026-12-08",
-   "keywordScore": 45,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 70,
-    "matched": [
-     "TypeScript",
-     "JavaScript",
-     "Python",
-     "React",
-     "Next.js",
-     "SQL",
-     "LLM",
-     "REST API",
-     "Docker",
-     "AWS"
-    ],
-    "stretch": [
-     "Terraform",
-     "CI/CD"
-    ],
-    "why": "10 of your skills appear (TypeScript, JavaScript, Python, React); asks for 3-6 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Terraform, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499402570",
    "title": "AI Integration Engineer (Remote, Antofagasta)",
    "company": "Blacksmith Agency",
@@ -6693,28 +6775,21 @@
    "fit": {
     "score": 70,
     "matched": [
-     "Node.js",
-     "TypeScript",
-     "JavaScript",
-     "Python",
-     "React",
-     "MongoDB",
-     "SQL",
-     "Redis",
      "REST API",
      "GraphQL",
-     "RabbitMQ",
-     "Docker",
-     "GCP"
+     "Node.js",
+     "Python",
+     "SQL",
+     "Redis"
     ],
     "stretch": [
-     "Go",
-     "CI/CD"
+     "FinTech",
+     "Payment systems"
     ],
-    "why": "13 of your skills appear (Node.js, TypeScript, JavaScript, Python); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Go, CI/CD",
-    "workAuth": "not-stated",
-    "source": "heuristic"
+    "why": "Fits the core backend requirements for building REST and GraphQL APIs with SQL/caching.",
+    "watchOut": "Job asks for 3+ years experience and US visa constraints apply.",
+    "workAuth": "restricted",
+    "source": "llm"
    }
   },
   {
@@ -7452,55 +7527,6 @@
    }
   },
   {
-   "id": "4498672326",
-   "title": "Python Developer",
-   "company": "Droisys",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEBpP0KVrYjgg/company-logo_200_200/company-logo_200_200/0/1647370288757/droisys_logo?e=2147483647&v=beta&t=4zxUDFOWPwokhHQWfhuQeewHtQb_WXsisBaGrj3_6ZY",
-   "companyUrl": "https://www.linkedin.com/company/droisys?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "201-500 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "onsite",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/python-developer-at-droisys-4498672326?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/python-developer-at-droisys-4498672326?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "About Company, Droisys is an innovation technology company focused on helping companies accelerate their digital initiatives from strategy and planning through execution. We leverage deep technical expertise, Agile methodologies, and data-driven intelligence to modernize systems ",
-   "descDay": "2026-12-08",
-   "keywordScore": 36,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 68,
-    "matched": [
-     "Python",
-     "MongoDB",
-     "SQL",
-     "LLM",
-     "REST API",
-     "Docker",
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "Kubernetes",
-     "Django",
-     "Flask",
-     "CI/CD"
-    ],
-    "why": "8 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Kubernetes, Django, Flask",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499854225",
    "title": "Backend Developer (Python and Django)",
    "company": "Ditto Insurance",
@@ -7643,52 +7669,6 @@
    }
   },
   {
-   "id": "4488882506",
-   "title": "Software Engineer",
-   "company": "Pod",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFZI-aq0KNmJA/company-logo_200_200/B4EZb2nbhcHIAI-/0/1747894254132/pod_point_logo?e=2147483647&v=beta&t=bYU2SACeBsgFAIgBSzB4O9IMz-BXMPn4lvhWtdFWR0M",
-   "companyUrl": "https://uk.linkedin.com/company/poweredbypod?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Energy Technology",
-   "companySize": "201-500 employees",
-   "location": "London, England, United Kingdom",
-   "region": "other",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "salary": "$55000 – $70000",
-   "applicants": 73,
-   "applicantsText": "73",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-pod-4488882506?trk=public_jobs_topcard-title",
-   "applyUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-pod-4488882506?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Department: Technology Location: London Compensation: £55,000 - £70,000 / year Description Job Title: Software Engineer Salary: Up to £70,000 DOE Location: Remote or Hybrid (London) We’re Pod – one of the UK’s leading EV charging providers, trusted by over 250,000 customers and p",
-   "descDay": "2026-12-08",
-   "keywordScore": 23,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 67,
-    "matched": [
-     "Node.js",
-     "TypeScript",
-     "JavaScript",
-     "REST API",
-     "AWS"
-    ],
-    "stretch": [
-     "SQS",
-     "Terraform",
-     "CI/CD"
-    ],
-    "why": "5 of your skills appear (Node.js, TypeScript, JavaScript, REST API); title matches your target roles.",
-    "watchOut": "also wants SQS, Terraform, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499238251",
    "title": "AI/ML Engineer",
    "company": "Flexiple",
@@ -7775,99 +7755,6 @@
     "why": "4 of your skills appear (Python, SQL, LLM, Cloud); title matches your target roles; asks for 2+ yrs — within reach.",
     "watchOut": "also wants CI/CD",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4483318686",
-   "title": "Software Engineer II",
-   "company": "Microsoft",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQH32RJQCl3dDQ/company-logo_200_200/B56ZYQ0mrGGoAM-/0/1744038948046/microsoft_logo?e=2147483647&v=beta&t=ts9MGrTk7Lz3R1bmAfzCL8euuuuPWPCoXfdiLA2_IzM",
-   "companyUrl": "https://www.linkedin.com/company/microsoft?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Redmond, WA",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "salary": "$102100 – $202200",
-   "applicants": 116,
-   "applicantsText": "116",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-microsoft-4483318686?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-microsoft-4483318686?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2+, 1+",
-   "snippet": "Overview The AI Infrastructure team is responsible for building and operating large-scale, highly reliable, and efficient GPU infrastructure that powers Microsoft’s AI ecosystem. We host the training and inference platforms behind many of Microsoft’s flagship AI offerings, includ",
-   "descDay": "2026-12-07",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 66,
-    "matched": [
-     "JavaScript",
-     "Python",
-     "LLM",
-     "Docker"
-    ],
-    "stretch": [
-     "Java",
-     "Go",
-     "Kubernetes",
-     "CI/CD"
-    ],
-    "why": "4 of your skills appear (JavaScript, Python, LLM, Docker); title matches your target roles; asks for 2+, 1+ yrs — within reach.",
-    "watchOut": "also wants Java, Go, Kubernetes",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4499285555",
-   "title": "Software Engineer III - Java Backend",
-   "company": "JPMorganChase",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGxpntCyRgsuA/company-logo_200_200/company-logo_200_200/0/1718711710850/jpmorganchase_logo?e=2147483647&v=beta&t=jVpaGOuR213wacc84Frk4MywiZ_r74Ipw3s26B1BV4w",
-   "companyUrl": "https://www.linkedin.com/company/jpmorganchase?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Financial Services",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-at-jpmorganchase-4499285555?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-at-jpmorganchase-4499285555?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Job Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within the Consumer & Community Bank, you serve as a seasoned member of an agile team to design and delive",
-   "descDay": "2026-12-08",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 66,
-    "matched": [
-     "React",
-     "Angular",
-     "REST API",
-     "Docker"
-    ],
-    "stretch": [
-     "Java",
-     "Kubernetes",
-     "System Design",
-     "CI/CD"
-    ],
-    "why": "4 of your skills appear (React, Angular, REST API, Docker); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "also wants Java, Kubernetes, System Design",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -8273,6 +8160,51 @@
    }
   },
   {
+   "id": "4498010733",
+   "title": "LLM Fine-Tuning Engineer (SFT, RL, Distillation)",
+   "company": "Lyzr AI",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFaT10KmnmG_Q/company-logo_200_200/B56aISNch1H0AI-/0/1795601844575/lyzr_platform_logo?e=2147483647&v=beta&t=O5o3MMojKcnX1JMAzNtxHis0--syrgJkJPFM57lOlLo",
+   "companyUrl": "https://www.linkedin.com/company/lyzr-platform?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "201-500 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 98,
+   "applicantsText": "98",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/llm-fine-tuning-engineer-sft-rl-distillation-at-lyzr-ai-4498010733?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/llm-fine-tuning-engineer-sft-rl-distillation-at-lyzr-ai-4498010733?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "About Lyzr Lyzr AI is an agent infrastructure platform for enterprises that want to own their intelligence. We are headquartered in New York, with offices in Bengaluru, Jersey City, London and Dubai, and we work with large US and global enterprises. What you'll build We are train",
+   "descDay": "2026-12-07",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 65,
+    "matched": [
+     "LLM",
+     "Python",
+     "prompt engineering",
+     "Docker"
+    ],
+    "stretch": [
+     "Model fine-tuning",
+     "SFT",
+     "Reinforcement learning",
+     "Distillation"
+    ],
+    "why": "Strong alignment with coding agents, prompt tooling, and entry-level scope.",
+    "watchOut": "Role centers on model fine-tuning and RL rather than API-driven development.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4492678175",
    "title": "Senior Software Engineer,",
    "company": "Optum",
@@ -8615,169 +8547,97 @@
    }
   },
   {
-   "id": "4498086834",
-   "title": "Fullstack Engineer",
-   "company": "Fabric",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHfW21TQphYbQ/company-logo_200_200/B56ZwiL5woJEAI-/0/1770100072094/fabrichq_logo?e=2147483647&v=beta&t=JgD0pRR_jMGaWm75SF2aJbejd_SfBlzkYjxDGqX8nmw",
-   "companyUrl": "https://in.linkedin.com/company/fabrichq?trk=public_jobs_topcard-org-name",
+   "id": "4498959814",
+   "title": "ML Engineer",
+   "company": "Potpie AI",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGZc2_CqYfyPg/company-logo_200_200/B56Zwdr71PK8AI-/0/1770024583004/potpieai_logo?e=2147483647&v=beta&t=4wjK8cDYkAXf8kS_a4M1bXhl5da57kEL6FkLzJLo-Rw",
+   "companyUrl": "https://www.linkedin.com/company/potpieai?trk=public_jobs_topcard-org-name",
    "companyType": "product",
    "companyIndustry": "Software Development",
    "companySize": "11-50 employees",
    "location": "Bengaluru, Karnataka, India",
    "region": "bengaluru",
    "workMode": "unknown",
-   "seniority": "Mid-Senior level",
+   "seniority": "Not Applicable",
    "contractType": "Full-time",
    "applicants": 200,
    "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/fullstack-engineer-at-fabric-4498086834?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/fullstack-engineer-at-fabric-4498086834?trk=public_jobs_topcard-title",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/ml-engineer-at-potpie-ai-4498959814?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ml-engineer-at-potpie-ai-4498959814?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "snippet": "About Fabric: Fabric is an AI hiring platform. Companies use our AI interviews, sourcing agents, and cheating detection to screen and hire at scale. We've run over 100,000 interviews for customers including Meesho, CRED, and Kearney. About the Role: Fabric is looking for a Full S",
+   "yearsRequired": "3+",
+   "snippet": "About Potpie AI Potpie AI is building AI for enterprise software engineering. We help teams understand complex software, make changes with confidence, and spend less time piecing together how their systems work. Our goal is to make AI useful in the large, long-lived codebases tha",
    "descDay": "2026-12-07",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 64,
-    "matched": [
-     "Node.js",
-     "JavaScript",
-     "Python",
-     "React"
-    ],
-    "stretch": [
-     "Django"
-    ],
-    "why": "4 of your skills appear (Node.js, JavaScript, Python, React); title matches your target roles.",
-    "watchOut": "also wants Django",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498093596",
-   "title": "Full Stack Developer",
-   "company": "Aikido Security",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQESQ8D_3XXuOw/company-logo_200_200/B56ZzykHivHIAI-/0/1773596080557/aikido_security_logo?e=2147483647&v=beta&t=KFIOA7JeLYUCrggyNZr4zM-amR6eiQgtzPUpOMdzjFU",
-   "companyUrl": "https://www.linkedin.com/company/aikido-security?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "201-500 employees",
-   "location": "Ghent, Flemish Region, Belgium",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://be.linkedin.com/jobs/view/full-stack-developer-at-aikido-security-4498093596?trk=public_jobs_topcard-title",
-   "applyUrl": "https://be.linkedin.com/jobs/view/full-stack-developer-at-aikido-security-4498093596?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "🌍 We’re making security suck less for developers. AI made finding vulnerabilities cheap, for defenders and attackers alike, and the hard part is now getting the fix into production. Security tools find problems. Aikido actually fixes them. We’re building a platform that finds th",
-   "descDay": "2026-12-07",
-   "keywordScore": 18,
+   "keywordScore": 27,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07",
    "fit": {
     "score": 64,
     "matched": [
-     "Node.js",
-     "JavaScript",
      "Python",
-     "AWS"
-    ],
-    "stretch": [
-     "Vue"
-    ],
-    "why": "4 of your skills appear (Node.js, JavaScript, Python, AWS); title matches your target roles.",
-    "watchOut": "also wants Vue",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4499421118",
-   "title": "Software Dev Engineer II, Ads AI Core Infra",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 71,
-   "applicantsText": "71",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-ads-ai-core-infra-at-amazon-4499421118?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-ads-ai-core-infra-at-amazon-4499421118?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Amazon Advertising is one of Amazon's fastest growing and most profitable businesses, and the Ads AI Core Infra team builds the foundation behind it. Our team owns the campaign management systems that capture how advertisers control their advertising, serving hundreds",
-   "descDay": "2026-12-08",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 64,
-    "matched": [
      "LLM",
-     "WebSockets",
-     "AWS"
+     "RAG",
+     "Vector database",
+     "Docker"
     ],
     "stretch": [
-     "Kafka"
+     "Lexical/graph retrieval",
+     "Rerankers",
+     "ML evaluation",
+     "Execution tracing"
     ],
-    "why": "3 of your skills appear (LLM, WebSockets, AWS); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "also wants Kafka",
+    "why": "Candidate brings solid applied RAG and LLM agent experience with Python.",
+    "watchOut": "Focuses on deep ML retrieval and model benchmarking beyond API-level engineering.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
-   "id": "4499825365",
-   "title": "株式会社oneroots 【フルリモート】AIエンジニア（東大発ベンチャー／次世代型AI推薦システム「Recoro」）(384670)",
-   "company": "株式会社ギークリー（GEEKLY）",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGEKSmhqsByCA/company-logo_200_200/B56Z_WHCLmJoAE-/0/1786003596235/_geekly__logo?e=2147483647&v=beta&t=0oW7GJXgq4F5_WK4D-C0_0WOtRbEK3Qyn0F8228fCQE",
-   "companyUrl": "https://www.linkedin.com/company/-geekly-?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
+   "id": "4496844408",
+   "title": "Snowflake Engineer",
+   "company": "Neurensic",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEvm3sewdWJrA/company-logo_200_200/company-logo_200_200/0/1631324585184?e=2147483647&v=beta&t=Zqn_hjyVeeSODABjNkquBATiY7hXMlAUuSpMbMDvYCE",
+   "companyUrl": "https://www.linkedin.com/company/neurensic-inc-?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
    "companySize": "201-500 employees",
-   "location": "Tokyo, Japan",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Associate",
+   "location": "Greater Ahmedabad Area",
+   "region": "other",
+   "workMode": "hybrid",
+   "seniority": "Not Applicable",
    "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
+   "applicants": 37,
+   "applicantsText": "37",
    "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://jp.linkedin.com/jobs/view/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEoneroots-%E3%80%90%E3%83%95%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%80%91ai%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E6%9D%B1%E5%A4%A7%E7%99%BA%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%EF%BC%8F%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8Bai%E6%8E%A8%E8%96%A6%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Crecoro%E3%80%8D%EF%BC%89-384670-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%EF%BC%88geekly%EF%BC%89-4499825365?trk=public_jobs_topcard-title",
-   "applyUrl": "https://jp.linkedin.com/jobs/view/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEoneroots-%E3%80%90%E3%83%95%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%80%91ai%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E6%9D%B1%E5%A4%A7%E7%99%BA%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%EF%BC%8F%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8Bai%E6%8E%A8%E8%96%A6%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Crecoro%E3%80%8D%EF%BC%89-384670-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%EF%BC%88geekly%EF%BC%89-4499825365?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "【株式会社oneroots様/【フルリモート】AIエンジニア（東大発ベンチャー／次世代型AI推薦システム「Recoro」）ポジションのご紹介でございます】 【想定年収】800～1000万円 【職務内容】 onerootsのAIエンジニアは、「出会いと別れを科学する」という当社のミッションを、 AIシステムの開発・運用・改善を通じて具現化する中心的な役割を担います。 同社の自社AIサービスにおいて、既存システムの改善・運用、そして新たなAIシステムの構築をお任せします。 特に、推薦システムやマッチングロジックに関心を持つ方を募集しており、 最先端の技術を駆",
+   "jobUrl": "https://in.linkedin.com/jobs/view/snowflake-engineer-at-neurensic-4496844408?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/snowflake-engineer-at-neurensic-4496844408?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-6",
+   "snippet": "Permanent - Full Time Ahmedabad/GiftCity Posted 6 hours ago Website Trading Technologies Multi-asset platform for capital markets We are looking for a Snowflake Full-Stack Engineer to join our Core Data Platform team. In this role, you will own and evolve the Snowflake-native app",
    "descDay": "2026-12-08",
-   "keywordScore": 18,
+   "keywordScore": 45,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
    "fit": {
-    "score": 64,
+    "score": 62,
     "matched": [
      "Python",
-     "SQL",
-     "GCP",
-     "AWS"
+     "FastAPI",
+     "React",
+     "Next.js",
+     "TypeScript",
+     "LLM"
     ],
-    "stretch": [],
-    "why": "4 of your skills appear (Python, SQL, GCP, AWS); title matches your target roles.",
-    "watchOut": "posted by a staffing agency",
-    "workAuth": "not-stated",
-    "source": "heuristic"
+    "stretch": [
+     "Snowflake",
+     "Snowpark",
+     "Snowflake Cortex"
+    ],
+    "why": "Strong full-stack Python and Next.js match, but centered heavily around the Snowflake data platform.",
+    "watchOut": "Candidate lacks dedicated Snowflake database and Snowpark container development experience.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -9141,51 +9001,6 @@
     "watchOut": "Targeted at SDE II level requiring proven ownership over massive distributed Amazon-scale production architectures.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4498959814",
-   "title": "ML Engineer",
-   "company": "Potpie AI",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGZc2_CqYfyPg/company-logo_200_200/B56Zwdr71PK8AI-/0/1770024583004/potpieai_logo?e=2147483647&v=beta&t=4wjK8cDYkAXf8kS_a4M1bXhl5da57kEL6FkLzJLo-Rw",
-   "companyUrl": "https://www.linkedin.com/company/potpieai?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "11-50 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/ml-engineer-at-potpie-ai-4498959814?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/ml-engineer-at-potpie-ai-4498959814?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "About Potpie AI Potpie AI is building AI for enterprise software engineering. We help teams understand complex software, make changes with confidence, and spend less time piecing together how their systems work. Our goal is to make AI useful in the large, long-lived codebases tha",
-   "descDay": "2026-12-07",
-   "keywordScore": 27,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 62,
-    "matched": [
-     "TypeScript",
-     "JavaScript",
-     "Python",
-     "Redis",
-     "LLM",
-     "Vector database"
-    ],
-    "stretch": [
-     "Go"
-    ],
-    "why": "6 of your skills appear (TypeScript, JavaScript, Python, Redis); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Go",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -9819,183 +9634,6 @@
    }
   },
   {
-   "id": "4498942933",
-   "title": "Software Engineer",
-   "company": "Cisco",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFYnR_Zrm87Dg/company-logo_200_200/B56ZnMyVr4HUAI-/0/1760077372453/cisco_logo?e=2147483647&v=beta&t=wMRlDk1RRcz8v2MnLi-WNQ-07NQIVXIdK096CqgMa14",
-   "companyUrl": "https://www.linkedin.com/company/cisco?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498942933?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498942933?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-3",
-   "snippet": "Meet the Team Our team is engineering a next-generation platform infrastructure to enable agentic, closed-loop network automation and orchestration for service providers and large enterprise networks. You will play a crucial role in driving and building the Kubernetes (K8s) infra",
-   "descDay": "2026-12-07",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 59,
-    "matched": [
-     "Python",
-     "SQL",
-     "AWS"
-    ],
-    "stretch": [
-     "Java",
-     "Go",
-     "Kubernetes",
-     "Kafka",
-     "System Design",
-     "CI/CD"
-    ],
-    "why": "3 of your skills appear (Python, SQL, AWS); title matches your target roles; asks for 2-3 yrs — within reach.",
-    "watchOut": "also wants Java, Go, Kubernetes",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4448329565",
-   "title": "Web Developer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4448329565?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4448329565?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Web Developer Project Role Description : Design, build and test web-based applications for various site components and edit site content. Document technical designs and specifications. Research and incorporate updated content for websites. Must have skills : Spring",
-   "descDay": "2026-12-07",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 59,
-    "matched": [
-     "JavaScript",
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [
-     "Spring Boot"
-    ],
-    "why": "3 of your skills appear (JavaScript, SQL, REST API); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "also wants Spring Boot",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4489381687",
-   "title": "Software Engineer",
-   "company": "Appdome",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGub4_RbCu7bA/company-logo_200_200/company-logo_200_200/0/1730386008076/appdome_logo?e=2147483647&v=beta&t=-yhC2ujpcVwhkC_s0oxBZxXzTU92kdzU-4f8GEkIVSM",
-   "companyUrl": "https://www.linkedin.com/company/appdome?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Computer and Network Security",
-   "companySize": "201-500 employees",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 92,
-   "applicantsText": "92",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://il.linkedin.com/jobs/view/software-engineer-at-appdome-4489381687?trk=public_jobs_topcard-title",
-   "applyUrl": "https://il.linkedin.com/jobs/view/software-engineer-at-appdome-4489381687?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2+",
-   "snippet": "Appdome's mission is to protect every mobile app in the world and the people who use them. We are the leader in AI-native mobile business protection, providing cyber and fraud teams with an agentic platform that builds, monitors, and maintains security defenses in Android and iOS",
-   "descDay": "2026-12-07",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 59,
-    "matched": [
-     "Python",
-     "SQL",
-     "LLM"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "3 of your skills appear (Python, SQL, LLM); title matches your target roles; asks for 2+ yrs — within reach.",
-    "watchOut": "also wants Java",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4499849341",
-   "title": "Information Security Engineer - Application Security",
-   "company": "7-Eleven Global Solution Center – India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEhKAsc0i9UgA/company-logo_200_200/company-logo_200_200/0/1719461284612/7_eleven_global_solution_center__india_logo?e=2147483647&v=beta&t=6JJDlNsBISfeEXo-qnPOm3Zh42EjrVfHyObz33DRLEM",
-   "companyUrl": "https://in.linkedin.com/company/7-eleven-global-solution-center-%E2%80%93-india?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Retail",
-   "companySize": "1,001-5,000 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "applicants": 39,
-   "applicantsText": "39",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/information-security-engineer-application-security-at-7-eleven-global-solution-center-%E2%80%93-india-4499849341?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/information-security-engineer-application-security-at-7-eleven-global-solution-center-%E2%80%93-india-4499849341?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3-4",
-   "snippet": "Why Join 7-Eleven Global Solution Center? When you join us, you'll embrace ownership as teams within specific product areas take responsibility for end- to-end solution delivery, supporting local teams and integrating new digital assets. Challenge yourself by contributing to prod",
-   "descDay": "2026-12-08",
-   "keywordScore": 23,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 59,
-    "matched": [
-     "Python",
-     "REST API",
-     "Docker",
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "Java",
-     "Go",
-     "Kubernetes"
-    ],
-    "why": "5 of your skills appear (Python, REST API, Docker, GCP); asks for 3-4 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Java, Go, Kubernetes",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499231767",
    "title": "Engr II Cslt- AI Science",
    "company": "Verizon",
@@ -10569,171 +10207,6 @@
    }
   },
   {
-   "id": "4455927069",
-   "title": "Software Development Engineer II, Amazon",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927069?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927069?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Revolutionize Global Financial Systems with Cutting-Edge Technology Are you passionate about building transformative financial technologies that power global transactions? Join our team and design innovative solutions that will impact millions of customers worldwide, ",
-   "descDay": "2026-12-07",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 56,
-    "matched": [
-     "WebSockets",
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (WebSockets, AWS); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4455922193",
-   "title": "Software Development Engineer II, Amazon",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455922193?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455922193?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Revolutionize Global Financial Systems with Cutting-Edge Technology Are you passionate about building transformative financial technologies that power global transactions? Join our team and design innovative solutions that will impact millions of customers worldwide, ",
-   "descDay": "2026-12-07",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 56,
-    "matched": [
-     "WebSockets",
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (WebSockets, AWS); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4455927070",
-   "title": "Software Development Engineer II, Amazon",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927070?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927070?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Revolutionize Global Financial Systems with Cutting-Edge Technology Are you passionate about building transformative financial technologies that power global transactions? Join our team and design innovative solutions that will impact millions of customers worldwide, ",
-   "descDay": "2026-12-07",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 56,
-    "matched": [
-     "WebSockets",
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (WebSockets, AWS); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498000942",
-   "title": "Software Engineer",
-   "company": "Haystack",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFq9pcJGgSIpw/company-logo_200_200/company-logo_200_200/0/1661435358398/wearehaystack_logo?e=2147483647&v=beta&t=ZAocOwJgBqB-p3iqYOmBRRFTbcQuKjv4F2ZuTVbYg98",
-   "companyUrl": "https://uk.linkedin.com/company/wearehaystack?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "51-200 employees",
-   "location": "Denver Metropolitan Area",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "salary": "$143700 – $194400",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-at-haystack-4498000942?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-at-haystack-4498000942?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "We're hiring on behalf of a Haystack partner! The Role • Build, operate, and scale cutting-edge generative AI and agentic services within secure, isolated, and government cloud environments • Design and deliver massively scalable distributed systems, tools, and applications using",
-   "descDay": "2026-12-07",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 56,
-    "matched": [
-     "Python",
-     "LLM"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "2 of your skills appear (Python, LLM); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "also wants Java",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4496933348",
    "title": "Software Engineer",
    "company": "Epiq",
@@ -11180,6 +10653,99 @@
     "watchOut": "title is outside your usual target roles; also wants Java, Go, LangChain",
     "workAuth": "not-stated",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4499421118",
+   "title": "Software Dev Engineer II, Ads AI Core Infra",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 71,
+   "applicantsText": "71",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-ads-ai-core-infra-at-amazon-4499421118?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-ads-ai-core-infra-at-amazon-4499421118?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Amazon Advertising is one of Amazon's fastest growing and most profitable businesses, and the Ads AI Core Infra team builds the foundation behind it. Our team owns the campaign management systems that capture how advertisers control their advertising, serving hundreds",
+   "descDay": "2026-12-08",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "LLM",
+     "Python",
+     "AWS",
+     "REST API"
+    ],
+    "stretch": [
+     "Distributed systems at scale",
+     "Kafka",
+     "DynamoDB",
+     "OpenSearch"
+    ],
+    "why": "Revolves around agentic AI orchestration and backend service delivery.",
+    "watchOut": "Demands high-concurrency SDE II distributed infrastructure experience beyond candidate's 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4498000942",
+   "title": "Software Engineer",
+   "company": "Haystack",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFq9pcJGgSIpw/company-logo_200_200/company-logo_200_200/0/1661435358398/wearehaystack_logo?e=2147483647&v=beta&t=ZAocOwJgBqB-p3iqYOmBRRFTbcQuKjv4F2ZuTVbYg98",
+   "companyUrl": "https://uk.linkedin.com/company/wearehaystack?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "51-200 employees",
+   "location": "Denver Metropolitan Area",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "salary": "$143700 – $194400",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-at-haystack-4498000942?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-at-haystack-4498000942?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "We're hiring on behalf of a Haystack partner! The Role • Build, operate, and scale cutting-edge generative AI and agentic services within secure, isolated, and government cloud environments • Design and deliver massively scalable distributed systems, tools, and applications using",
+   "descDay": "2026-12-07",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "Python",
+     "LLM",
+     "Docker",
+     "Linux",
+     "REST API"
+    ],
+    "stretch": [
+     "Java",
+     "Government cloud",
+     "Distributed systems at scale"
+    ],
+    "why": "Direct experience building agentic services and GenAI features using Python.",
+    "watchOut": "Requires Java expertise and experience operating within secure government clouds.",
+    "workAuth": "not-stated",
+    "source": "llm"
    }
   },
   {
@@ -11717,45 +11283,6 @@
     "watchOut": "Heavy focus on large-scale distributed data mining usually prioritizes senior Java developers.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4498010733",
-   "title": "LLM Fine-Tuning Engineer (SFT, RL, Distillation)",
-   "company": "Lyzr AI",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFaT10KmnmG_Q/company-logo_200_200/B56aISNch1H0AI-/0/1795601844575/lyzr_platform_logo?e=2147483647&v=beta&t=O5o3MMojKcnX1JMAzNtxHis0--syrgJkJPFM57lOlLo",
-   "companyUrl": "https://www.linkedin.com/company/lyzr-platform?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "201-500 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 98,
-   "applicantsText": "98",
-   "postedAt": "2026-12-06T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/llm-fine-tuning-engineer-sft-rl-distillation-at-lyzr-ai-4498010733?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/llm-fine-tuning-engineer-sft-rl-distillation-at-lyzr-ai-4498010733?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "About Lyzr Lyzr AI is an agent infrastructure platform for enterprises that want to own their intelligence. We are headquartered in New York, with offices in Bengaluru, Jersey City, London and Dubai, and we work with large US and global enterprises. What you'll build We are train",
-   "descDay": "2026-12-07",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
-   "fit": {
-    "score": 52,
-    "matched": [
-     "Python",
-     "LLM",
-     "Docker"
-    ],
-    "stretch": [],
-    "why": "3 of your skills appear (Python, LLM, Docker); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -12342,6 +11869,95 @@
    }
   },
   {
+   "id": "4488882506",
+   "title": "Software Engineer",
+   "company": "Pod",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFZI-aq0KNmJA/company-logo_200_200/B4EZb2nbhcHIAI-/0/1747894254132/pod_point_logo?e=2147483647&v=beta&t=bYU2SACeBsgFAIgBSzB4O9IMz-BXMPn4lvhWtdFWR0M",
+   "companyUrl": "https://uk.linkedin.com/company/poweredbypod?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Energy Technology",
+   "companySize": "201-500 employees",
+   "location": "London, England, United Kingdom",
+   "region": "other",
+   "workMode": "hybrid",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "salary": "$55000 – $70000",
+   "applicants": 73,
+   "applicantsText": "73",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-pod-4488882506?trk=public_jobs_topcard-title",
+   "applyUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-pod-4488882506?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Department: Technology Location: London Compensation: £55,000 - £70,000 / year Description Job Title: Software Engineer Salary: Up to £70,000 DOE Location: Remote or Hybrid (London) We’re Pod – one of the UK’s leading EV charging providers, trusted by over 250,000 customers and p",
+   "descDay": "2026-12-08",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "TypeScript",
+     "Node.js",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "EV charging domain"
+    ],
+    "why": "General software engineering role where broad full-stack capabilities are transferable.",
+    "watchOut": "Job posting lacks technical stack details and expects UK hybrid presence.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4489381687",
+   "title": "Software Engineer",
+   "company": "Appdome",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGub4_RbCu7bA/company-logo_200_200/company-logo_200_200/0/1730386008076/appdome_logo?e=2147483647&v=beta&t=-yhC2ujpcVwhkC_s0oxBZxXzTU92kdzU-4f8GEkIVSM",
+   "companyUrl": "https://www.linkedin.com/company/appdome?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Computer and Network Security",
+   "companySize": "201-500 employees",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 92,
+   "applicantsText": "92",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://il.linkedin.com/jobs/view/software-engineer-at-appdome-4489381687?trk=public_jobs_topcard-title",
+   "applyUrl": "https://il.linkedin.com/jobs/view/software-engineer-at-appdome-4489381687?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2+",
+   "snippet": "Appdome's mission is to protect every mobile app in the world and the people who use them. We are the leader in AI-native mobile business protection, providing cyber and fraud teams with an agentic platform that builds, monitors, and maintains security defenses in Android and iOS",
+   "descDay": "2026-12-07",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "Python",
+     "LLM",
+     "Docker",
+     "REST API"
+    ],
+    "stretch": [
+     "Mobile security",
+     "Android",
+     "iOS",
+     "Deep learning models"
+    ],
+    "why": "Candidate has hands-on experience building AI and agentic software workflows.",
+    "watchOut": "Requires specialized domain knowledge in mobile application security and runtime protection.",
+    "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4489675142",
    "title": "Java Full stack Developer",
    "company": "HTC Global Services",
@@ -12691,6 +12307,147 @@
     "watchOut": "posted by a staffing agency",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4455927069",
+   "title": "Software Development Engineer II, Amazon",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927069?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927069?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Revolutionize Global Financial Systems with Cutting-Edge Technology Are you passionate about building transformative financial technologies that power global transactions? Join our team and design innovative solutions that will impact millions of customers worldwide, ",
+   "descDay": "2026-12-07",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 48,
+    "matched": [
+     "AWS",
+     "SQL",
+     "REST API",
+     "Docker",
+     "Python"
+    ],
+    "stretch": [
+     "Java",
+     "Distributed systems architecture",
+     "Financial systems",
+     "High/Low-level design"
+    ],
+    "why": "Strong full-stack foundations with cloud deployment and relational database experience.",
+    "watchOut": "SDE II scope requires deeper distributed systems design and more years of experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4455922193",
+   "title": "Software Development Engineer II, Amazon",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455922193?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455922193?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Revolutionize Global Financial Systems with Cutting-Edge Technology Are you passionate about building transformative financial technologies that power global transactions? Join our team and design innovative solutions that will impact millions of customers worldwide, ",
+   "descDay": "2026-12-07",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 48,
+    "matched": [
+     "AWS",
+     "SQL",
+     "REST API",
+     "Docker",
+     "Python"
+    ],
+    "stretch": [
+     "Java",
+     "Distributed systems architecture",
+     "Financial systems",
+     "High/Low-level design"
+    ],
+    "why": "Strong full-stack foundations with cloud deployment and relational database experience.",
+    "watchOut": "SDE II scope requires deeper distributed systems design and more years of experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4455927070",
+   "title": "Software Development Engineer II, Amazon",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927070?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-at-amazon-4455927070?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Revolutionize Global Financial Systems with Cutting-Edge Technology Are you passionate about building transformative financial technologies that power global transactions? Join our team and design innovative solutions that will impact millions of customers worldwide, ",
+   "descDay": "2026-12-07",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 48,
+    "matched": [
+     "AWS",
+     "SQL",
+     "REST API",
+     "Docker",
+     "Python"
+    ],
+    "stretch": [
+     "Java",
+     "Distributed systems architecture",
+     "Financial systems",
+     "High/Low-level design"
+    ],
+    "why": "Strong full-stack foundations with cloud deployment and relational database experience.",
+    "watchOut": "SDE II scope requires deeper distributed systems design and more years of experience.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -13896,6 +13653,52 @@
     "why": "Relevant background in LLM features, vector search, and cloud deployments.",
     "watchOut": "Listing is written in Russian and demands senior-level AI infrastructure platform experience.",
     "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4498942933",
+   "title": "Software Engineer",
+   "company": "Cisco",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFYnR_Zrm87Dg/company-logo_200_200/B56ZnMyVr4HUAI-/0/1760077372453/cisco_logo?e=2147483647&v=beta&t=wMRlDk1RRcz8v2MnLi-WNQ-07NQIVXIdK096CqgMa14",
+   "companyUrl": "https://www.linkedin.com/company/cisco?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498942933?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498942933?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-3",
+   "snippet": "Meet the Team Our team is engineering a next-generation platform infrastructure to enable agentic, closed-loop network automation and orchestration for service providers and large enterprise networks. You will play a crucial role in driving and building the Kubernetes (K8s) infra",
+   "descDay": "2026-12-07",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 44,
+    "matched": [
+     "Python",
+     "Docker",
+     "Linux",
+     "REST API"
+    ],
+    "stretch": [
+     "Kubernetes",
+     "Network automation",
+     "Distributed systems",
+     "Infrastructure engineering"
+    ],
+    "why": "General software engineering background with Linux, Python, and container tools.",
+    "watchOut": "Role demands Kubernetes platform and network orchestration infrastructure experience.",
+    "workAuth": "n/a",
     "source": "llm"
    }
   },
@@ -15598,6 +15401,52 @@
    }
   },
   {
+   "id": "4483318686",
+   "title": "Software Engineer II",
+   "company": "Microsoft",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQH32RJQCl3dDQ/company-logo_200_200/B56ZYQ0mrGGoAM-/0/1744038948046/microsoft_logo?e=2147483647&v=beta&t=ts9MGrTk7Lz3R1bmAfzCL8euuuuPWPCoXfdiLA2_IzM",
+   "companyUrl": "https://www.linkedin.com/company/microsoft?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Redmond, WA",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "salary": "$102100 – $202200",
+   "applicants": 116,
+   "applicantsText": "116",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-microsoft-4483318686?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-microsoft-4483318686?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2+, 1+",
+   "snippet": "Overview The AI Infrastructure team is responsible for building and operating large-scale, highly reliable, and efficient GPU infrastructure that powers Microsoft’s AI ecosystem. We host the training and inference platforms behind many of Microsoft’s flagship AI offerings, includ",
+   "descDay": "2026-12-07",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 35,
+    "matched": [
+     "Python",
+     "Docker"
+    ],
+    "stretch": [
+     "Kubernetes",
+     "C++",
+     "Rust",
+     "Go",
+     "GPU infrastructure"
+    ],
+    "why": "Involves Python and AI ecosystems, overlapping with candidate's AI enthusiasm.",
+    "watchOut": "Needs low-level systems and GPU infrastructure engineering rather than web-based applied AI.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4497521582",
    "title": "Software development Engineer II",
    "company": "Tesco Bengaluru",
@@ -16345,6 +16194,93 @@
     "watchOut": "Nothing obvious.",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4499285555",
+   "title": "Software Engineer III - Java Backend",
+   "company": "JPMorganChase",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGxpntCyRgsuA/company-logo_200_200/company-logo_200_200/0/1718711710850/jpmorganchase_logo?e=2147483647&v=beta&t=jVpaGOuR213wacc84Frk4MywiZ_r74Ipw3s26B1BV4w",
+   "companyUrl": "https://www.linkedin.com/company/jpmorganchase?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Financial Services",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-at-jpmorganchase-4499285555?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-at-jpmorganchase-4499285555?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Job Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within the Consumer & Community Bank, you serve as a seasoned member of an agile team to design and delive",
+   "descDay": "2026-12-08",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 32,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "Java",
+     "Spring Boot",
+     "Enterprise Architecture"
+    ],
+    "why": "Aligns on basic backend principles and enterprise API development patterns.",
+    "watchOut": "Position demands senior Java backend expertise, whereas candidate only has basic/learning Java.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4448329565",
+   "title": "Web Developer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-06T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4448329565?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4448329565?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Web Developer Project Role Description : Design, build and test web-based applications for various site components and edit site content. Document technical designs and specifications. Research and incorporate updated content for websites. Must have skills : Spring",
+   "descDay": "2026-12-07",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07",
+   "fit": {
+    "score": 32,
+    "matched": [
+     "REST API",
+     "SQL",
+     "WebSockets"
+    ],
+    "stretch": [
+     "Spring Boot",
+     "Java"
+    ],
+    "why": "Covers general web development fundamentals and REST API design.",
+    "watchOut": "Requires 3+ years and Spring Boot as a core mandatory skill.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -17120,6 +17056,51 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4499825365",
+   "title": "株式会社oneroots 【フルリモート】AIエンジニア（東大発ベンチャー／次世代型AI推薦システム「Recoro」）(384670)",
+   "company": "株式会社ギークリー（GEEKLY）",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGEKSmhqsByCA/company-logo_200_200/B56Z_WHCLmJoAE-/0/1786003596235/_geekly__logo?e=2147483647&v=beta&t=0oW7GJXgq4F5_WK4D-C0_0WOtRbEK3Qyn0F8228fCQE",
+   "companyUrl": "https://www.linkedin.com/company/-geekly-?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "201-500 employees",
+   "location": "Tokyo, Japan",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://jp.linkedin.com/jobs/view/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEoneroots-%E3%80%90%E3%83%95%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%80%91ai%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E6%9D%B1%E5%A4%A7%E7%99%BA%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%EF%BC%8F%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8Bai%E6%8E%A8%E8%96%A6%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Crecoro%E3%80%8D%EF%BC%89-384670-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%EF%BC%88geekly%EF%BC%89-4499825365?trk=public_jobs_topcard-title",
+   "applyUrl": "https://jp.linkedin.com/jobs/view/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEoneroots-%E3%80%90%E3%83%95%E3%83%AB%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%80%91ai%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E6%9D%B1%E5%A4%A7%E7%99%BA%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%EF%BC%8F%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8Bai%E6%8E%A8%E8%96%A6%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Crecoro%E3%80%8D%EF%BC%89-384670-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AE%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%EF%BC%88geekly%EF%BC%89-4499825365?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "【株式会社oneroots様/【フルリモート】AIエンジニア（東大発ベンチャー／次世代型AI推薦システム「Recoro」）ポジションのご紹介でございます】 【想定年収】800～1000万円 【職務内容】 onerootsのAIエンジニアは、「出会いと別れを科学する」という当社のミッションを、 AIシステムの開発・運用・改善を通じて具現化する中心的な役割を担います。 同社の自社AIサービスにおいて、既存システムの改善・運用、そして新たなAIシステムの構築をお任せします。 特に、推薦システムやマッチングロジックに関心を持つ方を募集しており、 最先端の技術を駆",
+   "descDay": "2026-12-08",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 28,
+    "matched": [
+     "Python",
+     "SQL",
+     "GCP",
+     "AWS"
+    ],
+    "stretch": [
+     "Japanese language",
+     "MLOps",
+     "PyTorch",
+     "Recommendation algorithms"
+    ],
+    "why": "Uses Python and SQL within an AI product environment.",
+    "watchOut": "Role is entirely in Japanese and requires specialized ML recommendation research and MLOps.",
+    "workAuth": "restricted",
+    "source": "llm"
    }
   },
   {
@@ -18251,6 +18232,50 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4499849341",
+   "title": "Information Security Engineer - Application Security",
+   "company": "7-Eleven Global Solution Center – India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEhKAsc0i9UgA/company-logo_200_200/company-logo_200_200/0/1719461284612/7_eleven_global_solution_center__india_logo?e=2147483647&v=beta&t=6JJDlNsBISfeEXo-qnPOm3Zh42EjrVfHyObz33DRLEM",
+   "companyUrl": "https://in.linkedin.com/company/7-eleven-global-solution-center-%E2%80%93-india?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Retail",
+   "companySize": "1,001-5,000 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "hybrid",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 39,
+   "applicantsText": "39",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/information-security-engineer-application-security-at-7-eleven-global-solution-center-%E2%80%93-india-4499849341?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/information-security-engineer-application-security-at-7-eleven-global-solution-center-%E2%80%93-india-4499849341?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3-4",
+   "snippet": "Why Join 7-Eleven Global Solution Center? When you join us, you'll embrace ownership as teams within specific product areas take responsibility for end- to-end solution delivery, supporting local teams and integrating new digital assets. Challenge yourself by contributing to prod",
+   "descDay": "2026-12-08",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 22,
+    "matched": [
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Application Security",
+     "SAST/DAST",
+     "Penetration testing",
+     "Vulnerability management"
+    ],
+    "why": "Shares basic web application architecture and API understanding.",
+    "watchOut": "Dedicated AppSec position requiring dedicated cybersecurity credentials candidate lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
