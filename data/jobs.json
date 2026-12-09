@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T13:00:26.009Z",
+ "generatedAt": "2026-12-09T23:34:38.741Z",
  "todayIds": [
   "4496696922",
   "4498199093",
@@ -1555,6 +1555,51 @@
    }
   },
   {
+   "id": "4496473132",
+   "title": "Junior Full-Stack TypeScript Developer",
+   "company": "CoDev Philippines",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHcQJoCM79BYg/company-logo_200_200/B56ZoNtmPMHUAM-/0/1761166648609/codev_philippines_logo?e=2147483647&v=beta&t=ebk4rDJ7P_CF7KrRPJmmwf1P-h8ga6VxeB22z-9at5A",
+   "companyUrl": "https://ph.linkedin.com/company/codev-philippines?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Konsultasyon sa Outsourcing at Offshoring",
+   "companySize": "501 - 1,000 mga empleyado",
+   "location": "Metro Cebu, Central Visayas, Philippines",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 113,
+   "applicantsText": "113",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://ph.linkedin.com/jobs/view/junior-full-stack-typescript-developer-at-codev-philippines-4496473132?trk=public_jobs_topcard-title",
+   "applyUrl": "https://ph.linkedin.com/jobs/view/junior-full-stack-typescript-developer-at-codev-philippines-4496473132?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2-3",
+   "snippet": "Position: Junior Stack TypeScript Developer Work setup: Remote/Full time Work shift: US time zone Experience Level: Junior-Mid Full-stack Developer We are looking for a motivated, resourceful, and technically capable Junior/Mid Full-Stack Developer to join our growing software de",
+   "descDay": "2026-12-08",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 88,
+    "matched": [
+     "TypeScript",
+     "JavaScript",
+     "PostgreSQL",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "IoT protocols",
+     "access control systems"
+    ],
+    "why": "Excellent alignment with candidate's primary TypeScript stack and 2+ years full-stack development experience.",
+    "watchOut": "Targeted domain involves IoT hardware and device monitoring systems.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4498913433",
    "title": "Fullstack Software Engineer",
    "company": "Flexiple",
@@ -2385,6 +2430,52 @@
     "stretch": [],
     "why": "Strong alignment with the candidate's full-stack web development and AI/LLM integration skills.",
     "watchOut": "The company is a training organization which may indicate non-standard software development environments.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4493489745",
+   "title": "Full Stack Software Engineer-Remote",
+   "company": "YO HR Consultancy",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQHJIe_VgA98Rg/company-logo_200_200/company-logo_200_200/0/1630634561418/yo_hr_consultancy_pvt_ltd_logo?e=2147483647&v=beta&t=YIoSGA_aLxj0ejht5xtR6b5nJLANvdpidoS6SfNutcM",
+   "companyUrl": "https://in.linkedin.com/company/yo-hr-consultancy-pvt-ltd?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Business Consulting and Services",
+   "companySize": "51-200 employees",
+   "location": "India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Contract",
+   "salary": "$50 – $100",
+   "applicants": 174,
+   "applicantsText": "174",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-remote-at-yo-hr-consultancy-4493489745?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-remote-at-yo-hr-consultancy-4493489745?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Full-Stack Software Engineer Role Type: Contractor Location: Global, Fully Remote Commitment: Approximately 15 Hours per Week Schedule: Flexible About The Role We are seeking skilled Full-Stack Software Engineers to contribute to an AI training project focused on software develop",
+   "descDay": "2026-12-08",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 85,
+    "matched": [
+     "JavaScript",
+     "TypeScript",
+     "Python",
+     "React",
+     "Node.js",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Polyglot translation"
+    ],
+    "why": "Candidate's multi-stack full-stack web background directly fits evaluating and debugging full-stack code tasks.",
+    "watchOut": "Part-time contractor arrangement (15 hours/week) for AI training tasks.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -3893,6 +3984,53 @@
     "why": "Strong technical fit with TypeScript, Node.js, and building AI-assisted developer tools.",
     "watchOut": "Position explicitly specifies candidates based in Canada, implying geographical work authorization limits.",
     "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4498678599",
+   "title": "Agentic Backend Engineer - Orchestration",
+   "company": "Ericsson",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQE4si5Pr9mLOw/company-logo_200_200/B4DZ1CtTDxJQAI-/0/1774940664616/ericsson_logo?e=2147483647&v=beta&t=p8kyjpkUv-B8PXUC-wmyC5rjkczwB8UeNTkck3DVLuE",
+   "companyUrl": "https://se.linkedin.com/company/ericsson?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Telekommunikation",
+   "companySize": "Fler än 10 001 anställda",
+   "location": "Gurgaon, Haryana, India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/agentic-backend-engineer-orchestration-at-ericsson-4498678599?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/agentic-backend-engineer-orchestration-at-ericsson-4498678599?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Join our Team About this opportunity: As an Agentic Backend Engineer — Orchestration & Context, you will implement agent execution services and the context/session fabric used to assemble and maintain a coherent troubleshooting investigation. You will develop context and session ",
+   "descDay": "2026-12-08",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "Python",
+     "FastAPI",
+     "LLM",
+     "RAG",
+     "Docker",
+     "REST API",
+     "RabbitMQ"
+    ],
+    "stretch": [
+     "LangGraph",
+     "LangChain",
+     "LlamaIndex"
+    ],
+    "why": "Great match for candidate's Python/FastAPI backend background and applied LLM context management work.",
+    "watchOut": "Requires specific familiarity with agentic frameworks and complex state orchestration.",
+    "workAuth": "n/a",
     "source": "llm"
    }
   },
@@ -7511,6 +7649,51 @@
     ],
     "why": "Fits hands-on GenAI, RAG pipeline, and vector retrieval experience.",
     "watchOut": "Demands ML fine-tuning (LoRA/QLoRA), deep quantization, and hybrid location in San Diego.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4498674743",
+   "title": "Agentic Backend Eng - Closed-Loop Auto",
+   "company": "Ericsson",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQE4si5Pr9mLOw/company-logo_200_200/B4DZ1CtTDxJQAI-/0/1774940664616/ericsson_logo?e=2147483647&v=beta&t=p8kyjpkUv-B8PXUC-wmyC5rjkczwB8UeNTkck3DVLuE",
+   "companyUrl": "https://se.linkedin.com/company/ericsson?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Telekommunikation",
+   "companySize": "Fler än 10 001 anställda",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/agentic-backend-eng-closed-loop-auto-at-ericsson-4498674743?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/agentic-backend-eng-closed-loop-auto-at-ericsson-4498674743?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Join our Team About this opportunity: As an Agentic Backend Engineer — Closed-Loop Automation, you will build the controlled path from troubleshooting recommendations to approved actions, verification and recovery. You will develop action execution and verification services, appr",
+   "descDay": "2026-12-08",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 70,
+    "matched": [
+     "Python",
+     "REST API",
+     "Docker",
+     "WebSockets"
+    ],
+    "stretch": [
+     "Workflow engines",
+     "State machines",
+     "Compensation patterns",
+     "Go"
+    ],
+    "why": "Strong backend automation alignment using Python APIs and reliability patterns.",
+    "watchOut": "Heavily reliant on enterprise workflow engines and rollback patterns candidate hasn't documented.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -11826,6 +12009,100 @@
    }
   },
   {
+   "id": "4499402643",
+   "title": "Applied AI/ML Engineer",
+   "company": "Scion Staffing",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQGFcGPY11BbBg/company-logo_200_200/company-logo_200_200/0/1631334156611?e=2147483647&v=beta&t=bFWFmjqbUwWdBS50f5hcy-_ar8xkt_KubXmXj4Yz0gg",
+   "companyUrl": "https://www.linkedin.com/company/scion-staffing?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "201-500 employees",
+   "location": "San Francisco, CA",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-scion-staffing-4499402643?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-scion-staffing-4499402643?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2-7",
+   "snippet": "Scion Technology has been engaged to conduct a search for an experienced Applied AI/ML Engineer for our client, a technology-driven organization focused on developing production-grade AI solutions! This is a full-time, direct hire position offering a remote schedule. Position Ove",
+   "descDay": "2026-12-08",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 55,
+    "matched": [
+     "Python",
+     "LLM",
+     "RAG",
+     "Docker",
+     "Vector database"
+    ],
+    "stretch": [
+     "Enterprise ML training",
+     "predictive modeling",
+     "feature pipelines",
+     "MLOps"
+    ],
+    "why": "Touches candidate's LLM expertise but heavily centers on enterprise predictive modeling pipelines.",
+    "watchOut": "Position demands traditional data science model lifecycle management beyond wrapper APIs.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4499266641",
+   "title": "React Front end developer",
+   "company": "Kassavirtanen Oy",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQH9vgDeTx4_7w/company-logo_200_200/B56ZYaTXLmGcAI-/0/1744198005967/kassavirtanen_logo?e=2147483647&v=beta&t=OCMhbY_0dvUuOlE5x63ym7yV21YhF00jsAkxneYxbGw",
+   "companyUrl": "https://fi.linkedin.com/company/kassavirtanen?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Talouspalvelut",
+   "companySize": "2-10 employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/react-front-end-developer-at-kassavirtanen-oy-4499266641?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/react-front-end-developer-at-kassavirtanen-oy-4499266641?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 1+",
+   "snippet": "Are you a talented back-end developer with minimum 3 year experience in REACT and REDUX SAGA who has an unbeatable can-do attitude? If your answer is yes, WE WANT YOU! We are looking for a motivated and creative back-end software developer with a minimum 1 year experience to join",
+   "descDay": "2026-12-08",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 55,
+    "matched": [
+     "React",
+     "JavaScript",
+     "TypeScript",
+     "SQL"
+    ],
+    "stretch": [
+     "C#",
+     ".NET",
+     "Redux Saga",
+     "React Native",
+     "Azure"
+    ],
+    "why": "Candidate brings strong React skills for this frontend opening.",
+    "watchOut": "The role requires C#/.NET backend and Redux Saga which candidate lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4477849362",
    "title": "Forward Deployed Engineer - Public Sector",
    "company": "Salesforce",
@@ -12639,6 +12916,50 @@
    }
   },
   {
+   "id": "4497401715",
+   "title": "Data Engineer",
+   "company": "NielsenIQ",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFYnX3PRbPkfw/company-logo_200_200/company-logo_200_200/0/1718743296595/nielseniq_logo?e=2147483647&v=beta&t=qsKkCTnibwRKrH0vmzsvOj5eskwL-fLuFzD-h3EL3ls",
+   "companyUrl": "https://www.linkedin.com/company/nielseniq?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Information Services",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 122,
+   "applicantsText": "122",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-nielseniq-4497401715?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-nielseniq-4497401715?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2-3",
+   "snippet": "NIQ is the world’s leading consumer intelligence company, delivering the most complete understanding of consumer buying behavior and revealing new pathways to growth. In 2023, NIQ combined with GfK, bringing together the two industry leaders with unparalleled global reach. With a",
+   "descDay": "2026-12-08",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "Python",
+     "PostgreSQL",
+     "SQL"
+    ],
+    "stretch": [
+     "PySpark",
+     "Apache Iceberg",
+     "ETL Pipelines"
+    ],
+    "why": "Candidate possesses relevant Python and PostgreSQL skills within the requested 2-3 year bracket.",
+    "watchOut": "Candidate is a full-stack engineer lacking dedicated PySpark and big data pipeline experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4488892337",
    "title": "AI / ML Engineer",
    "company": "Accenture in India",
@@ -12834,180 +13155,6 @@
     "why": "4 of your skills appear (Node.js, JavaScript, LLM, AWS); asks for 3+ yrs — within reach.",
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4499809169",
-   "title": "Azure DevOps Engineer",
-   "company": "EY",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_200_200/company-logo_200_200/0/1630570672166/ernstandyoung_logo?e=2147483647&v=beta&t=JIcVOHSv0_Vs4OJIm_dclzACTmFL5-wIcP2BXBKKlzc",
-   "companyUrl": "https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "Professional Services",
-   "companySize": "10,001+ employees",
-   "location": "Kochi, Kerala, India",
-   "region": "kochi",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 42,
-   "applicantsText": "42",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-ey-4499809169?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-ey-4499809169?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-6",
-   "snippet": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build ",
-   "descDay": "2026-12-08",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Node.js",
-     "Python",
-     "REST API",
-     "Docker"
-    ],
-    "stretch": [
-     "Kubernetes",
-     "Terraform",
-     "CI/CD"
-    ],
-    "why": "4 of your skills appear (Node.js, Python, REST API, Docker); asks for 3-6 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Kubernetes, Terraform, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4496473132",
-   "title": "Junior Full-Stack TypeScript Developer",
-   "company": "CoDev Philippines",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHcQJoCM79BYg/company-logo_200_200/B56ZoNtmPMHUAM-/0/1761166648609/codev_philippines_logo?e=2147483647&v=beta&t=ebk4rDJ7P_CF7KrRPJmmwf1P-h8ga6VxeB22z-9at5A",
-   "companyUrl": "https://ph.linkedin.com/company/codev-philippines?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Konsultasyon sa Outsourcing at Offshoring",
-   "companySize": "501 - 1,000 mga empleyado",
-   "location": "Metro Cebu, Central Visayas, Philippines",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "applicants": 113,
-   "applicantsText": "113",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://ph.linkedin.com/jobs/view/junior-full-stack-typescript-developer-at-codev-philippines-4496473132?trk=public_jobs_topcard-title",
-   "applyUrl": "https://ph.linkedin.com/jobs/view/junior-full-stack-typescript-developer-at-codev-philippines-4496473132?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2-3",
-   "snippet": "Position: Junior Stack TypeScript Developer Work setup: Remote/Full time Work shift: US time zone Experience Level: Junior-Mid Full-stack Developer We are looking for a motivated, resourceful, and technically capable Junior/Mid Full-Stack Developer to join our growing software de",
-   "descDay": "2026-12-08",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "TypeScript",
-     "JavaScript",
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "4 of your skills appear (TypeScript, JavaScript, SQL, REST API); asks for 2-3 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants CI/CD",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498625179",
-   "title": "Machine Learning Engineer",
-   "company": "Evlo AI",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQF_OpNqhKfEZg/company-logo_200_200/B56Z75vFBaHIAE-/0/1782306328864/evlo_ai_logo?e=2147483647&v=beta&t=NuzGNzms7_kdPs_kr_AV1rYd6RMdkstDbjTxh3QEHJ4",
-   "companyUrl": "https://www.linkedin.com/company/evlo-ai?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "11-50 employees",
-   "location": "Phoenix, AZ",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 131,
-   "applicantsText": "131",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4498625179?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4498625179?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-8",
-   "snippet": "About The Role The role builds and ships production ML systems end-to-end: from model prototyping and experimentation to deployed inference services handling real traffic at scale. Working with senior data scientists and infrastructure engineers, the focus is on the hard problems",
-   "descDay": "2026-12-08",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Python",
-     "Docker",
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "Kubernetes",
-     "CI/CD"
-    ],
-    "why": "4 of your skills appear (Python, Docker, GCP, AWS); asks for 3-8 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Kubernetes, CI/CD",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4499402643",
-   "title": "Applied AI/ML Engineer",
-   "company": "Scion Staffing",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQGFcGPY11BbBg/company-logo_200_200/company-logo_200_200/0/1631334156611?e=2147483647&v=beta&t=bFWFmjqbUwWdBS50f5hcy-_ar8xkt_KubXmXj4Yz0gg",
-   "companyUrl": "https://www.linkedin.com/company/scion-staffing?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "201-500 employees",
-   "location": "San Francisco, CA",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-scion-staffing-4499402643?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-scion-staffing-4499402643?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2-7",
-   "snippet": "Scion Technology has been engaged to conduct a search for an experienced Applied AI/ML Engineer for our client, a technology-driven organization focused on developing production-grade AI solutions! This is a full-time, direct hire position offering a remote schedule. Position Ove",
-   "descDay": "2026-12-08",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Python",
-     "LLM"
-    ],
-    "stretch": [
-     "LangChain",
-     "LlamaIndex"
-    ],
-    "why": "2 of your skills appear (Python, LLM); title matches your target roles; asks for 2-7 yrs — within reach.",
-    "watchOut": "also wants LangChain, LlamaIndex; posted by a staffing agency",
-    "workAuth": "not-stated",
     "source": "heuristic"
    }
   },
@@ -13497,6 +13644,48 @@
     ],
     "why": "Position focuses heavily on infrastructure reliability, incident response, and Terraform automation rather than web/AI development.",
     "watchOut": "Focuses on SRE and infrastructure operations rather than software development.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4497420613",
+   "title": "TE-33549-40998-Growth-Associate Software Engineer II (IND)",
+   "company": "Carelon Global Solutions India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFew950LxA_Sg/company-logo_200_200/company-logo_200_200/0/1726687065239/carelon_global_solutions_in_logo?e=2147483647&v=beta&t=QQd2fA15kbZNbHFF4LxWiorVxrDhb_j-l3T4xciJYq0",
+   "companyUrl": "https://www.linkedin.com/company/carelon-global-solutions-in?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru South, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 26,
+   "applicantsText": "26",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/te-33549-40998-growth-associate-software-engineer-ii-ind-at-carelon-global-solutions-india-4497420613?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/te-33549-40998-growth-associate-software-engineer-ii-ind-at-carelon-global-solutions-india-4497420613?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Position Title TE-33549-40998-Growth-Associate Software Engineer II (IND) Job Family IFT > Engineering /Dev Shift Job Description: Job Type Full time Show more Show less",
+   "descDay": "2026-12-08",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "JavaScript",
+     "TypeScript",
+     "Node.js",
+     "REST API"
+    ],
+    "stretch": [
+     "Unspecified Core Stack"
+    ],
+    "why": "The Associate Software Engineer II title matches candidate's 2.25 years of experience.",
+    "watchOut": "Job description contains no stack details, making exact technical fit unverifiable.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -14259,15 +14448,20 @@
    "fit": {
     "score": 48,
     "matched": [
-     "WebSockets"
+     "REST API",
+     "SQL",
+     "Docker",
+     "RabbitMQ"
     ],
     "stretch": [
-     "Go"
+     "Java",
+     "Distributed systems at scale",
+     "Tier-1 billing architecture"
     ],
-    "why": "1 of your skills appear (WebSockets); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "also wants Go",
+    "why": "Candidate possesses backend foundations, but Amazon SDE II expects senior-level high-scale distributed systems experience.",
+    "watchOut": "Experience gap and lack of strong Java or C++ core systems background.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -14444,6 +14638,50 @@
     ],
     "why": "Candidate has database and BigQuery knowledge but lacks dedicated enterprise data architecture experience.",
     "watchOut": "Mid to senior role focused on analytical data modeling rather than backend or AI software development.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4499842096",
+   "title": "App Development & Integrations Engineer",
+   "company": "Fortee",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGcjK4_PvbGOw/company-logo_200_200/B4EZ9DVhiGJgAE-/0/1783541143905/fortee_erp_logo?e=2147483647&v=beta&t=Zxw4ijUHTyJDQPO1LjdKVUvfgULDKAYgXEn9UiuLo-o",
+   "companyUrl": "https://uk.linkedin.com/company/fortee-erp?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "1,001-5,000 employees",
+   "location": "Bengaluru East, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 31,
+   "applicantsText": "31",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/app-development-integrations-engineer-at-fortee-4499842096?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/app-development-integrations-engineer-at-fortee-4499842096?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "App Development and Integrations (Customisation) Engineer delivers customised ERP solutions that meet defined customer requirements. The role works within established frameworks and completes development and integration tasks with growing independence. The Professional analyses b",
+   "descDay": "2026-12-08",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 48,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Linux"
+    ],
+    "stretch": [
+     "Java",
+     "ERP Workflows",
+     "ERP Customization"
+    ],
+    "why": "Matches experience level and requires building REST API integrations and databases.",
+    "watchOut": "Heavily requires practical Java and ERP systems knowledge; candidate's Java is basic.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -15502,6 +15740,49 @@
    }
   },
   {
+   "id": "4242245553",
+   "title": "Intermediate Application Developer - Full Stack Dot Net(Angular + .net core)",
+   "company": "UPS",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
+   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Truck Transportation",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/intermediate-application-developer-full-stack-dot-net-angular-%2B-net-core-at-ups-4242245553?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/intermediate-application-developer-full-stack-dot-net-angular-%2B-net-core-at-ups-4242245553?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page. Découvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opp",
+   "descDay": "2026-12-08",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 45,
+    "matched": [
+     "Angular",
+     "JavaScript",
+     "TypeScript",
+     "SQL"
+    ],
+    "stretch": [
+     ".NET Core",
+     "C#"
+    ],
+    "why": "Candidate covers Angular frontend requirements but lacks the essential .NET Core backend technology.",
+    "watchOut": "Core backend stack is .NET/C#, which the candidate does not have.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4498942933",
    "title": "Software Engineer",
    "company": "Cisco",
@@ -15672,49 +15953,6 @@
    }
   },
   {
-   "id": "4498678599",
-   "title": "Agentic Backend Engineer - Orchestration",
-   "company": "Ericsson",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQE4si5Pr9mLOw/company-logo_200_200/B4DZ1CtTDxJQAI-/0/1774940664616/ericsson_logo?e=2147483647&v=beta&t=p8kyjpkUv-B8PXUC-wmyC5rjkczwB8UeNTkck3DVLuE",
-   "companyUrl": "https://se.linkedin.com/company/ericsson?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Telekommunikation",
-   "companySize": "Fler än 10 001 anställda",
-   "location": "Gurgaon, Haryana, India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/agentic-backend-engineer-orchestration-at-ericsson-4498678599?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/agentic-backend-engineer-orchestration-at-ericsson-4498678599?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Join our Team About this opportunity: As an Agentic Backend Engineer — Orchestration & Context, you will implement agent execution services and the context/session fabric used to assemble and maintain a coherent troubleshooting investigation. You will develop context and session ",
-   "descDay": "2026-12-08",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "Python",
-     "Docker"
-    ],
-    "stretch": [
-     "Go",
-     "LangChain",
-     "LlamaIndex",
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (Python, Docker); title matches your target roles.",
-    "watchOut": "also wants Go, LangChain, LlamaIndex",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4490584194",
    "title": "Software Engineer III ( Java, AWS, SQL)",
    "company": "JPMorganChase",
@@ -15754,6 +15992,53 @@
     "watchOut": "also wants Java, System Design, CI/CD",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4498625179",
+   "title": "Machine Learning Engineer",
+   "company": "Evlo AI",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQF_OpNqhKfEZg/company-logo_200_200/B56Z75vFBaHIAE-/0/1782306328864/evlo_ai_logo?e=2147483647&v=beta&t=NuzGNzms7_kdPs_kr_AV1rYd6RMdkstDbjTxh3QEHJ4",
+   "companyUrl": "https://www.linkedin.com/company/evlo-ai?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "11-50 employees",
+   "location": "Phoenix, AZ",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 131,
+   "applicantsText": "131",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4498625179?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4498625179?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-8",
+   "snippet": "About The Role The role builds and ships production ML systems end-to-end: from model prototyping and experimentation to deployed inference services handling real traffic at scale. Working with senior data scientists and infrastructure engineers, the focus is on the hard problems",
+   "descDay": "2026-12-08",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 42,
+    "matched": [
+     "Python",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "PySpark",
+     "MLOps",
+     "Model training",
+     "SageMaker",
+     "MLflow",
+     "Model quantization"
+    ],
+    "why": "Role is focused on low-level ML training and infrastructure rather than applied LLM integration.",
+    "watchOut": "Requires deep production ML model training and MLOps experience.",
+    "workAuth": "restricted",
+    "source": "llm"
    }
   },
   {
@@ -16981,49 +17266,6 @@
    }
   },
   {
-   "id": "4242239995",
-   "title": "Intermediate Applications Developer - IBM Design Studio, Middleware Protocols",
-   "company": "UPS",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
-   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Truck Transportation",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 86,
-   "applicantsText": "86",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/intermediate-applications-developer-ibm-design-studio-middleware-protocols-at-ups-4242239995?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/intermediate-applications-developer-ibm-design-studio-middleware-protocols-at-ups-4242239995?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "Before you apply to a job, select your language preference from the options available at the top right of this page. Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented tea",
-   "descDay": "2026-12-08",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 39,
-    "matched": [
-     "Python",
-     "SQL",
-     "Docker"
-    ],
-    "stretch": [
-     "Java",
-     "Kubernetes"
-    ],
-    "why": "3 of your skills appear (Python, SQL, Docker); asks for 3-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Java, Kubernetes",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4497860439",
    "title": "Senior Software Engineer - Backend (Java))",
    "company": "PayPal",
@@ -17566,83 +17808,6 @@
     "stretch": [],
     "why": "1 of your skills appear (REST API); title matches your target roles.",
     "watchOut": "posted by a staffing agency",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4242245553",
-   "title": "Intermediate Application Developer - Full Stack Dot Net(Angular + .net core)",
-   "company": "UPS",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
-   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Truck Transportation",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/intermediate-application-developer-full-stack-dot-net-angular-%2B-net-core-at-ups-4242245553?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/intermediate-application-developer-full-stack-dot-net-angular-%2B-net-core-at-ups-4242245553?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page. Découvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opp",
-   "descDay": "2026-12-08",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "Angular"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (Angular); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498674743",
-   "title": "Agentic Backend Eng - Closed-Loop Auto",
-   "company": "Ericsson",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQE4si5Pr9mLOw/company-logo_200_200/B4DZ1CtTDxJQAI-/0/1774940664616/ericsson_logo?e=2147483647&v=beta&t=p8kyjpkUv-B8PXUC-wmyC5rjkczwB8UeNTkck3DVLuE",
-   "companyUrl": "https://se.linkedin.com/company/ericsson?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Telekommunikation",
-   "companySize": "Fler än 10 001 anställda",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/agentic-backend-eng-closed-loop-auto-at-ericsson-4498674743?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/agentic-backend-eng-closed-loop-auto-at-ericsson-4498674743?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Join our Team About this opportunity: As an Agentic Backend Engineer — Closed-Loop Automation, you will build the controlled path from troubleshooting recommendations to approved actions, verification and recovery. You will develop action execution and verification services, appr",
-   "descDay": "2026-12-08",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "Java",
-     "Go"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "also wants Java, Go",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -18450,42 +18615,6 @@
    }
   },
   {
-   "id": "4493489745",
-   "title": "Full Stack Software Engineer-Remote",
-   "company": "YO HR Consultancy",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQHJIe_VgA98Rg/company-logo_200_200/company-logo_200_200/0/1630634561418/yo_hr_consultancy_pvt_ltd_logo?e=2147483647&v=beta&t=YIoSGA_aLxj0ejht5xtR6b5nJLANvdpidoS6SfNutcM",
-   "companyUrl": "https://in.linkedin.com/company/yo-hr-consultancy-pvt-ltd?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Business Consulting and Services",
-   "companySize": "51-200 employees",
-   "location": "India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Contract",
-   "salary": "$50 – $100",
-   "applicants": 174,
-   "applicantsText": "174",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-remote-at-yo-hr-consultancy-4493489745?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-remote-at-yo-hr-consultancy-4493489745?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Full-Stack Software Engineer Role Type: Contractor Location: Global, Fully Remote Commitment: Approximately 15 Hours per Week Schedule: Flexible About The Role We are seeking skilled Full-Stack Software Engineers to contribute to an AI training project focused on software develop",
-   "descDay": "2026-12-08",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 33,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499285555",
    "title": "Software Engineer III - Java Backend",
    "company": "JPMorganChase",
@@ -18867,42 +18996,50 @@
    }
   },
   {
-   "id": "4499266641",
-   "title": "React Front end developer",
-   "company": "Kassavirtanen Oy",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQH9vgDeTx4_7w/company-logo_200_200/B56ZYaTXLmGcAI-/0/1744198005967/kassavirtanen_logo?e=2147483647&v=beta&t=OCMhbY_0dvUuOlE5x63ym7yV21YhF00jsAkxneYxbGw",
-   "companyUrl": "https://fi.linkedin.com/company/kassavirtanen?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Talouspalvelut",
-   "companySize": "2-10 employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
+   "id": "4499809169",
+   "title": "Azure DevOps Engineer",
+   "company": "EY",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_200_200/company-logo_200_200/0/1630570672166/ernstandyoung_logo?e=2147483647&v=beta&t=JIcVOHSv0_Vs4OJIm_dclzACTmFL5-wIcP2BXBKKlzc",
+   "companyUrl": "https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "Professional Services",
+   "companySize": "10,001+ employees",
+   "location": "Kochi, Kerala, India",
+   "region": "kochi",
    "workMode": "unknown",
-   "seniority": "Not Applicable",
+   "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/react-front-end-developer-at-kassavirtanen-oy-4499266641?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/react-front-end-developer-at-kassavirtanen-oy-4499266641?trk=public_jobs_topcard-title",
+   "applicants": 42,
+   "applicantsText": "42",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-ey-4499809169?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-ey-4499809169?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "yearsRequired": "3+, 1+",
-   "snippet": "Are you a talented back-end developer with minimum 3 year experience in REACT and REDUX SAGA who has an unbeatable can-do attitude? If your answer is yes, WE WANT YOU! We are looking for a motivated and creative back-end software developer with a minimum 1 year experience to join",
+   "yearsRequired": "3-6",
+   "snippet": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build ",
    "descDay": "2026-12-08",
-   "keywordScore": 9,
+   "keywordScore": 18,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
    "fit": {
-    "score": 31,
+    "score": 30,
     "matched": [
-     "React",
-     "SQL"
+     "Docker",
+     "CI/CD"
     ],
-    "stretch": [],
-    "why": "2 of your skills appear (React, SQL); asks for 3+, 1+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
+    "stretch": [
+     "Azure",
+     "Azure DevOps",
+     "AKS",
+     "Kubernetes",
+     "Terraform",
+     "Bicep",
+     "Helm"
+    ],
+    "why": "Role is dedicated to Azure cloud infrastructure, whereas candidate's background is primarily application engineering with GCP and AWS.",
+    "watchOut": "Candidate lacks core Microsoft Azure and infrastructure-as-code expertise.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -19808,115 +19945,46 @@
    }
   },
   {
-   "id": "4490606231",
-   "title": "SAP ABAP Developer",
-   "company": "ASSA ABLOY Group",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHlKIcJ3xmy5Q/company-logo_200_200/B4DZzhOYRhGoAI-/0/1773305169424/assaabloy_logo?e=2147483647&v=beta&t=GLTvN1KqaLEyXFvFtYOsIaqUvIvmlpHiwkqQssmGrdY",
-   "companyUrl": "https://se.linkedin.com/company/assaabloy?trk=public_jobs_topcard-org-name",
+   "id": "4242239995",
+   "title": "Intermediate Applications Developer - IBM Design Studio, Middleware Protocols",
+   "company": "UPS",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
+   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
    "companyType": "product",
-   "companyIndustry": "Byggmaterial, partihandel",
-   "companySize": "Fler än 10 001 anställda",
+   "companyIndustry": "Truck Transportation",
+   "companySize": "10,001+ employees",
    "location": "Chennai, Tamil Nadu, India",
    "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Associate",
+   "workMode": "hybrid",
+   "seniority": "Not Applicable",
    "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-07T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/sap-abap-developer-at-assa-abloy-group-4490606231?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/sap-abap-developer-at-assa-abloy-group-4490606231?trk=public_jobs_topcard-title",
+   "applicants": 86,
+   "applicantsText": "86",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/intermediate-applications-developer-ibm-design-studio-middleware-protocols-at-ups-4242239995?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/intermediate-applications-developer-ibm-design-studio-middleware-protocols-at-ups-4242239995?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "yearsRequired": "3-5, 2+",
-   "snippet": "SAP ABAP Developer Position Primary Job Purpose We are seeking an SAP ABAP Developer to support, maintain, enhance, and optimize SAP applications within a global SAP S/4HANA landscape. The role focuses on Application Management Services (AMS), including incident resolution, servi",
+   "yearsRequired": "3-5",
+   "snippet": "Before you apply to a job, select your language preference from the options available at the top right of this page. Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented tea",
    "descDay": "2026-12-08",
-   "keywordScore": 5,
+   "keywordScore": 14,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
    "fit": {
-    "score": 28,
+    "score": 25,
     "matched": [
      "REST API"
     ],
     "stretch": [
-     "Go"
+     "IBM Design Studio",
+     "B2B Middleware",
+     "A2A integration",
+     "Enterprise middleware protocols"
     ],
-    "why": "1 of your skills appear (REST API); asks for 3-5, 2+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Go",
+    "why": "The position demands specialized IBM middleware and B2B integration tools entirely distinct from candidate's stack.",
+    "watchOut": "Candidate lacks IBM middleware and legacy enterprise support experience.",
     "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4473654788",
-   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
-   "company": "Walmart Global Tech India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEC3n4yU_w6bQ/company-logo_200_200/company-logo_200_200/0/1630541053165/walmartglobaltechindia_logo?e=2147483647&v=beta&t=mUfRB0pFGLSp_pao2T-YZ2Zo__puGsNB51SmNPsHlzM",
-   "companyUrl": "https://in.linkedin.com/company/walmartglobaltechindia?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 184,
-   "applicantsText": "184",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/distinguished-software-engineer-at-walmart-global-tech-india-4473654788?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/distinguished-software-engineer-at-walmart-global-tech-india-4473654788?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "System-Level Technical Leadership Owns the execution for specific services, platforms, or pipelines within a larger domain, delivering with architectural integrity and reliability. Translates the domain-level strategy into system-level implementation, facilitating alignment acros",
-   "descDay": "2026-12-08",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 28,
-    "matched": [],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497420613",
-   "title": "TE-33549-40998-Growth-Associate Software Engineer II (IND)",
-   "company": "Carelon Global Solutions India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFew950LxA_Sg/company-logo_200_200/company-logo_200_200/0/1726687065239/carelon_global_solutions_in_logo?e=2147483647&v=beta&t=QQd2fA15kbZNbHFF4LxWiorVxrDhb_j-l3T4xciJYq0",
-   "companyUrl": "https://www.linkedin.com/company/carelon-global-solutions-in?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru South, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 26,
-   "applicantsText": "26",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/te-33549-40998-growth-associate-software-engineer-ii-ind-at-carelon-global-solutions-india-4497420613?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/te-33549-40998-growth-associate-software-engineer-ii-ind-at-carelon-global-solutions-india-4497420613?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Position Title TE-33549-40998-Growth-Associate Software Engineer II (IND) Job Family IFT > Engineering /Dev Shift Job Description: Job Type Full time Show more Show less",
-   "descDay": "2026-12-08",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 28,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "thin job description",
-    "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -20574,81 +20642,45 @@
    }
   },
   {
-   "id": "4499842096",
-   "title": "App Development & Integrations Engineer",
-   "company": "Fortee",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGcjK4_PvbGOw/company-logo_200_200/B4EZ9DVhiGJgAE-/0/1783541143905/fortee_erp_logo?e=2147483647&v=beta&t=Zxw4ijUHTyJDQPO1LjdKVUvfgULDKAYgXEn9UiuLo-o",
-   "companyUrl": "https://uk.linkedin.com/company/fortee-erp?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "1,001-5,000 employees",
-   "location": "Bengaluru East, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 31,
-   "applicantsText": "31",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/app-development-integrations-engineer-at-fortee-4499842096?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/app-development-integrations-engineer-at-fortee-4499842096?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "App Development and Integrations (Customisation) Engineer delivers customised ERP solutions that meet defined customer requirements. The role works within established frameworks and completes development and integration tasks with growing independence. The Professional analyses b",
-   "descDay": "2026-12-08",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 23,
-    "matched": [
-     "REST API"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "1 of your skills appear (REST API); asks for 2-4 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Java",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497401715",
-   "title": "Data Engineer",
-   "company": "NielsenIQ",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFYnX3PRbPkfw/company-logo_200_200/company-logo_200_200/0/1718743296595/nielseniq_logo?e=2147483647&v=beta&t=qsKkCTnibwRKrH0vmzsvOj5eskwL-fLuFzD-h3EL3ls",
-   "companyUrl": "https://www.linkedin.com/company/nielseniq?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Information Services",
+   "id": "4497429278",
+   "title": "Data Engineer-Data Modeling",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
    "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Entry level",
+   "location": "Kochi, Kerala, India",
+   "region": "kochi",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 122,
-   "applicantsText": "122",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
    "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-nielseniq-4497401715?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-nielseniq-4497401715?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2-3",
-   "snippet": "NIQ is the world’s leading consumer intelligence company, delivering the most complete understanding of consumer buying behavior and revealing new pathways to growth. In 2023, NIQ combined with GfK, bringing together the two industry leaders with unparalleled global reach. With a",
+   "jobUrl": "https://in.linkedin.com/jobs/view/data-engineer-data-modeling-at-ibm-4497429278?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-data-modeling-at-ibm-4497429278?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
    "descDay": "2026-12-08",
    "keywordScore": 5,
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
    "fit": {
-    "score": 23,
+    "score": 25,
     "matched": [
      "SQL"
     ],
-    "stretch": [],
-    "why": "1 of your skills appear (SQL); asks for 2-3 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
+    "stretch": [
+     "Data Modeling",
+     "ERWin",
+     "MDM",
+     "ETL"
+    ],
+    "why": "Candidate has foundational relational database and SQL experience.",
+    "watchOut": "Position demands specialized enterprise data modeling and MDM tooling candidate lacks.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -21001,52 +21033,21 @@
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
    "fit": {
-    "score": 21,
+    "score": 20,
     "matched": [
      "REST API"
     ],
-    "stretch": [],
-    "why": "1 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497429278",
-   "title": "Data Engineer-Data Modeling",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Kochi, Kerala, India",
-   "region": "kochi",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/data-engineer-data-modeling-at-ibm-4497429278?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-data-modeling-at-ibm-4497429278?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-08",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 21,
-    "matched": [
-     "MongoDB"
+    "stretch": [
+     "IBM IIB",
+     "MuleSoft",
+     "Tibco",
+     "SOAP",
+     "ESB"
     ],
-    "stretch": [],
-    "why": "1 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
+    "why": "Involves API development and general backend integration concepts.",
+    "watchOut": "Requires enterprise service bus middleware tools that candidate does not possess.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -21179,42 +21180,6 @@
    }
   },
   {
-   "id": "4497409109",
-   "title": "NICE CXOne developer",
-   "company": "Miratech",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFZ2nH7NHhJuA/company-logo_200_200/B56ZUjoIcGGoAM-/0/1740059478100/miratech_logo?e=2147483647&v=beta&t=xmcP8ewMg4KQtai4Udp3-6Rp5vxBM4RectkGkVvoqpk",
-   "companyUrl": "https://www.linkedin.com/company/miratech?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "1,001-5,000 employees",
-   "location": "Roorkee, Uttarakhand, India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-08T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/nice-cxone-developer-at-miratech-4497409109?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/nice-cxone-developer-at-miratech-4497409109?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3+",
-   "snippet": "Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small p",
-   "descDay": "2026-12-08",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08",
-   "fit": {
-    "score": 20,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4490429765",
    "title": "SW Engineer II",
    "company": "NCR Atleos",
@@ -21250,6 +21215,51 @@
     ],
     "why": "General backend software development concepts and Docker knowledge transfer broadly to engineering tasks.",
     "watchOut": "The position is focused on low-level C++ development for self-service banking systems.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4473654788",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "company": "Walmart Global Tech India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEC3n4yU_w6bQ/company-logo_200_200/company-logo_200_200/0/1630541053165/walmartglobaltechindia_logo?e=2147483647&v=beta&t=mUfRB0pFGLSp_pao2T-YZ2Zo__puGsNB51SmNPsHlzM",
+   "companyUrl": "https://in.linkedin.com/company/walmartglobaltechindia?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 184,
+   "applicantsText": "184",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/distinguished-software-engineer-at-walmart-global-tech-india-4473654788?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/distinguished-software-engineer-at-walmart-global-tech-india-4473654788?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "System-Level Technical Leadership Owns the execution for specific services, platforms, or pipelines within a larger domain, delivering with architectural integrity and reliability. Translates the domain-level strategy into system-level implementation, facilitating alignment acros",
+   "descDay": "2026-12-08",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 15,
+    "matched": [
+     "LLM",
+     "REST API",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "Enterprise Architecture",
+     "System Design",
+     "Staff/Principal Leadership",
+     "DevOps Strategy"
+    ],
+    "why": "Touches on AI-powered system development where candidate has applied knowledge.",
+    "watchOut": "Distinguished Engineer level demands 10-15+ years of architectural leadership beyond candidate's 2.25 years.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -21422,6 +21432,93 @@
     ],
     "why": "Candidate has solid database and SQL fundamentals.",
     "watchOut": "Mandatory core requirement is specialized IBM InfoSphere DataStage tooling.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4490606231",
+   "title": "SAP ABAP Developer",
+   "company": "ASSA ABLOY Group",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHlKIcJ3xmy5Q/company-logo_200_200/B4DZzhOYRhGoAI-/0/1773305169424/assaabloy_logo?e=2147483647&v=beta&t=GLTvN1KqaLEyXFvFtYOsIaqUvIvmlpHiwkqQssmGrdY",
+   "companyUrl": "https://se.linkedin.com/company/assaabloy?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Byggmaterial, partihandel",
+   "companySize": "Fler än 10 001 anställda",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-07T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/sap-abap-developer-at-assa-abloy-group-4490606231?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/sap-abap-developer-at-assa-abloy-group-4490606231?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5, 2+",
+   "snippet": "SAP ABAP Developer Position Primary Job Purpose We are seeking an SAP ABAP Developer to support, maintain, enhance, and optimize SAP applications within a global SAP S/4HANA landscape. The role focuses on Application Management Services (AMS), including incident resolution, servi",
+   "descDay": "2026-12-08",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 10,
+    "matched": [
+     "REST API"
+    ],
+    "stretch": [
+     "SAP ABAP",
+     "SAP S/4HANA",
+     "IDocs",
+     "RFCs",
+     "OData"
+    ],
+    "why": "Role is entirely focused on enterprise SAP ABAP development and maintenance.",
+    "watchOut": "Candidate has a modern web stack and zero SAP ecosystem experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4497409109",
+   "title": "NICE CXOne developer",
+   "company": "Miratech",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFZ2nH7NHhJuA/company-logo_200_200/B56ZUjoIcGGoAM-/0/1740059478100/miratech_logo?e=2147483647&v=beta&t=xmcP8ewMg4KQtai4Udp3-6Rp5vxBM4RectkGkVvoqpk",
+   "companyUrl": "https://www.linkedin.com/company/miratech?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "1,001-5,000 employees",
+   "location": "Roorkee, Uttarakhand, India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-08T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/nice-cxone-developer-at-miratech-4497409109?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/nice-cxone-developer-at-miratech-4497409109?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3+",
+   "snippet": "Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small p",
+   "descDay": "2026-12-08",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "fit": {
+    "score": 10,
+    "matched": [
+     "REST API"
+    ],
+    "stretch": [
+     "NICE CXOne",
+     "IVR",
+     "Omnichannel Platforms",
+     "Telephony Routing"
+    ],
+    "why": "Role involves third-party system integrations and software configuration.",
+    "watchOut": "Niche contact center platform role with completely unrelated skill requirements.",
     "workAuth": "n/a",
     "source": "llm"
    }
