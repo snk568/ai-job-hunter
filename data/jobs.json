@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-10T18:45:41.703Z",
+ "generatedAt": "2026-12-11T01:45:06.751Z",
  "todayIds": [
   "4500814769",
   "4475443233",
@@ -3432,6 +3432,51 @@
    }
   },
   {
+   "id": "4498715739",
+   "title": "Technical Consultant-AI Integration",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Greater Kolkata Area",
+   "region": "other",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "25",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4498715739?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4498715739?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
+   "descDay": "2026-12-11",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 84,
+    "matched": [
+     "LLM",
+     "RAG",
+     "Python",
+     "REST API",
+     "Vector database",
+     "GCP"
+    ],
+    "stretch": [
+     "Client consulting",
+     "Enterprise guardrails"
+    ],
+    "why": "Directly matches candidate's core strength in implementing RAG pipelines and integrating LLM APIs into workflows.",
+    "watchOut": "Requires client-facing consulting experience and enterprise governance familiarity.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4379149183",
    "title": "Strategy & Consulting | AI Engineer - Autonomous Supply Chain",
    "company": "Accenture Argentina",
@@ -4942,6 +4987,49 @@
     "why": "Solid overlap with candidate's hands-on experience in LLM integration, Python, TypeScript, and RAG.",
     "watchOut": "Slight experience gap against the 3-9 years requirement for complex multi-agent system design.",
     "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4491856608",
+   "title": "Mid-level Backend Software Engineer | Professional Services",
+   "company": "Wellhub",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQFZDqwQ_HgdhA/company-logo_200_200/company-logo_200_200/0/1712841115571/wellhub_logo?e=2147483647&v=beta&t=40W0hfdMXzbEmgIrNm2T9-_xrs7nnTtay7Wf8ta9w98",
+   "companyUrl": "https://www.linkedin.com/company/wellhub?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Wellness and Fitness Services",
+   "companySize": "1,001-5,000 employees",
+   "location": "Brazil",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://br.linkedin.com/jobs/view/mid-level-backend-software-engineer-professional-services-at-wellhub-4491856608?trk=public_jobs_topcard-title",
+   "applyUrl": "https://br.linkedin.com/jobs/view/mid-level-backend-software-engineer-professional-services-at-wellhub-4491856608?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subs",
+   "descDay": "2026-12-11",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "Node.js",
+     "TypeScript",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "ETL pipeline architecture",
+     "Enterprise HR systems"
+    ],
+    "why": "Great technical match for a Node.js and TypeScript backend engineer building integrations.",
+    "watchOut": "Role is strictly restricted to residents living in Brazil.",
+    "workAuth": "restricted",
     "source": "llm"
    }
   },
@@ -14400,6 +14488,51 @@
    }
   },
   {
+   "id": "4477359164",
+   "title": "ML Engineer - II",
+   "company": "DexCare",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQE3VtrNvhhxYg/company-logo_200_200/company-logo_200_200/0/1668105221652/dexcare_logo?e=2147483647&v=beta&t=4EN-wChF288ox0Zt0sTE56QUO7mnDJ58_IxRuhow8rU",
+   "companyUrl": "https://www.linkedin.com/company/dexcare?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "51-200 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-dexcare-4477359164?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-dexcare-4477359164?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "Who is DexCare? DexCare optimizes time in healthcare, streamlining patient access, reducing waits, and enhancing overall experiences. Guided by our mission – Nobody waits for care – DexCare addresses tech gaps by aligning supply and demand to modernize healthcare infrastructures ",
+   "descDay": "2026-12-11",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 55,
+    "matched": [
+     "Python",
+     "LLM",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Knowledge graph modeling",
+     "ML system design",
+     "Heuristic optimization"
+    ],
+    "why": "Applied AI background helps, but the role seeks a specialized ML engineer for complex operational structuring.",
+    "watchOut": "Requires 3-5 years experience and deep classical ML/knowledge system engineering.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4477849362",
    "title": "Forward Deployed Engineer - Public Sector",
    "company": "Salesforce",
@@ -15434,6 +15567,51 @@
    }
   },
   {
+   "id": "4500652322",
+   "title": "AI and Ml Engineer",
+   "company": "HP",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEJUaQAv2kVcQ/company-logo_200_200/B56ZViAo6QHoAI-/0/1741106089999/hp_logo?e=2147483647&v=beta&t=dszmzVhMKxI3c4cyTOIoCWg4hic_KfM4LUlhIvJJ1Ds",
+   "companyUrl": "https://www.linkedin.com/company/hp?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/ai-and-ml-engineer-at-hp-4500652322?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-and-ml-engineer-at-hp-4500652322?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "Description - Job Summary This role is responsible for developing and deploying machine learning models that drive innovation and business value. The role works closely with cross-functional teams to identify opportunities for utilizing machine learning techniques, gathers and pr",
+   "descDay": "2026-12-11",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "Python",
+     "Docker",
+     "REST API"
+    ],
+    "stretch": [
+     "Machine Learning algorithms",
+     "Feature engineering",
+     "Data pipelines",
+     "Model training"
+    ],
+    "why": "Candidate has strong backend and applied AI API experience suitable for integration but lacks core ML modeling.",
+    "watchOut": "Focuses heavily on traditional ML model development and feature engineering rather than API-driven GenAI.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4488892337",
    "title": "AI / ML Engineer",
    "company": "Accenture in India",
@@ -15628,47 +15806,6 @@
     "stretch": [],
     "why": "4 of your skills appear (Node.js, JavaScript, LLM, AWS); asks for 3+ yrs — within reach.",
     "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4500652322",
-   "title": "AI and Ml Engineer",
-   "company": "HP",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEJUaQAv2kVcQ/company-logo_200_200/B56ZViAo6QHoAI-/0/1741106089999/hp_logo?e=2147483647&v=beta&t=dszmzVhMKxI3c4cyTOIoCWg4hic_KfM4LUlhIvJJ1Ds",
-   "companyUrl": "https://www.linkedin.com/company/hp?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/ai-and-ml-engineer-at-hp-4500652322?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/ai-and-ml-engineer-at-hp-4500652322?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "Description - Job Summary This role is responsible for developing and deploying machine learning models that drive innovation and business value. The role works closely with cross-functional teams to identify opportunities for utilizing machine learning techniques, gathers and pr",
-   "descDay": "2026-12-11",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Python",
-     "AWS"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "2 of your skills appear (Python, AWS); title matches your target roles; asks for 2-4 yrs — within reach.",
-    "watchOut": "also wants Java",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -19893,50 +20030,6 @@
    }
   },
   {
-   "id": "4491856608",
-   "title": "Mid-level Backend Software Engineer | Professional Services",
-   "company": "Wellhub",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQFZDqwQ_HgdhA/company-logo_200_200/company-logo_200_200/0/1712841115571/wellhub_logo?e=2147483647&v=beta&t=40W0hfdMXzbEmgIrNm2T9-_xrs7nnTtay7Wf8ta9w98",
-   "companyUrl": "https://www.linkedin.com/company/wellhub?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Wellness and Fitness Services",
-   "companySize": "1,001-5,000 employees",
-   "location": "Brazil",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://br.linkedin.com/jobs/view/mid-level-backend-software-engineer-professional-services-at-wellhub-4491856608?trk=public_jobs_topcard-title",
-   "applyUrl": "https://br.linkedin.com/jobs/view/mid-level-backend-software-engineer-professional-services-at-wellhub-4491856608?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subs",
-   "descDay": "2026-12-11",
-   "keywordScore": 23,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 42,
-    "matched": [
-     "Node.js",
-     "TypeScript",
-     "JavaScript",
-     "SQL",
-     "Docker"
-    ],
-    "stretch": [
-     "Go",
-     "Kubernetes"
-    ],
-    "why": "5 of your skills appear (Node.js, TypeScript, JavaScript, SQL); title matches your target roles.",
-    "watchOut": "also wants Go, Kubernetes; remote role looks restricted to another country",
-    "workAuth": "restricted",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4498039460",
    "title": "[티빙] Backend Engineer 집중채용 - (Contents Meta Platform)",
    "company": "TVING 티빙",
@@ -19975,86 +20068,6 @@
     "why": "1 of your skills appear (AWS); title matches your target roles.",
     "watchOut": "also wants Java, Spring Boot, Kubernetes",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4500697379",
-   "title": "IAM Engineer-One Identity-OneIM-Senior",
-   "company": "EY",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_200_200/company-logo_200_200/0/1630570672166/ernstandyoung_logo?e=2147483647&v=beta&t=JIcVOHSv0_Vs4OJIm_dclzACTmFL5-wIcP2BXBKKlzc",
-   "companyUrl": "https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "Professional Services",
-   "companySize": "10,001+ employees",
-   "location": "Kochi, Kerala, India",
-   "region": "kochi",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/iam-engineer-one-identity-oneim-senior-at-ey-4500697379?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/iam-engineer-one-identity-oneim-senior-at-ey-4500697379?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build ",
-   "descDay": "2026-12-11",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "Angular",
-     "SQL",
-     "REST API",
-     "AWS"
-    ],
-    "stretch": [
-     "Go"
-    ],
-    "why": "4 of your skills appear (Angular, SQL, REST API, AWS); asks for 3-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; \"Senior\" title — usually expects 5+ years; also wants Go",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4498715739",
-   "title": "Technical Consultant-AI Integration",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Greater Kolkata Area",
-   "region": "other",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "25",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4498715739?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4498715739?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-11",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "LLM"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (LLM); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -20789,6 +20802,51 @@
    }
   },
   {
+   "id": "4475441275",
+   "title": "AWS Developer",
+   "company": "Infosys",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
+   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "region": "coimbatore",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/aws-developer-at-infosys-4475441275?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/aws-developer-at-infosys-4475441275?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "AWS - core (VPC, EC2, IAM, EKS, Lambda, etc.,), Scripting (Bash, CDK/CFT, Terraform), Nice to Have: Azure, GCP exposure A day in the life of an Infosys Equinox employee: As part of the Infosys Equinox delivery team, your primary role would be to ensure effective Design, Developme",
+   "descDay": "2026-12-11",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 40,
+    "matched": [
+     "AWS",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "Terraform",
+     "CDK/CFT",
+     "AWS VPC",
+     "EKS",
+     "Bash scripting"
+    ],
+    "why": "Candidate has basic AWS (S3, CloudFront) and GCP experience, but this is a dedicated cloud infrastructure role.",
+    "watchOut": "Heavily emphasizes deep AWS infrastructure, networking, and IaC tools not in the candidate's core stack.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4494844302",
    "title": "Machine Learning Engineer",
    "company": "Corley Cloud",
@@ -20828,46 +20886,6 @@
     "why": "4 of your skills appear in the description.",
     "watchOut": "title is outside your usual target roles; also wants Terraform, CI/CD",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4477359164",
-   "title": "ML Engineer - II",
-   "company": "DexCare",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQE3VtrNvhhxYg/company-logo_200_200/company-logo_200_200/0/1668105221652/dexcare_logo?e=2147483647&v=beta&t=4EN-wChF288ox0Zt0sTE56QUO7mnDJ58_IxRuhow8rU",
-   "companyUrl": "https://www.linkedin.com/company/dexcare?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "51-200 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-dexcare-4477359164?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-dexcare-4477359164?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "Who is DexCare? DexCare optimizes time in healthcare, streamlining patient access, reducing waits, and enhancing overall experiences. Guided by our mission – Nobody waits for care – DexCare addresses tech gaps by aligning supply and demand to modernize healthcare infrastructures ",
-   "descDay": "2026-12-11",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 39,
-    "matched": [
-     "Python",
-     "LLM",
-     "AWS"
-    ],
-    "stretch": [],
-    "why": "3 of your skills appear (Python, LLM, AWS); asks for 3-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -23951,45 +23969,6 @@
    }
   },
   {
-   "id": "4498379297",
-   "title": "Senior OIC Developer",
-   "company": "CaratLane - A TATA Product",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHmcKd9EgE6Mw/company-logo_200_200/company-logo_200_200/0/1631423518026/caratlane_trading_pvt__ltd_logo?e=2147483647&v=beta&t=tbehefl1Ev8t28DmbXH84jaLxw1294CCuLYJkS4SKz4",
-   "companyUrl": "https://in.linkedin.com/company/caratlane-trading-pvt--ltd?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Retail Luxury Goods and Jewelry",
-   "companySize": "1,001-5,000 employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/senior-oic-developer-at-caratlane-a-tata-product-4498379297?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/senior-oic-developer-at-caratlane-a-tata-product-4498379297?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-7",
-   "snippet": "We are looking for experienced expertise in Oracle Integration Cloud (OIC), Oracle APEX, and Oracle Fusion Applications to design, develop, and implement enterprise ERP integrations and extensions. The candidate will be responsible for driving technical architecture, and deliveri",
-   "descDay": "2026-12-11",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 26,
-    "matched": [
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [],
-    "why": "2 of your skills appear (SQL, REST API); asks for 3-7 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; \"Senior\" title — usually expects 5+ years",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4500604134",
    "title": "Mid-Level Backend Engineer - Ruby on Rails + PostgreSQL - Remote - Latin America",
    "company": "FullStack",
@@ -25064,46 +25043,6 @@
    }
   },
   {
-   "id": "4475441275",
-   "title": "AWS Developer",
-   "company": "Infosys",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
-   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Coimbatore, Tamil Nadu, India",
-   "region": "coimbatore",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-10T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/aws-developer-at-infosys-4475441275?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/aws-developer-at-infosys-4475441275?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "AWS - core (VPC, EC2, IAM, EKS, Lambda, etc.,), Scripting (Bash, CDK/CFT, Terraform), Nice to Have: Azure, GCP exposure A day in the life of an Infosys Equinox employee: As part of the Infosys Equinox delivery team, your primary role would be to ensure effective Design, Developme",
-   "descDay": "2026-12-11",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
-   "fit": {
-    "score": 24,
-    "matched": [
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "Terraform"
-    ],
-    "why": "2 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Terraform",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499849341",
    "title": "Information Security Engineer - Application Security",
    "company": "7-Eleven Global Solution Center – India",
@@ -25903,6 +25842,50 @@
    }
   },
   {
+   "id": "4498379297",
+   "title": "Senior OIC Developer",
+   "company": "CaratLane - A TATA Product",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHmcKd9EgE6Mw/company-logo_200_200/company-logo_200_200/0/1631423518026/caratlane_trading_pvt__ltd_logo?e=2147483647&v=beta&t=tbehefl1Ev8t28DmbXH84jaLxw1294CCuLYJkS4SKz4",
+   "companyUrl": "https://in.linkedin.com/company/caratlane-trading-pvt--ltd?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Retail Luxury Goods and Jewelry",
+   "companySize": "1,001-5,000 employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/senior-oic-developer-at-caratlane-a-tata-product-4498379297?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-oic-developer-at-caratlane-a-tata-product-4498379297?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-7",
+   "snippet": "We are looking for experienced expertise in Oracle Integration Cloud (OIC), Oracle APEX, and Oracle Fusion Applications to design, develop, and implement enterprise ERP integrations and extensions. The candidate will be responsible for driving technical architecture, and deliveri",
+   "descDay": "2026-12-11",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 12,
+    "matched": [
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Oracle Integration Cloud",
+     "Oracle APEX",
+     "Oracle Fusion",
+     "BI Publisher"
+    ],
+    "why": "Candidate is a modern full-stack web engineer, not an enterprise Oracle ERP specialist.",
+    "watchOut": "Requires 3-7 years of specialized Oracle Cloud suite experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4464918442",
    "title": "Wireless Network Development Engineer, Corporate Network Engineering",
    "company": "Amazon",
@@ -25983,6 +25966,49 @@
     ],
     "why": "Candidate has solid database and SQL fundamentals.",
     "watchOut": "Mandatory core requirement is specialized IBM InfoSphere DataStage tooling.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4500697379",
+   "title": "IAM Engineer-One Identity-OneIM-Senior",
+   "company": "EY",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_200_200/company-logo_200_200/0/1630570672166/ernstandyoung_logo?e=2147483647&v=beta&t=JIcVOHSv0_Vs4OJIm_dclzACTmFL5-wIcP2BXBKKlzc",
+   "companyUrl": "https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "Professional Services",
+   "companySize": "10,001+ employees",
+   "location": "Kochi, Kerala, India",
+   "region": "kochi",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/iam-engineer-one-identity-oneim-senior-at-ey-4500697379?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/iam-engineer-one-identity-oneim-senior-at-ey-4500697379?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build ",
+   "descDay": "2026-12-11",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "fit": {
+    "score": 10,
+    "matched": [
+     "REST API"
+    ],
+    "stretch": [
+     "One Identity",
+     "OneIM",
+     "Identity & Access Management",
+     "Cybersecurity"
+    ],
+    "why": "Completely different domain specializing in identity and access management tooling.",
+    "watchOut": "Requires deep expertise in One Identity (OneIM) which the candidate completely lacks.",
     "workAuth": "n/a",
     "source": "llm"
    }
