@@ -2,6 +2,17 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-12T01:43:00.866Z",
+   "status": "ok",
+   "scraped": 0,
+   "newJobs": 0,
+   "llmRanked": 0,
+   "heuristicRanked": 0,
+   "notes": [
+    "Re-rank only run: no new scraping."
+   ]
+  },
+  {
    "at": "2026-12-11T19:58:51.577Z",
    "status": "ok",
    "scraped": 150,
