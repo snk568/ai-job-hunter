@@ -2,6 +2,20 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-15T20:30:55.114Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 52,
+   "llmRanked": 59,
+   "heuristicRanked": 2,
+   "llmModel": "gemini:gemini-3.8-flash",
+   "apifyMonthUsageUsd": 1.8741771137906689,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "Hid 89 job(s) asking for more than 3 years of experience (or Senior titles with no years stated)."
+   ]
+  },
+  {
    "at": "2026-12-15T05:25:12.461Z",
    "status": "ok",
    "scraped": 0,
