@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T07:28:02.447Z",
+ "generatedAt": "2026-12-17T15:15:14.270Z",
  "todayIds": [
   "4443209903",
   "4417096051",
@@ -4997,6 +4997,48 @@
     "why": "Excellent stack alignment across Node.js, TypeScript, React, and PostgreSQL for an associate full-stack role.",
     "watchOut": "Italian language job description suggests a potential requirement for fluent Italian communication.",
     "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4501188698",
+   "title": "REACT - NODE DEVELOPER - Rif.N16RNM",
+   "company": "ACTION ICT",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEGnYw3JESg5A/company-logo_200_200/company-logo_200_200/0/1662634379949/action_ict_srl_logo?e=2147483647&v=beta&t=9ikGPbr_rb0-TGOnY6TC9zKLsP1kedsYMxRZJLkyTxk",
+   "companyUrl": "https://it.linkedin.com/company/action-ict-srl?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "51-200 employees",
+   "location": "Milan, Lombardy, Italy",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://it.linkedin.com/jobs/view/react-node-developer-rif-n16rnm-at-action-ict-4501188698?trk=public_jobs_topcard-title",
+   "applyUrl": "https://it.linkedin.com/jobs/view/react-node-developer-rif-n16rnm-at-action-ict-4501188698?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Action ICT, società in forte crescita specializzata nella fornitura di servizi informatici alle aziende, prevede l'inserimento di sviluppatori REACT-NODE con esperienza. Ricerca Quindi Candidati Con Il Seguente Profilo Professionale Luogo di lavoro: Milano - ibrido o full remote ",
+   "descDay": "2026-12-17",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 85,
+    "matched": [
+     "React",
+     "Node.js",
+     "SQL",
+     "JavaScript"
+    ],
+    "stretch": [
+     "Italian language"
+    ],
+    "why": "Near perfect match with React and Node.js stack within the 1-4 years experience bracket.",
+    "watchOut": "Italian-language posting in Milan strongly suggests local hiring and residency restrictions.",
+    "workAuth": "restricted",
     "source": "llm"
    }
   },
@@ -13248,6 +13290,51 @@
    }
   },
   {
+   "id": "4501187292",
+   "title": "Lightning Developer",
+   "company": "Bitrefill",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFCgTSR-GetYw/company-logo_200_200/company-logo_200_200/0/1650621589572/bitrefill_logo?e=2147483647&v=beta&t=3lrQ8lLICLxAeHj53uf44hKFwsmiEH_K2vxk6oKiuIY",
+   "companyUrl": "https://se.linkedin.com/company/bitrefill?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Consumer Services",
+   "companySize": "51-200 employees",
+   "location": "Portugal",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "25",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://pt.linkedin.com/jobs/view/lightning-developer-at-bitrefill-4501187292?trk=public_jobs_topcard-title",
+   "applyUrl": "https://pt.linkedin.com/jobs/view/lightning-developer-at-bitrefill-4501187292?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "You know Bitrefill, you've probably routed a payment through us. You get why Lightning matters and you want to build the infrastructure that makes it work for a million+ customers across 180 countries. If that's you, hit the apply button and let's talk. If you need more info to d",
+   "descDay": "2026-12-17",
+   "keywordScore": 32,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 72,
+    "matched": [
+     "Node.js",
+     "TypeScript",
+     "MongoDB",
+     "MySQL",
+     "AWS"
+    ],
+    "stretch": [
+     "Lightning Network",
+     "Bitcoin",
+     "Kubernetes"
+    ],
+    "why": "Matches core backend stack in Node.js, TypeScript, and databases for an entry-level position.",
+    "watchOut": "Requires deep domain interest and specialized knowledge in Bitcoin Lightning infrastructure.",
+    "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4496297262",
    "title": "Java Full Stack Engineer",
    "company": "Scoutit",
@@ -17405,92 +17492,6 @@
    }
   },
   {
-   "id": "4503250731",
-   "title": "Software Engineer, Connected Fleet & Operations",
-   "company": "The Landline Company",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHQpAI7neq_bg/company-logo_200_200/B4EZzjpbRjJAAI-/0/1773345813962/landlineco_logo?e=2147483647&v=beta&t=UEY90pGP1JpHkhtdh3GU7bBHiw7kVLb7xc-LXflaV0k",
-   "companyUrl": "https://www.linkedin.com/company/landlineco?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Airlines and Aviation",
-   "companySize": "201-500 employees",
-   "location": "Toronto, Ontario, Canada",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 57,
-   "applicantsText": "57",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://ca.linkedin.com/jobs/view/software-engineer-connected-fleet-operations-at-the-landline-company-4503250731?trk=public_jobs_topcard-title",
-   "applyUrl": "https://ca.linkedin.com/jobs/view/software-engineer-connected-fleet-operations-at-the-landline-company-4503250731?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "About The Landline Company Landline is building infrastructure that lets passengers clear security and check in for their flight closer to home, before they ever reach the airport. We provide seamless ground connectivity on behalf of American Airlines, Air Canada, Jet Blue, Delta",
-   "descDay": "2026-12-17",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 64,
-    "matched": [
-     "JavaScript",
-     "Next.js",
-     "LLM",
-     "WebSockets"
-    ],
-    "stretch": [],
-    "why": "4 of your skills appear (JavaScript, Next.js, LLM, WebSockets); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4501187292",
-   "title": "Lightning Developer",
-   "company": "Bitrefill",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFCgTSR-GetYw/company-logo_200_200/company-logo_200_200/0/1650621589572/bitrefill_logo?e=2147483647&v=beta&t=3lrQ8lLICLxAeHj53uf44hKFwsmiEH_K2vxk6oKiuIY",
-   "companyUrl": "https://se.linkedin.com/company/bitrefill?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Consumer Services",
-   "companySize": "51-200 employees",
-   "location": "Portugal",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "25",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://pt.linkedin.com/jobs/view/lightning-developer-at-bitrefill-4501187292?trk=public_jobs_topcard-title",
-   "applyUrl": "https://pt.linkedin.com/jobs/view/lightning-developer-at-bitrefill-4501187292?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "You know Bitrefill, you've probably routed a payment through us. You get why Lightning matters and you want to build the infrastructure that makes it work for a million+ customers across 180 countries. If that's you, hit the apply button and let's talk. If you need more info to d",
-   "descDay": "2026-12-17",
-   "keywordScore": 32,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 63,
-    "matched": [
-     "Node.js",
-     "TypeScript",
-     "JavaScript",
-     "MongoDB",
-     "SQL",
-     "REST API",
-     "AWS"
-    ],
-    "stretch": [
-     "Go",
-     "Kubernetes"
-    ],
-    "why": "7 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Go, Kubernetes",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4499971873",
    "title": "Software Engineer – AI Foundry Data Foundation Knowledge Services",
    "company": "FactSet",
@@ -19256,87 +19257,47 @@
    }
   },
   {
-   "id": "4494186599",
-   "title": "Software Engineer II-Golang & Kubernetes",
-   "company": "NCR Voyix",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEH3WTKFCAAZw/company-logo_200_200/B4EZuZnmiaHsAI-/0/1767808854516/ncrvoyix_logo?e=2147483647&v=beta&t=3TekXFsxZPxtVS8CugsNHBVDH6GvjJnE7VXLbQ6VLLM",
-   "companyUrl": "https://www.linkedin.com/company/ncrvoyix?trk=public_jobs_topcard-org-name",
+   "id": "4503250731",
+   "title": "Software Engineer, Connected Fleet & Operations",
+   "company": "The Landline Company",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHQpAI7neq_bg/company-logo_200_200/B4EZzjpbRjJAAI-/0/1773345813962/landlineco_logo?e=2147483647&v=beta&t=UEY90pGP1JpHkhtdh3GU7bBHiw7kVLb7xc-LXflaV0k",
+   "companyUrl": "https://www.linkedin.com/company/landlineco?trk=public_jobs_topcard-org-name",
    "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
+   "companyIndustry": "Airlines and Aviation",
+   "companySize": "201-500 employees",
+   "location": "Toronto, Ontario, Canada",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 79,
-   "applicantsText": "79",
+   "applicants": 57,
+   "applicantsText": "57",
    "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-golang-kubernetes-at-ncr-voyix-4494186599?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-golang-kubernetes-at-ncr-voyix-4494186599?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-5",
-   "snippet": "About NCR VOYIX NCR Voyix Corporation (NYSE: VYX) is a global platform-powered leader in unified commerce for shopping and dining. Combining a flexible, intelligent platform with end-to-end payments capabilities and services developed through its deep industry experience, NCR Voy",
+   "jobUrl": "https://ca.linkedin.com/jobs/view/software-engineer-connected-fleet-operations-at-the-landline-company-4503250731?trk=public_jobs_topcard-title",
+   "applyUrl": "https://ca.linkedin.com/jobs/view/software-engineer-connected-fleet-operations-at-the-landline-company-4503250731?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "About The Landline Company Landline is building infrastructure that lets passengers clear security and check in for their flight closer to home, before they ever reach the airport. We provide seamless ground connectivity on behalf of American Airlines, Air Canada, Jet Blue, Delta",
    "descDay": "2026-12-17",
-   "keywordScore": 14,
+   "keywordScore": 18,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
    "fit": {
-    "score": 59,
+    "score": 58,
     "matched": [
-     "GraphQL",
+     "Node.js",
+     "WebSockets",
+     "LLM",
      "Docker",
-     "GCP"
+     "REST API"
     ],
     "stretch": [
-     "Go",
-     "Kubernetes",
-     "CI/CD"
+     "Mobile development",
+     "Fleet operations"
     ],
-    "why": "3 of your skills appear (GraphQL, Docker, GCP); title matches your target roles; asks for 2-5 yrs — within reach.",
-    "watchOut": "also wants Go, Kubernetes, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4484668511",
-   "title": "Software Engineer II",
-   "company": "Planview",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEW4qo2_nmPTg/company-logo_200_200/B56ZfMFm70H8AM-/0/1751475712087/planview_logo?e=2147483647&v=beta&t=Oh6zdpLwgHRL0q576fUQ7QF7JA04I1rjn02U8M5jWQg",
-   "companyUrl": "https://www.linkedin.com/company/planview?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "1,001-5,000 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-planview-4484668511?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-planview-4484668511?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-6",
-   "snippet": "Company Overview Planview has one mission: to build the future of connected work, from ideas to impact. As the global leader in work and resource management, Planview helps organizations accelerate the achievement of what matters most, supporting our customers from need to speed,",
-   "descDay": "2026-12-17",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 59,
-    "matched": [
-     "JavaScript",
-     "React",
-     "SQL"
-    ],
-    "stretch": [],
-    "why": "3 of your skills appear (JavaScript, React, SQL); title matches your target roles; asks for 3-6 yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
+    "why": "Strong alignment with full-stack API development, real-time sync, and agentic workflows.",
+    "watchOut": "Position is mid-senior level while candidate has only 2.25 years of experience.",
+    "workAuth": "not-stated",
+    "source": "llm"
    }
   },
   {
@@ -21754,47 +21715,46 @@
    }
   },
   {
-   "id": "4503067278",
-   "title": "Engineer II, Data & Analytics",
-   "company": "Kinaxis",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHPxAih-jGbCA/company-logo_200_200/company-logo_200_200/0/1711628731307/kinaxis_logo?e=2147483647&v=beta&t=BGF9ncUuqPgYxQLZgPdIxMHGQeV0DawgFE-QpPm3N3g",
-   "companyUrl": "https://ca.linkedin.com/company/kinaxis?trk=public_jobs_topcard-org-name",
+   "id": "4484668511",
+   "title": "Software Engineer II",
+   "company": "Planview",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEW4qo2_nmPTg/company-logo_200_200/B56ZfMFm70H8AM-/0/1751475712087/planview_logo?e=2147483647&v=beta&t=Oh6zdpLwgHRL0q576fUQ7QF7JA04I1rjn02U8M5jWQg",
+   "companyUrl": "https://www.linkedin.com/company/planview?trk=public_jobs_topcard-org-name",
    "companyType": "product",
    "companyIndustry": "Software Development",
    "companySize": "1,001-5,000 employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "hybrid",
    "seniority": "Not Applicable",
    "contractType": "Full-time",
-   "applicants": 117,
-   "applicantsText": "117",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
    "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/engineer-ii-data-analytics-at-kinaxis-4503067278?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/engineer-ii-data-analytics-at-kinaxis-4503067278?trk=public_jobs_topcard-title",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-planview-4484668511?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-planview-4484668511?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "About Kinaxis Are you looking to join an innovative, market-leading company where you can truly elevate your career? At Kinaxis we are serious about culture, we are serious about technology, we are serious about customers, and we are serious about not taking ourselves too serious",
+   "yearsRequired": "3-6",
+   "snippet": "Company Overview Planview has one mission: to build the future of connected work, from ideas to impact. As the global leader in work and resource management, Planview helps organizations accelerate the achievement of what matters most, supporting our customers from need to speed,",
    "descDay": "2026-12-17",
-   "keywordScore": 23,
+   "keywordScore": 14,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
    "fit": {
-    "score": 54,
+    "score": 52,
     "matched": [
-     "Python",
-     "SQL",
      "REST API",
-     "GCP",
-     "BigQuery"
+     "Node.js",
+     "TypeScript",
+     "SQL"
     ],
     "stretch": [
-     "CI/CD"
+     "Enterprise SaaS architecture"
     ],
-    "why": "5 of your skills appear (Python, SQL, REST API, GCP); asks for 2-4 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants CI/CD",
+    "why": "Solid general full-stack engineering foundation fits standard enterprise software engineering requirements.",
+    "watchOut": "Requires 3 to 6 years of experience, exceeding candidate's 2.25 years.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -23376,85 +23336,48 @@
    }
   },
   {
-   "id": "4503208914",
-   "title": "Full Stack Java Developer",
-   "company": "BNP Paribas",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQGaPfduOoKCJA/company-logo_200_200/company-logo_200_200/0/1669711365932/bnp_paribas_logo?e=2147483647&v=beta&t=ZUdy8RMY0_08xBkiRkJRxYXEUJtVTTywzvUsrd_sniM",
-   "companyUrl": "https://fr.linkedin.com/company/bnp-paribas?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Banking",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 172,
-   "applicantsText": "172",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-java-developer-at-bnp-paribas-4503208914?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-java-developer-at-bnp-paribas-4503208914?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Job Title: Full Stack Java Developer Department: ATCI Daytona Tribe About Business Line/Function ARVAL TECH CENTER INDIA ATCI serves as Arval’s dedicated IT hub, closely collaborating with the onshore Arval IT teams to implement global technology strategy. It plays a key role in ",
-   "descDay": "2026-12-17",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 52,
-    "matched": [
-     "Angular",
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [
-     "Java",
-     "Kubernetes",
-     "CI/CD"
-    ],
-    "why": "3 of your skills appear (Angular, SQL, REST API); title matches your target roles.",
-    "watchOut": "also wants Java, Kubernetes, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4501188698",
-   "title": "REACT - NODE DEVELOPER - Rif.N16RNM",
-   "company": "ACTION ICT",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEGnYw3JESg5A/company-logo_200_200/company-logo_200_200/0/1662634379949/action_ict_srl_logo?e=2147483647&v=beta&t=9ikGPbr_rb0-TGOnY6TC9zKLsP1kedsYMxRZJLkyTxk",
-   "companyUrl": "https://it.linkedin.com/company/action-ict-srl?trk=public_jobs_topcard-org-name",
+   "id": "4503242791",
+   "title": "Software Dev Engineer II, UTR Tech",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
    "companyType": "product",
    "companyIndustry": "Software Development",
-   "companySize": "51-200 employees",
-   "location": "Milan, Lombardy, Italy",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
+   "applicants": 35,
+   "applicantsText": "35",
    "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://it.linkedin.com/jobs/view/react-node-developer-rif-n16rnm-at-action-ict-4501188698?trk=public_jobs_topcard-title",
-   "applyUrl": "https://it.linkedin.com/jobs/view/react-node-developer-rif-n16rnm-at-action-ict-4501188698?trk=public_jobs_topcard-title",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-utr-tech-at-amazon-4503242791?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-utr-tech-at-amazon-4503242791?trk=public_jobs_topcard-title",
    "applyType": "external",
-   "snippet": "Action ICT, società in forte crescita specializzata nella fornitura di servizi informatici alle aziende, prevede l'inserimento di sviluppatori REACT-NODE con esperienza. Ricerca Quindi Candidati Con Il Seguente Profilo Professionale Luogo di lavoro: Milano - ibrido o full remote ",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Are you interested in building high-performance, globally scalable systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does the prospect of working with top engineering talent get you charged up? If s",
    "descDay": "2026-12-17",
-   "keywordScore": 14,
+   "keywordScore": 5,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
    "fit": {
     "score": 52,
     "matched": [
      "Node.js",
-     "React",
-     "SQL"
+     "Python",
+     "AWS",
+     "Docker",
+     "REST API"
     ],
-    "stretch": [],
-    "why": "3 of your skills appear (Node.js, React, SQL); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
-    "source": "heuristic"
+    "stretch": [
+     "Distributed systems design",
+     "System scaling"
+    ],
+    "why": "Candidate possesses backend and cloud fundamentals relevant to logistics systems.",
+    "watchOut": "Amazon SDE II bar typically demands deeper distributed systems experience than 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -23654,6 +23577,50 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4503067278",
+   "title": "Engineer II, Data & Analytics",
+   "company": "Kinaxis",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHPxAih-jGbCA/company-logo_200_200/company-logo_200_200/0/1711628731307/kinaxis_logo?e=2147483647&v=beta&t=BGF9ncUuqPgYxQLZgPdIxMHGQeV0DawgFE-QpPm3N3g",
+   "companyUrl": "https://ca.linkedin.com/company/kinaxis?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "1,001-5,000 employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 117,
+   "applicantsText": "117",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/engineer-ii-data-analytics-at-kinaxis-4503067278?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/engineer-ii-data-analytics-at-kinaxis-4503067278?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "About Kinaxis Are you looking to join an innovative, market-leading company where you can truly elevate your career? At Kinaxis we are serious about culture, we are serious about technology, we are serious about customers, and we are serious about not taking ourselves too serious",
+   "descDay": "2026-12-17",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "Python",
+     "SQL",
+     "BigQuery"
+    ],
+    "stretch": [
+     "Data engineering",
+     "ETL pipelines",
+     "Supply chain analytics"
+    ],
+    "why": "Matches Python, SQL, and BigQuery data skills for an analytics engineering position.",
+    "watchOut": "Role focuses primarily on data analytics products rather than full-stack software development.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -24542,6 +24509,52 @@
     ],
     "why": "Good alignment with AWS services and applied generative AI and agentic workflow implementations.",
     "watchOut": "Amazon SDE II demands higher seniority and large-scale distributed systems design experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4503248664",
+   "title": "Software Development Engineer II, Timehub Pay Extract",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 42,
+   "applicantsText": "42",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-timehub-pay-extract-at-amazon-4503248664?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-timehub-pay-extract-at-amazon-4503248664?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Amazon Time & Pay Innovation (T&PA) organisation is looking for Software Development Engineers who enjoy working in a green field environment building large-scale intelligent products and services that offer a consumer grade user experience using a service oriented ar",
+   "descDay": "2026-12-17",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "AWS",
+     "REST API",
+     "Docker",
+     "Python"
+    ],
+    "stretch": [
+     "DynamoDB",
+     "Kinesis",
+     "EMR",
+     "Event streaming"
+    ],
+    "why": "Candidate has backend fundamentals and exposure to cloud service architectures.",
+    "watchOut": "Requires SDE II seniority and specialized AWS big-data pipeline technologies.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -26037,85 +26050,6 @@
     "watchOut": "Severe experience gap against the mandatory 8+ years requirement and PySpark specialization.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4503242791",
-   "title": "Software Dev Engineer II, UTR Tech",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 35,
-   "applicantsText": "35",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-utr-tech-at-amazon-4503242791?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-utr-tech-at-amazon-4503242791?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Are you interested in building high-performance, globally scalable systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does the prospect of working with top engineering talent get you charged up? If s",
-   "descDay": "2026-12-17",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 48,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "Java",
-     "System Design"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "also wants Java, System Design",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4503248664",
-   "title": "Software Development Engineer II, Timehub Pay Extract",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 42,
-   "applicantsText": "42",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-timehub-pay-extract-at-amazon-4503248664?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-timehub-pay-extract-at-amazon-4503248664?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Amazon Time & Pay Innovation (T&PA) organisation is looking for Software Development Engineers who enjoy working in a green field environment building large-scale intelligent products and services that offer a consumer grade user experience using a service oriented ar",
-   "descDay": "2026-12-17",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 48,
-    "matched": [
-     "AWS"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (AWS); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -28418,46 +28352,6 @@
    }
   },
   {
-   "id": "4502110202",
-   "title": "SPFx Developer",
-   "company": "Altraize",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQF5fyr0so3GGQ/company-logo_200_200/B56ZULBFm7HQAI-/0/1739646592165/altraize_logo?e=2147483647&v=beta&t=dA9Djc9pucsDXxvGX7v5dY4la8dP__5gglRz9PX0kOw",
-   "companyUrl": "https://in.linkedin.com/company/altraize?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "Outsourcing and Offshoring Consulting",
-   "companySize": "2-10 employees",
-   "location": "Coimbatore, Tamil Nadu, India",
-   "region": "coimbatore",
-   "workMode": "unknown",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "applicants": 32,
-   "applicantsText": "32",
-   "postedAt": "2026-12-16T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/spfx-developer-at-altraize-4502110202?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/spfx-developer-at-altraize-4502110202?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "We are looking for a skilled SPFx Developer with hands-on experience in SharePoint Framework (SPFx), ReactJS and TypeScript, along with backend development knowledge in C#/.NET and Azure. 🔹 Required Skills: Strong experience with SharePoint Framework (SPFx). Hands-on experience ",
-   "descDay": "2026-12-17",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "TypeScript",
-     "React",
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [],
-    "why": "4 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4490584194",
    "title": "Software Engineer III ( Java, AWS, SQL)",
    "company": "JPMorganChase",
@@ -28536,6 +28430,51 @@
     "watchOut": "Nothing obvious.",
     "workAuth": "not-stated",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4502110202",
+   "title": "SPFx Developer",
+   "company": "Altraize",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQF5fyr0so3GGQ/company-logo_200_200/B56ZULBFm7HQAI-/0/1739646592165/altraize_logo?e=2147483647&v=beta&t=dA9Djc9pucsDXxvGX7v5dY4la8dP__5gglRz9PX0kOw",
+   "companyUrl": "https://in.linkedin.com/company/altraize?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "Outsourcing and Offshoring Consulting",
+   "companySize": "2-10 employees",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "region": "coimbatore",
+   "workMode": "unknown",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 32,
+   "applicantsText": "32",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/spfx-developer-at-altraize-4502110202?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/spfx-developer-at-altraize-4502110202?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "We are looking for a skilled SPFx Developer with hands-on experience in SharePoint Framework (SPFx), ReactJS and TypeScript, along with backend development knowledge in C#/.NET and Azure. 🔹 Required Skills: Strong experience with SharePoint Framework (SPFx). Hands-on experience ",
+   "descDay": "2026-12-17",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 42,
+    "matched": [
+     "React",
+     "TypeScript",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "SharePoint Framework",
+     "C#",
+     ".NET",
+     "Azure"
+    ],
+    "why": "Frontend competencies in React and TypeScript directly match client-side requirements.",
+    "watchOut": "Candidate lacks hands-on experience in SharePoint Framework (SPFx), C#, and .NET.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -30866,6 +30805,49 @@
    }
   },
   {
+   "id": "4494186599",
+   "title": "Software Engineer II-Golang & Kubernetes",
+   "company": "NCR Voyix",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEH3WTKFCAAZw/company-logo_200_200/B4EZuZnmiaHsAI-/0/1767808854516/ncrvoyix_logo?e=2147483647&v=beta&t=3TekXFsxZPxtVS8CugsNHBVDH6GvjJnE7VXLbQ6VLLM",
+   "companyUrl": "https://www.linkedin.com/company/ncrvoyix?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 79,
+   "applicantsText": "79",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-golang-kubernetes-at-ncr-voyix-4494186599?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-golang-kubernetes-at-ncr-voyix-4494186599?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-5",
+   "snippet": "About NCR VOYIX NCR Voyix Corporation (NYSE: VYX) is a global platform-powered leader in unified commerce for shopping and dining. Combining a flexible, intelligent platform with end-to-end payments capabilities and services developed through its deep industry experience, NCR Voy",
+   "descDay": "2026-12-17",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 38,
+    "matched": [
+     "Docker",
+     "REST API"
+    ],
+    "stretch": [
+     "Go",
+     "Kubernetes",
+     "Distributed systems"
+    ],
+    "why": "Shares background in building backend platform APIs and containerized microservices.",
+    "watchOut": "Core requirement is Go and Kubernetes, neither of which are in candidate's toolkit.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4493619006",
    "title": "Software Engineer II (Java, backend)",
    "company": "Guidewire Software",
@@ -32353,6 +32335,49 @@
     ],
     "why": "Hands-on with containerization and cloud application hosting environments.",
     "watchOut": "A specialized DevOps role requiring full deployment pipeline ownership rather than coding.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4503208914",
+   "title": "Full Stack Java Developer",
+   "company": "BNP Paribas",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQGaPfduOoKCJA/company-logo_200_200/company-logo_200_200/0/1669711365932/bnp_paribas_logo?e=2147483647&v=beta&t=ZUdy8RMY0_08xBkiRkJRxYXEUJtVTTywzvUsrd_sniM",
+   "companyUrl": "https://fr.linkedin.com/company/bnp-paribas?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Banking",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 172,
+   "applicantsText": "172",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-java-developer-at-bnp-paribas-4503208914?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-java-developer-at-bnp-paribas-4503208914?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Job Title: Full Stack Java Developer Department: ATCI Daytona Tribe About Business Line/Function ARVAL TECH CENTER INDIA ATCI serves as Arval’s dedicated IT hub, closely collaborating with the onshore Arval IT teams to implement global technology strategy. It plays a key role in ",
+   "descDay": "2026-12-17",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "fit": {
+    "score": 35,
+    "matched": [
+     "React",
+     "TypeScript",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Java",
+     "Spring Boot"
+    ],
+    "why": "Frontend and API fundamentals align with the general architectural scope of the team.",
+    "watchOut": "Candidate has only basic learning familiarity with Java, the primary backend language.",
     "workAuth": "n/a",
     "source": "llm"
    }
