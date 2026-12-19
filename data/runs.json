@@ -2,6 +2,19 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-19T14:25:28.753Z",
+   "status": "ok",
+   "scraped": 0,
+   "newJobs": 0,
+   "llmRanked": 37,
+   "heuristicRanked": 0,
+   "llmModel": "gemini:gemini-3.8-flash",
+   "notes": [
+    "Re-rank only run: no new scraping.",
+    "AI re-ranked 37 earlier job(s) that had rule-based scores."
+   ]
+  },
+  {
    "at": "2026-12-19T06:34:50.331Z",
    "status": "ok",
    "scraped": 150,
