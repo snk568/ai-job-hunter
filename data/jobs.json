@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T06:43:14.844Z",
+ "generatedAt": "2026-12-20T14:41:45.386Z",
  "todayIds": [
   "4495890388",
   "4451969307",
@@ -9666,6 +9666,53 @@
    }
   },
   {
+   "id": "4503215282",
+   "title": "Product Engineer",
+   "company": "FORT",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQGuFREDE19EqQ/company-logo_200_200/company-logo_200_200/0/1663660491429/fort_search_logo?e=2147483647&v=beta&t=smGyTNL0wE-Y5sGAMlYHKVhE57rmLQIFlcivo2vCauw",
+   "companyUrl": "https://uk.linkedin.com/company/fort-search?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "2-10 employees",
+   "location": "United States",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "salary": "$140000 – $190000",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-19T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/product-engineer-at-fort-4503215282?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/product-engineer-at-fort-4503215282?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3+",
+   "snippet": "Product Engineer | AI SaaS | Fully Remote (US) | $140k–$190k + Equity FORT is partnering with a Series A, VC-backed SaaS business using AI to transform public services across the United States. Having raised over $24 million in funding and established a significant customer base,",
+   "descDay": "2026-12-20",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "TypeScript",
+     "React",
+     "Node.js",
+     "Python",
+     "LLM",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "3+ years experience"
+    ],
+    "why": "Excellent alignment with candidate's full-stack TypeScript/Node/Python stack and hands-on AI feature development.",
+    "watchOut": "Role strictly requires being US-based with no visa sponsorship.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4501948800",
    "title": "Senior Software Engineer I (Frontend)",
    "company": "MakeMyTrip",
@@ -12745,6 +12792,50 @@
    }
   },
   {
+   "id": "4504382538",
+   "title": "DEVELOPER L3",
+   "company": "Wipro",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFTFdGNe-V9tw/company-logo_200_200/B4EZpFMu4WIQAI-/0/1762097557732?e=2147483647&v=beta&t=TgqgixiMJ-3xs-PV4Fyy_8jUvnpeVe4gIwMOcr_yNwo",
+   "companyUrl": "https://in.linkedin.com/company/wipro?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-20T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4504382538?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4504382538?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "Job description: Job Description Role Purpose The purpose of this role is to develop and test software modules based on client requirements and prepare project documentation while coordinating with cross-functional teams to ensure quality delivery. ͏ Areas of responsibility ͏ Gat",
+   "descDay": "2026-12-20",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 78,
+    "matched": [
+     "Python",
+     "React",
+     "TypeScript",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "3-5 years experience"
+    ],
+    "why": "Directly matches candidate's core Python full-stack engineering skill set and database integration background.",
+    "watchOut": "The role asks for 3-5 years experience while the candidate has 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4487517361",
    "title": "Applied AI Engineer",
    "company": "Fuse Energy",
@@ -14492,6 +14583,51 @@
     "why": "Well aligned with backend product engineering requirements, system level ownership, and the 2-3 year experience band.",
     "watchOut": "Strict on-site requirement in Jabalpur, Madhya Pradesh.",
     "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4504340161",
+   "title": "Software Engineer",
+   "company": "SI ICT",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHWqOs1DT9ptQ/company-logo_200_200/company-logo_200_200/0/1630656458952?e=2147483647&v=beta&t=2Z5JAj6OMkgAk0bRZdNI_9UoV16Nuu8-QdJxhBtTVI8",
+   "companyUrl": "https://uk.linkedin.com/company/si-ict?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "2-10 employees",
+   "location": "Full Sutton, England, United Kingdom",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 38,
+   "applicantsText": "38",
+   "postedAt": "2026-12-19T00:00:00.000Z",
+   "jobUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-si-ict-4504340161?trk=public_jobs_topcard-title",
+   "applyUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-si-ict-4504340161?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "SI ICT - London, United Kingdom Apply Now About The Role Software Engineer – Remote – Full Time Position Job Description We are looking for a Software Engineer who is passionate about creating and building backend services and frontend user experiences. You’ll create platforms, t",
+   "descDay": "2026-12-20",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 75,
+    "matched": [
+     "Node.js",
+     "Python",
+     "React",
+     "TypeScript",
+     "REST API",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "DevOps Tooling"
+    ],
+    "why": "Matches candidate's full-stack background in a culture that explicitly prioritizes generalist software engineering capabilities.",
+    "watchOut": "Consultancy setting often requires adapting rapidly to varied and legacy client tech ecosystems.",
+    "workAuth": "not-stated",
     "source": "llm"
    }
   },
@@ -39519,6 +39655,50 @@
    }
   },
   {
+   "id": "4503397383",
+   "title": "Java SpringBoot AWS Developer",
+   "company": "Infosys",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
+   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru East, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 54,
+   "applicantsText": "54",
+   "postedAt": "2026-12-20T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/java-springboot-aws-developer-at-infosys-4503397383?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/java-springboot-aws-developer-at-infosys-4503397383?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Strong experience in Java 8/11/17 Hands-on experience with Spring Boot, Spring MVC, Spring Security Expertise in Microservices Architecture Experience with REST API Development Strong knowledge of AWS Services Design, develop, and maintain scalable applications using Java and Spr",
+   "descDay": "2026-12-20",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 38,
+    "matched": [
+     "AWS",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Java",
+     "Spring Boot",
+     "Spring Security",
+     "Microservices Architecture"
+    ],
+    "why": "Candidate brings AWS and REST API experience but does not work primarily in Java.",
+    "watchOut": "Core requirements demand strong, hands-on production experience in Java and Spring Boot.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4496437434",
    "title": "Blockchain Developer",
    "company": "Netrolynx AI",
@@ -41615,44 +41795,6 @@
    }
   },
   {
-   "id": "4504369102",
-   "title": "Engineer Software Development",
-   "company": "Evolute Group",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQF2ihs7CEOykA/company-logo_200_200/company-logo_200_200/0/1735802011601/evolute_group_of_companies_logo?e=2147483647&v=beta&t=u0aGJmRPZjzCtsaQgEpNNyNvZkvJsnddy35_XpXx-JI",
-   "companyUrl": "https://in.linkedin.com/company/evolute-group-of-companies?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Appliances, Electrical, and Electronics Manufacturing",
-   "companySize": "201-500 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Executive",
-   "contractType": "Full-time",
-   "applicants": 65,
-   "applicantsText": "65",
-   "postedAt": "2026-12-19T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/engineer-software-development-at-evolute-group-4504369102?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/engineer-software-development-at-evolute-group-4504369102?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-3",
-   "snippet": "Role Purpose Develop and maintain Windows-based applications that interface with integrated embedded hardware products, device SDKs and peripherals. Enable seamless integration between software applications, biometric devices, smart card readers, NFC readers, and other peripheral",
-   "descDay": "2026-12-20",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 2-3 yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4502808268",
    "title": "[Talentos] Dev Backend .NET - Pleno (IA)",
    "company": "Blite Tecnologia",
@@ -41699,6 +41841,49 @@
    }
   },
   {
+   "id": "4440184553",
+   "title": "Senior Software Engineer (Java Backend Developer with experience in designing, developing, coding)",
+   "company": "Mastercard",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQGOW4NIyYRRqQ/company-logo_200_200/company-logo_200_200/0/1631340300330?e=2147483647&v=beta&t=AQjKD7SGSxJ06Xdy6O82lHWAfoC3GmTWW5FBhMw2HJQ",
+   "companyUrl": "https://www.linkedin.com/company/mastercard?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-19T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-java-backend-developer-with-experience-in-designing-developing-coding-at-mastercard-4440184553?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-java-backend-developer-with-experience-in-designing-developing-coding-at-mastercard-4440184553?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions sec",
+   "descDay": "2026-12-20",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 35,
+    "matched": [
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Java",
+     "Enterprise Architecture",
+     "3-5 years experience"
+    ],
+    "why": "Candidate has backend and API design experience but only basic, learning-level familiarity with Java.",
+    "watchOut": "Position demands senior-level Java system design and mentorship beyond candidate's current Java proficiency.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4498771346",
    "title": "Quality Assurance Engineer",
    "company": "TNEI",
@@ -41738,84 +41923,6 @@
     "watchOut": "Candidate is a feature developer, not a specialized QA test engineer.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4503215282",
-   "title": "Product Engineer",
-   "company": "FORT",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQGuFREDE19EqQ/company-logo_200_200/company-logo_200_200/0/1663660491429/fort_search_logo?e=2147483647&v=beta&t=smGyTNL0wE-Y5sGAMlYHKVhE57rmLQIFlcivo2vCauw",
-   "companyUrl": "https://uk.linkedin.com/company/fort-search?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "2-10 employees",
-   "location": "United States",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "salary": "$140000 – $190000",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-19T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/product-engineer-at-fort-4503215282?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/product-engineer-at-fort-4503215282?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3+",
-   "snippet": "Product Engineer | AI SaaS | Fully Remote (US) | $140k–$190k + Equity FORT is partnering with a Series A, VC-backed SaaS business using AI to transform public services across the United States. Having raised over $24 million in funding and established a significant customer base,",
-   "descDay": "2026-12-20",
-   "keywordScore": 23,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 34,
-    "matched": [
-     "Node.js",
-     "TypeScript",
-     "JavaScript",
-     "Python",
-     "React"
-    ],
-    "stretch": [],
-    "why": "5 of your skills appear (Node.js, TypeScript, JavaScript, Python); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; remote role looks restricted to another country; posted by a staffing agency",
-    "workAuth": "restricted",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4504385724",
-   "title": "Full Stack Developer",
-   "company": "TaskVerse",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEidYWzfwPqvA/company-logo_200_200/B56aDJVOO4GwAE-/0/1790084179131?e=2147483647&v=beta&t=YcO-f_H4ghPeoHkx_IDeaAnS0ft1ISHTYAr-69OCIVw",
-   "companyUrl": "https://www.linkedin.com/company/taskverse?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "11-50 employees",
-   "location": "Australia",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-20T00:00:00.000Z",
-   "jobUrl": "https://au.linkedin.com/jobs/view/full-stack-developer-at-taskverse-4504385724?trk=public_jobs_topcard-title",
-   "applyUrl": "https://au.linkedin.com/jobs/view/full-stack-developer-at-taskverse-4504385724?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "About The Company Softtest pays pty delivers technology and software development services, supporting the design, development, testing, and delivery of digital solutions. The company values practical engineering, reliable outcomes, and collaborative ways of working. Its teams wor",
-   "descDay": "2026-12-20",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 33,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
-    "source": "heuristic"
    }
   },
   {
@@ -42380,15 +42487,19 @@
    "fit": {
     "score": 32,
     "matched": [
-     "React",
      "REST API",
      "WebSockets"
     ],
-    "stretch": [],
-    "why": "3 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
+    "stretch": [
+     "Mobile App Development",
+     "iOS",
+     "Android",
+     "React Native"
+    ],
+    "why": "Candidate has solid API and real-time backend integration skills relevant to app services.",
+    "watchOut": "Candidate is a web developer without dedicated mobile application development experience.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -44543,79 +44654,6 @@
    }
   },
   {
-   "id": "4504340161",
-   "title": "Software Engineer",
-   "company": "SI ICT",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHWqOs1DT9ptQ/company-logo_200_200/company-logo_200_200/0/1630656458952?e=2147483647&v=beta&t=2Z5JAj6OMkgAk0bRZdNI_9UoV16Nuu8-QdJxhBtTVI8",
-   "companyUrl": "https://uk.linkedin.com/company/si-ict?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "2-10 employees",
-   "location": "Full Sutton, England, United Kingdom",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 38,
-   "applicantsText": "38",
-   "postedAt": "2026-12-19T00:00:00.000Z",
-   "jobUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-si-ict-4504340161?trk=public_jobs_topcard-title",
-   "applyUrl": "https://uk.linkedin.com/jobs/view/software-engineer-at-si-ict-4504340161?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "SI ICT - London, United Kingdom Apply Now About The Role Software Engineer – Remote – Full Time Position Job Description We are looking for a Software Engineer who is passionate about creating and building backend services and frontend user experiences. You’ll create platforms, t",
-   "descDay": "2026-12-20",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 28,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4486971546",
-   "title": "Flutter Engineer(iOS)",
-   "company": "Binance",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHO84AUYFfPWA/company-logo_200_200/company-logo_200_200/0/1704706393136/binance_logo?e=2147483647&v=beta&t=3EAuWdZUK_GzwxmV0j-GQQfy0lIp_LKD2GHsvlfu2BQ",
-   "companyUrl": "https://www.linkedin.com/company/binance?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "5,001-10,000 employees",
-   "location": "Taipei, Taipei City, Taiwan",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-19T00:00:00.000Z",
-   "jobUrl": "https://tw.linkedin.com/jobs/view/flutter-engineer-ios-at-binance-4486971546?trk=public_jobs_topcard-title",
-   "applyUrl": "https://tw.linkedin.com/jobs/view/flutter-engineer-ios-at-binance-4486971546?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3+",
-   "snippet": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
-   "descDay": "2026-12-20",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 28,
-    "matched": [
-     "REST API"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (REST API); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4484165951",
    "title": "Product Engineer",
    "company": "PeopleX Inc. Active Connector Group",
@@ -46570,44 +46608,6 @@
    }
   },
   {
-   "id": "4440184553",
-   "title": "Senior Software Engineer (Java Backend Developer with experience in designing, developing, coding)",
-   "company": "Mastercard",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQGOW4NIyYRRqQ/company-logo_200_200/company-logo_200_200/0/1631340300330?e=2147483647&v=beta&t=AQjKD7SGSxJ06Xdy6O82lHWAfoC3GmTWW5FBhMw2HJQ",
-   "companyUrl": "https://www.linkedin.com/company/mastercard?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Pune Division, Maharashtra, India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-19T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-java-backend-developer-with-experience-in-designing-developing-coding-at-mastercard-4440184553?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-java-backend-developer-with-experience-in-designing-developing-coding-at-mastercard-4440184553?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions sec",
-   "descDay": "2026-12-20",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 25,
-    "matched": [],
-    "stretch": [
-     "Java"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3-5 yrs — within reach.",
-    "watchOut": "\"Senior\" title — usually expects 5+ years; also wants Java",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4486802992",
    "title": "Machine Learning / AI Engineer (Evergreen)",
    "company": "Bose Corporation",
@@ -46784,87 +46784,6 @@
     "watchOut": "Requires deep C#/.NET experience and domain-specific healthcare standards like HL7.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4503397383",
-   "title": "Java SpringBoot AWS Developer",
-   "company": "Infosys",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
-   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru East, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 54,
-   "applicantsText": "54",
-   "postedAt": "2026-12-20T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/java-springboot-aws-developer-at-infosys-4503397383?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/java-springboot-aws-developer-at-infosys-4503397383?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Strong experience in Java 8/11/17 Hands-on experience with Spring Boot, Spring MVC, Spring Security Expertise in Microservices Architecture Experience with REST API Development Strong knowledge of AWS Services Design, develop, and maintain scalable applications using Java and Spr",
-   "descDay": "2026-12-20",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 24,
-    "matched": [
-     "REST API",
-     "AWS"
-    ],
-    "stretch": [
-     "Java",
-     "Spring Boot",
-     "Terraform",
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Java, Spring Boot, Terraform",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4504382538",
-   "title": "DEVELOPER L3",
-   "company": "Wipro",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFTFdGNe-V9tw/company-logo_200_200/B4EZpFMu4WIQAI-/0/1762097557732?e=2147483647&v=beta&t=TgqgixiMJ-3xs-PV4Fyy_8jUvnpeVe4gIwMOcr_yNwo",
-   "companyUrl": "https://in.linkedin.com/company/wipro?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-20T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4504382538?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4504382538?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "Job description: Job Description Role Purpose The purpose of this role is to develop and test software modules based on client requirements and prepare project documentation while coordinating with cross-functional teams to ensure quality delivery. ͏ Areas of responsibility ͏ Gat",
-   "descDay": "2026-12-20",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-20",
-   "lastSeen": "2026-12-20",
-   "fit": {
-    "score": 23,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (Python); asks for 3-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -48498,6 +48417,49 @@
    }
   },
   {
+   "id": "4504385724",
+   "title": "Full Stack Developer",
+   "company": "TaskVerse",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEidYWzfwPqvA/company-logo_200_200/B56aDJVOO4GwAE-/0/1790084179131?e=2147483647&v=beta&t=YcO-f_H4ghPeoHkx_IDeaAnS0ft1ISHTYAr-69OCIVw",
+   "companyUrl": "https://www.linkedin.com/company/taskverse?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "11-50 employees",
+   "location": "Australia",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-20T00:00:00.000Z",
+   "jobUrl": "https://au.linkedin.com/jobs/view/full-stack-developer-at-taskverse-4504385724?trk=public_jobs_topcard-title",
+   "applyUrl": "https://au.linkedin.com/jobs/view/full-stack-developer-at-taskverse-4504385724?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "About The Company Softtest pays pty delivers technology and software development services, supporting the design, development, testing, and delivery of digital solutions. The company values practical engineering, reliable outcomes, and collaborative ways of working. Its teams wor",
+   "descDay": "2026-12-20",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 18,
+    "matched": [
+     "REST API",
+     "Docker",
+     "SQL"
+    ],
+    "stretch": [
+     "C#",
+     "Blazor",
+     ".NET Framework"
+    ],
+    "why": "Candidate understands full-stack web and cloud concepts but uses an entirely different tech stack.",
+    "watchOut": "Requires deep C#/.NET experience and Australian citizenship with local residency.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4485833728",
    "title": "Software Engineer",
    "company": "Litera",
@@ -48713,6 +48675,49 @@
     "why": "Candidate has general AI and API skills but zero Salesforce platform experience.",
     "watchOut": "Requires 7+ years of experience and deep Salesforce Apex and LWC mastery.",
     "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4486971546",
+   "title": "Flutter Engineer(iOS)",
+   "company": "Binance",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHO84AUYFfPWA/company-logo_200_200/company-logo_200_200/0/1704706393136/binance_logo?e=2147483647&v=beta&t=3EAuWdZUK_GzwxmV0j-GQQfy0lIp_LKD2GHsvlfu2BQ",
+   "companyUrl": "https://www.linkedin.com/company/binance?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "5,001-10,000 employees",
+   "location": "Taipei, Taipei City, Taiwan",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-19T00:00:00.000Z",
+   "jobUrl": "https://tw.linkedin.com/jobs/view/flutter-engineer-ios-at-binance-4486971546?trk=public_jobs_topcard-title",
+   "applyUrl": "https://tw.linkedin.com/jobs/view/flutter-engineer-ios-at-binance-4486971546?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3+",
+   "snippet": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, dee",
+   "descDay": "2026-12-20",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 15,
+    "matched": [
+     "REST API"
+    ],
+    "stretch": [
+     "Flutter",
+     "iOS Development",
+     "Dart",
+     "Mobile Performance"
+    ],
+    "why": "Role is focused strictly on native/hybrid iOS Flutter development which the candidate lacks.",
+    "watchOut": "Candidate has no background in Flutter, mobile architecture, or iOS engineering.",
+    "workAuth": "not-stated",
     "source": "llm"
    }
   },
@@ -49401,6 +49406,51 @@
     ],
     "why": "Candidate has basic Linux experience and general software engineering fundamentals.",
     "watchOut": "Heavy low-level networking and chip-level hardware programming demands C/C++, outside candidate's web stack.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4504369102",
+   "title": "Engineer Software Development",
+   "company": "Evolute Group",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQF2ihs7CEOykA/company-logo_200_200/company-logo_200_200/0/1735802011601/evolute_group_of_companies_logo?e=2147483647&v=beta&t=u0aGJmRPZjzCtsaQgEpNNyNvZkvJsnddy35_XpXx-JI",
+   "companyUrl": "https://in.linkedin.com/company/evolute-group-of-companies?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Appliances, Electrical, and Electronics Manufacturing",
+   "companySize": "201-500 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Executive",
+   "contractType": "Full-time",
+   "applicants": 65,
+   "applicantsText": "65",
+   "postedAt": "2026-12-19T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/engineer-software-development-at-evolute-group-4504369102?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/engineer-software-development-at-evolute-group-4504369102?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-3",
+   "snippet": "Role Purpose Develop and maintain Windows-based applications that interface with integrated embedded hardware products, device SDKs and peripherals. Enable seamless integration between software applications, biometric devices, smart card readers, NFC readers, and other peripheral",
+   "descDay": "2026-12-20",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "fit": {
+    "score": 12,
+    "matched": [
+     "Docker"
+    ],
+    "stretch": [
+     "C++",
+     "Win32",
+     "MFC / Qt",
+     "Multithreading",
+     "Hardware Integration",
+     "Embedded Linux"
+    ],
+    "why": "This embedded Windows C++ hardware SDK role is completely outside the candidate's web stack.",
+    "watchOut": "Candidate lacks any professional background in C++, low-level hardware interfacing, and Win32 programming.",
     "workAuth": "n/a",
     "source": "llm"
    }
