@@ -2,6 +2,20 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-22T15:59:42.340Z",
+   "status": "ok",
+   "scraped": 0,
+   "newJobs": 0,
+   "llmRanked": 10,
+   "heuristicRanked": 0,
+   "llmModel": "gemini:gemini-3.6-flash",
+   "notes": [
+    "Re-rank only run: no new scraping.",
+    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run.",
+    "AI re-ranked 10 earlier job(s) that had rule-based scores."
+   ]
+  },
+  {
    "at": "2026-12-22T07:40:23.541Z",
    "status": "ok",
    "scraped": 150,
