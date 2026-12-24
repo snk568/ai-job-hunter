@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T07:34:23.482Z",
+ "generatedAt": "2026-12-24T15:47:43.122Z",
  "todayIds": [
   "4488645109",
   "4497045828",
@@ -4992,6 +4992,53 @@
    }
   },
   {
+   "id": "4505167538",
+   "title": "Software Engineer - Product",
+   "company": "Archways",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQF4Uvqprlm3eQ/company-logo_200_200/B4EaKDgXrAI8AE-/0/1797502630806/archways_ai_logo?e=2147483647&v=beta&t=nJNhepUNP97GC-xN5sbB-MyVUNGfGv4ZzPfHpVPym98",
+   "companyUrl": "https://uk.linkedin.com/company/archways-ai?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "2-10 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-22T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-product-at-archways-4505167538?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-product-at-archways-4505167538?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2-4",
+   "snippet": "About Archways Archways helps organisations decide what software and AI to buy, build, renew or replace. Companies already depend on hundreds or thousands of software products, and AI is rapidly increasing the number of options available. Yet decisions about technology are still ",
+   "descDay": "2026-12-23",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "fit": {
+    "score": 88,
+    "matched": [
+     "TypeScript",
+     "Python",
+     "React",
+     "Next.js",
+     "Node.js",
+     "REST API",
+     "LLM",
+     "Docker"
+    ],
+    "stretch": [
+     "System architecture at scale"
+    ],
+    "why": "Outstanding fit for an early-stage product engineering role leveraging full-stack and applied AI.",
+    "watchOut": "Demands high ownership and self-direction across ambiguous startup product problems.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4498913433",
    "title": "Fullstack Software Engineer",
    "company": "Flexiple",
@@ -7764,6 +7811,51 @@
     ],
     "why": "Excellent fit for candidate's 2+ years full-stack backend/frontend development experience and general engineering background.",
     "watchOut": "Domain knowledge in digital banking or fintech may require onboarding.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4487840858",
+   "title": "Technical Consultant-AI Integration",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 157,
+   "applicantsText": "157",
+   "postedAt": "2026-12-23T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4487840858?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4487840858?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
+   "descDay": "2026-12-24",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "fit": {
+    "score": 85,
+    "matched": [
+     "RAG",
+     "LLM",
+     "Vector database",
+     "Python",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Enterprise guardrails tooling",
+     "Consulting experience"
+    ],
+    "why": "Excellent alignment with building RAG pipelines, configuring prompts, and integrating enterprise AI services.",
+    "watchOut": "Enterprise client consulting role typically prefers candidates with more corporate client-facing tenure.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -12061,6 +12153,53 @@
    }
   },
   {
+   "id": "4487425124",
+   "title": "Applied AI Specialist-Cloud FullStack",
+   "company": "IBM",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
+   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-22T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/applied-ai-specialist-cloud-fullstack-at-ibm-4487425124?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/applied-ai-specialist-cloud-fullstack-at-ibm-4487425124?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
+   "descDay": "2026-12-23",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "Python",
+     "Node.js",
+     "Full-stack",
+     "LLM",
+     "GCP",
+     "AWS",
+     "Docker",
+     "REST API"
+    ],
+    "stretch": [
+     "Enterprise consulting",
+     "Hybrid cloud architecture"
+    ],
+    "why": "Directly matches candidate's combination of cloud-native full-stack development and applied AI agents.",
+    "watchOut": "Mid-senior enterprise consulting role usually expects more overall corporate experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4501948800",
    "title": "Senior Software Engineer I (Frontend)",
    "company": "MakeMyTrip",
@@ -15582,6 +15721,52 @@
     "why": "Great alignment with candidate's hands-on experience building React interfaces and Python backend services.",
     "watchOut": "Candidate has 2.25 years experience versus 3+ required and lacks dedicated Kafka stream experience.",
     "workAuth": "open",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4495168881",
+   "title": "AI / ML Engineer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-24T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4495168881?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4495168881?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : AI / ML Engineer Project Role Description : Develops applications and systems that utilize AI tools, Cloud AI services, with proper cloud or on-prem application pipeline with production ready quality. Be able to apply GenAI models as part of the solution. Could als",
+   "descDay": "2026-12-24",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "fit": {
+    "score": 78,
+    "matched": [
+     "Generative AI",
+     "LLM",
+     "Python",
+     "GCP",
+     "AWS",
+     "REST API"
+    ],
+    "stretch": [
+     "Deep learning",
+     "Neural networks"
+    ],
+    "why": "Solid alignment with the primary requirement of shipping production-ready Generative AI solutions.",
+    "watchOut": "Candidate has 2.25 years of experience against a stated 3+ years requirement.",
+    "workAuth": "n/a",
     "source": "llm"
    }
   },
@@ -32651,6 +32836,52 @@
    }
   },
   {
+   "id": "4504679723",
+   "title": "Machine Learning Engineer",
+   "company": "NuPlay AI",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQFiiS0kjQPXcA/company-logo_200_200/B4DZ_LarsAHEAE-/0/1785824197827?e=2147483647&v=beta&t=BkKhBjMSs9Yz36cjFlCtqjrcSa_UtdEDPjl-5fgwB1w",
+   "companyUrl": "https://www.linkedin.com/company/nuplay-ai?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "51-200 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "onsite",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 148,
+   "applicantsText": "148",
+   "postedAt": "2026-12-23T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-nuplay-ai-4504679723?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-nuplay-ai-4504679723?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-6",
+   "snippet": "About NuPlay (formerly Nurix AI) At NuPlay, we are pioneering the Autopilot Enterprise. Our conversational AI agents handle workflows, drive outcomes, and deliver measurable impact for businesses. We build autonomous, multilingual agents capable of complex reasoning, contextual u",
+   "descDay": "2026-12-24",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "fit": {
+    "score": 55,
+    "matched": [
+     "Python",
+     "LLM",
+     "RAG",
+     "Vector database"
+    ],
+    "stretch": [
+     "LoRA/PEFT",
+     "Model Fine-Tuning",
+     "RLHF",
+     "Multilingual NLP"
+    ],
+    "why": "Relevant experience with RAG and LLMs, but lacks advanced model fine-tuning expertise.",
+    "watchOut": "Heavily focused on research-grade fine-tuning and reinforcement learning rather than API integration.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4493893138",
    "title": "Software Engineer, Backend (3-5 years)",
    "company": "PhonePe",
@@ -39064,49 +39295,6 @@
    }
   },
   {
-   "id": "4503595214",
-   "title": "Mobile Application Developer",
-   "company": "ServCrust",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEA1VrLOdghsw/company-logo_200_200/B4EZZrn5NhHcAQ-/0/1745562342722/servcrust_logo?e=2147483647&v=beta&t=6YPuML9v-Tn9PWyO7k7-k8PB5d6yWI-tghuhnV7wQo8",
-   "companyUrl": "https://in.linkedin.com/company/servcrust?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Construction",
-   "companySize": "51-200 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-23T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/mobile-application-developer-at-servcrust-4503595214?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/mobile-application-developer-at-servcrust-4503595214?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2-5",
-   "snippet": "About the Role We are looking for a Mobile Application Developer who can develop, maintain and enhance user-friendly mobile applications for Android and iOS platforms. The ideal candidate should have practical experience building mobile applications, integrating backend APIs, man",
-   "descDay": "2026-12-24",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "fit": {
-    "score": 46,
-    "matched": [
-     "TypeScript",
-     "JavaScript",
-     "React",
-     "REST API"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "4 of your skills appear (TypeScript, JavaScript, React, REST API); asks for 2-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Java",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4504463174",
    "title": "Fullstack Developer - .NET Core, React, AWS",
    "company": "Quest Global",
@@ -41907,6 +42095,49 @@
    }
   },
   {
+   "id": "4503598871",
+   "title": "AI Engineer",
+   "company": "Actualize",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHu1nYC2ZcOHA/company-logo_200_200/company-logo_200_200/0/1630607313928/actualizece_logo?e=2147483647&v=beta&t=WnFboEAftodjXIijAUk2rxW0WGdi_-9q6g3cx6CKpbU",
+   "companyUrl": "https://in.linkedin.com/company/actualizece?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "501-1,000 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-23T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/ai-engineer%E2%80%AF-at-actualize-4503598871?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-engineer%E2%80%AF-at-actualize-4503598871?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "AI Engineer Purpose Builds AI-assisted tools that help data engineers analyze, convert and test legacy ETL workloads. Key responsibilities Develop tools to analyze ETL workflows, generate draft code and create test cases. Evaluate tooling for coverage, accuracy and impact on engi",
+   "descDay": "2026-12-24",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "fit": {
+    "score": 45,
+    "matched": [
+     "Python",
+     "LLM"
+    ],
+    "stretch": [
+     "PySpark",
+     "Microsoft Fabric",
+     "ETL platforms",
+     "Ab Initio"
+    ],
+    "why": "Brings strong Python and applied LLM tooling skills to the table.",
+    "watchOut": "Missing required deep expertise in PySpark, legacy ETL workflows, and data migration.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4501787520",
    "title": "Software Development Engineer II, Timehub Experience",
    "company": "Amazon",
@@ -42166,46 +42397,6 @@
    }
   },
   {
-   "id": "4504679723",
-   "title": "Machine Learning Engineer",
-   "company": "NuPlay AI",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQFiiS0kjQPXcA/company-logo_200_200/B4DZ_LarsAHEAE-/0/1785824197827?e=2147483647&v=beta&t=BkKhBjMSs9Yz36cjFlCtqjrcSa_UtdEDPjl-5fgwB1w",
-   "companyUrl": "https://www.linkedin.com/company/nuplay-ai?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "51-200 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "onsite",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 148,
-   "applicantsText": "148",
-   "postedAt": "2026-12-23T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-nuplay-ai-4504679723?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-nuplay-ai-4504679723?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-6",
-   "snippet": "About NuPlay (formerly Nurix AI) At NuPlay, we are pioneering the Autopilot Enterprise. Our conversational AI agents handle workflows, drive outcomes, and deliver measurable impact for businesses. We build autonomous, multilingual agents capable of complex reasoning, contextual u",
-   "descDay": "2026-12-24",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "Python",
-     "LLM",
-     "WebSockets"
-    ],
-    "stretch": [],
-    "why": "3 of your skills appear (Python, LLM, WebSockets); asks for 2-6 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4490584194",
    "title": "Software Engineer III ( Java, AWS, SQL)",
    "company": "JPMorganChase",
@@ -42243,201 +42434,6 @@
     ],
     "why": "1 of your skills appear (AWS); title matches your target roles; asks for 3+ yrs — within reach.",
     "watchOut": "also wants Java, System Design, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505164922",
-   "title": "Custom Software Engineer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 47,
-   "applicantsText": "47",
-   "postedAt": "2026-12-22T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4505164922?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4505164922?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
-   "descDay": "2026-12-23",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "REST API"
-    ],
-    "stretch": [
-     "Java",
-     "Spring Boot"
-    ],
-    "why": "1 of your skills appear (REST API); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "also wants Java, Spring Boot",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4504647707",
-   "title": "Custom Software Engineer (.Net Full Stack Development, 2-4 yrs)",
-   "company": "Archer",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_200_200/B4EaGbJDjgIYAE-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=J-4TGoDl2KQAFqalDsd86hgpjflr0f93vZm3-3NVf9I",
-   "companyUrl": "https://uk.linkedin.com/company/meet-archer?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Artificial Intelligence",
-   "companySize": "51-200 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-23T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-net-full-stack-development-2-4-yrs-at-archer-4504647707?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-net-full-stack-development-2-4-yrs-at-archer-4504647707?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Archer is collaborating with Accenture to connect them with exceptional professionals for this role. Project Role Custom Software Engineer Project Role Description Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern",
-   "descDay": "2026-12-23",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "JavaScript"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (JavaScript); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4492958969",
-   "title": "Software Engineer II",
-   "company": "Rocket India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFmXxMZEVb3Ww/company-logo_200_200/B56ZwbvBNoKYAM-/0/1769991836833/rocket_india_logo?e=2147483647&v=beta&t=WNg8nAqutj4iFFq_VBlRk1G3uBaFbIlTw7lm0QuEzNM",
-   "companyUrl": "https://in.linkedin.com/company/rocket-india?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Financial Services",
-   "companySize": "5,001-10,000 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-22T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-rocket-india-4492958969?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-rocket-india-4492958969?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "Summary Mid-level software engineer who designs, builds, and delivers features end-to-end with moderate guidance. You'll take ownership of your service area within an established C#/.NET architecture, collaborating across product and engineering teams to drive impact. What You'll",
-   "descDay": "2026-12-23",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "REST API"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "1 of your skills appear (REST API); title matches your target roles; asks for 2-4 yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505167538",
-   "title": "Software Engineer - Product",
-   "company": "Archways",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQF4Uvqprlm3eQ/company-logo_200_200/B4EaKDgXrAI8AE-/0/1797502630806/archways_ai_logo?e=2147483647&v=beta&t=nJNhepUNP97GC-xN5sbB-MyVUNGfGv4ZzPfHpVPym98",
-   "companyUrl": "https://uk.linkedin.com/company/archways-ai?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "2-10 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-22T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-product-at-archways-4505167538?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-product-at-archways-4505167538?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2-4",
-   "snippet": "About Archways Archways helps organisations decide what software and AI to buy, build, renew or replace. Companies already depend on hundreds or thousands of software products, and AI is rapidly increasing the number of options available. Yet decisions about technology are still ",
-   "descDay": "2026-12-23",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "LLM"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (LLM); title matches your target roles; asks for 2-4 yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4495168881",
-   "title": "AI / ML Engineer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-24T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4495168881?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4495168881?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : AI / ML Engineer Project Role Description : Develops applications and systems that utilize AI tools, Cloud AI services, with proper cloud or on-prem application pipeline with production ready quality. Be able to apply GenAI models as part of the solution. Could als",
-   "descDay": "2026-12-24",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "LLM"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (LLM); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -44505,119 +44501,6 @@
     "why": "1 of your skills appear (AWS); title matches your target roles.",
     "watchOut": "also wants Java, Spring Boot, Kubernetes",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4487425124",
-   "title": "Applied AI Specialist-Cloud FullStack",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-22T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/applied-ai-specialist-cloud-fullstack-at-ibm-4487425124?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/applied-ai-specialist-cloud-fullstack-at-ibm-4487425124?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-23",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "1 of your skills appear (AWS); title matches your target roles.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4503598871",
-   "title": "AI Engineer",
-   "company": "Actualize",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHu1nYC2ZcOHA/company-logo_200_200/company-logo_200_200/0/1630607313928/actualizece_logo?e=2147483647&v=beta&t=WnFboEAftodjXIijAUk2rxW0WGdi_-9q6g3cx6CKpbU",
-   "companyUrl": "https://in.linkedin.com/company/actualizece?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "501-1,000 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-23T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/ai-engineer%E2%80%AF-at-actualize-4503598871?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/ai-engineer%E2%80%AF-at-actualize-4503598871?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "AI Engineer Purpose Builds AI-assisted tools that help data engineers analyze, convert and test legacy ETL workloads. Key responsibilities Develop tools to analyze ETL workflows, generate draft code and create test cases. Evaluate tooling for coverage, accuracy and impact on engi",
-   "descDay": "2026-12-24",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4487840858",
-   "title": "Technical Consultant-AI Integration",
-   "company": "IBM",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_200_200/company-logo_200_200/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=yWxQj1oew7nR92bDw8r80j2EiCwx29aNxLZktJYrsWw",
-   "companyUrl": "https://www.linkedin.com/company/ibm?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 157,
-   "applicantsText": "157",
-   "postedAt": "2026-12-23T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4487840858?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/technical-consultant-ai-integration-at-ibm-4487840858?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM ",
-   "descDay": "2026-12-24",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "LLM"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (LLM); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -48076,6 +47959,49 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4505164922",
+   "title": "Custom Software Engineer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 47,
+   "applicantsText": "47",
+   "postedAt": "2026-12-22T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4505164922?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4505164922?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
+   "descDay": "2026-12-23",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "fit": {
+    "score": 35,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "Spring Boot",
+     "Java"
+    ],
+    "why": "Shares backend engineering principles but lacks the mandatory Spring Boot stack proficiency.",
+    "watchOut": "Spring Boot is an explicit must-have skill where candidate has only basic Java.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -53014,6 +52940,94 @@
    }
   },
   {
+   "id": "4504647707",
+   "title": "Custom Software Engineer (.Net Full Stack Development, 2-4 yrs)",
+   "company": "Archer",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_200_200/B4EaGbJDjgIYAE-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=J-4TGoDl2KQAFqalDsd86hgpjflr0f93vZm3-3NVf9I",
+   "companyUrl": "https://uk.linkedin.com/company/meet-archer?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Artificial Intelligence",
+   "companySize": "51-200 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-23T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-net-full-stack-development-2-4-yrs-at-archer-4504647707?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-net-full-stack-development-2-4-yrs-at-archer-4504647707?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Archer is collaborating with Accenture to connect them with exceptional professionals for this role. Project Role Custom Software Engineer Project Role Description Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern",
+   "descDay": "2026-12-23",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "fit": {
+    "score": 28,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     ".NET",
+     "C#",
+     "ASP.NET"
+    ],
+    "why": "Candidate is a full-stack engineer, but works in TypeScript and Python instead of .NET.",
+    "watchOut": "Core requirement mandates .NET full-stack development experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4492958969",
+   "title": "Software Engineer II",
+   "company": "Rocket India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFmXxMZEVb3Ww/company-logo_200_200/B56ZwbvBNoKYAM-/0/1769991836833/rocket_india_logo?e=2147483647&v=beta&t=WNg8nAqutj4iFFq_VBlRk1G3uBaFbIlTw7lm0QuEzNM",
+   "companyUrl": "https://in.linkedin.com/company/rocket-india?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Financial Services",
+   "companySize": "5,001-10,000 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-22T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-rocket-india-4492958969?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-rocket-india-4492958969?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "Summary Mid-level software engineer who designs, builds, and delivers features end-to-end with moderate guidance. You'll take ownership of your service area within an established C#/.NET architecture, collaborating across product and engineering teams to drive impact. What You'll",
+   "descDay": "2026-12-23",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "fit": {
+    "score": 28,
+    "matched": [
+     "REST API",
+     "Docker",
+     "SQL"
+    ],
+    "stretch": [
+     "C#",
+     ".NET Core",
+     "xUnit"
+    ],
+    "why": "Matches mid-level backend engineering scope, but the underlying stack is completely mismatched.",
+    "watchOut": "The role strictly centers around modern C# and .NET architectures.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4504833153",
    "title": "Full Stack Engineer",
    "company": "Accenture in India",
@@ -54013,6 +54027,48 @@
     "watchOut": "also wants System Design; posted by a staffing agency",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4503595214",
+   "title": "Mobile Application Developer",
+   "company": "ServCrust",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEA1VrLOdghsw/company-logo_200_200/B4EZZrn5NhHcAQ-/0/1745562342722/servcrust_logo?e=2147483647&v=beta&t=6YPuML9v-Tn9PWyO7k7-k8PB5d6yWI-tghuhnV7wQo8",
+   "companyUrl": "https://in.linkedin.com/company/servcrust?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Construction",
+   "companySize": "51-200 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-23T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/mobile-application-developer-at-servcrust-4503595214?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/mobile-application-developer-at-servcrust-4503595214?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2-5",
+   "snippet": "About the Role We are looking for a Mobile Application Developer who can develop, maintain and enhance user-friendly mobile applications for Android and iOS platforms. The ideal candidate should have practical experience building mobile applications, integrating backend APIs, man",
+   "descDay": "2026-12-24",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "REST API"
+    ],
+    "stretch": [
+     "Android",
+     "iOS",
+     "Mobile Development"
+    ],
+    "why": "Candidate has backend API integration knowledge but no mobile app engineering background.",
+    "watchOut": "The role requires dedicated mobile application development across Android and iOS platforms.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
