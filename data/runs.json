@@ -2,6 +2,22 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-24T07:34:23.482Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 53,
+   "llmRanked": 60,
+   "heuristicRanked": 37,
+   "llmModel": "gemini:gemini-3.6-flash",
+   "apifyMonthUsageUsd": 2.9015713568466412,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "Hid 90 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
+    "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
+    "AI re-ranked 40 earlier job(s) that had rule-based scores."
+   ]
+  },
+  {
    "at": "2026-12-23T15:53:55.503Z",
    "status": "ok",
    "scraped": 0,
