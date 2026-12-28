@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T08:25:19.708Z",
+ "generatedAt": "2026-12-28T19:16:33.587Z",
  "todayIds": [
   "4489809123",
   "4472537117",
@@ -9704,6 +9704,51 @@
    }
   },
   {
+   "id": "4504782213",
+   "title": "Associate Software Engineer",
+   "company": "TalentRabbit",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQFWwP6RKr_XuQ/company-logo_200_200/B4DaEw29.MKcAE-/0/1791821078659/talentrabbit_logo?e=2147483647&v=beta&t=NuWTFX2y4INzzkNjIzDYso6eNBBTZxxTpGpr9zOsMYA",
+   "companyUrl": "https://sg.linkedin.com/company/talentrabbit?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "501-1,000 employees",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "region": "coimbatore",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 187,
+   "applicantsText": "187",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4504782213?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4504782213?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "The Opportunity We are looking for exceptional engineering graduates who are passionate about technology, coding, and building software solutions. This is an opportunity to kick-start your engineering career with a leading GCC, working on real-world technology challenges alongsid",
+   "descDay": "2026-12-28",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 85,
+    "matched": [
+     "Python",
+     "JavaScript",
+     "SQL",
+     "OOP",
+     "DBMS"
+    ],
+    "stretch": [
+     "Java",
+     "C++",
+     "Golang"
+    ],
+    "why": "Candidate exceeds the entry level requirements with solid full-stack experience in Python, JavaScript, and database fundamentals.",
+    "watchOut": "The role targets fresh engineering graduates, so candidate might be slightly overqualified.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4488229159",
    "title": "Software Engineer II - Python Full Stack Developer",
    "company": "FactSet",
@@ -14494,6 +14539,52 @@
     "why": "Strong backend fit for Node.js and NestJS microservices in an e-commerce platform environment.",
     "watchOut": "Job listing and primary stakeholders require Spanish language communication skills.",
     "workAuth": "not-stated",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4482866225",
+   "title": "CBS CSU Associate AI Engineer",
+   "company": "GRUNDFOS",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEBLAptUJzo8Q/company-logo_200_200/company-logo_200_200/0/1664528861554/grundfos_logo?e=2147483647&v=beta&t=Z2V8-XSiybsc2YNRL29EXMgjAITZH085f7lSUovel_k",
+   "companyUrl": "https://dk.linkedin.com/company/grundfos?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Industrial Machinery Manufacturing",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/cbs-csu-associate-ai-engineer-at-grundfos-4482866225?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/cbs-csu-associate-ai-engineer-at-grundfos-4482866225?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "1-3",
+   "snippet": "Long Description Are you passionate about applying artificial intelligence to solve real-world business challenges and driving intelligent automation at scale? Then join our mission to pioneer smarter water solutions that reduce energy use and improve lives. As our new CBS CSU As",
+   "descDay": "2026-12-28",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "Python",
+     "LLM",
+     "REST API",
+     "Docker",
+     "GCP"
+    ],
+    "stretch": [
+     "RPA tools",
+     "ML model training",
+     "CRM integration"
+    ],
+    "why": "Strong alignment with candidate's applied AI, GenAI API integrations, Python, and cloud services background.",
+    "watchOut": "Role touches enterprise RPA integrations and custom ML model training beyond standard LLM APIs.",
+    "workAuth": "n/a",
     "source": "llm"
    }
   },
@@ -29323,6 +29414,51 @@
    }
   },
   {
+   "id": "4481352361",
+   "title": "Software Engineer",
+   "company": "LSEG",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEfgZXAuQXg6w/company-logo_200_200/B56ZfK6LczHUAI-/0/1751455938973/london_stock_exchange_group_logo?e=2147483647&v=beta&t=FbEb7LaNL7bbfnhKt3alaBgv6kDic3jkwg2-4mhxhnI",
+   "companyUrl": "https://uk.linkedin.com/company/london-stock-exchange-group?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Financial Services",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-lseg-4481352361?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-lseg-4481352361?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "LSEG Data & Analytics is one of the world’s largest providers of financial markets data and infrastructure. With over 40,000 customers and 400,000 end users across approximately 190 markets, we are an essential partner to the global financial community and redefining the future o",
+   "descDay": "2026-12-27",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 68,
+    "matched": [
+     "Python",
+     "TypeScript",
+     "LLM",
+     "REST API",
+     "Docker",
+     "BigQuery"
+    ],
+    "stretch": [
+     "Enterprise financial data systems",
+     "Mid-to-lead seniority"
+    ],
+    "why": "Candidate has hands-on AI workflow integration, backend engineering, and cloud data analytics skills.",
+    "watchOut": "Seniority targets mid-to-lead levels and asks for enterprise-scale financial domain experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4495985441",
    "title": "Development Engineer 2",
    "company": "Comcast",
@@ -41315,48 +41451,6 @@
    }
   },
   {
-   "id": "4504782213",
-   "title": "Associate Software Engineer",
-   "company": "TalentRabbit",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQFWwP6RKr_XuQ/company-logo_200_200/B4DaEw29.MKcAE-/0/1791821078659/talentrabbit_logo?e=2147483647&v=beta&t=NuWTFX2y4INzzkNjIzDYso6eNBBTZxxTpGpr9zOsMYA",
-   "companyUrl": "https://sg.linkedin.com/company/talentrabbit?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "501-1,000 employees",
-   "location": "Coimbatore, Tamil Nadu, India",
-   "region": "coimbatore",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 187,
-   "applicantsText": "187",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4504782213?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4504782213?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "The Opportunity We are looking for exceptional engineering graduates who are passionate about technology, coding, and building software solutions. This is an opportunity to kick-start your engineering career with a leading GCC, working on real-world technology challenges alongsid",
-   "descDay": "2026-12-28",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 52,
-    "matched": [
-     "JavaScript",
-     "Python",
-     "SQL"
-    ],
-    "stretch": [
-     "Java",
-     "Golang"
-    ],
-    "why": "3 of your skills appear (JavaScript, Python, SQL); title matches your target roles.",
-    "watchOut": "also wants Java, Golang",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4488892337",
    "title": "AI / ML Engineer",
    "company": "Accenture in India",
@@ -41631,128 +41725,6 @@
     ],
     "why": "2 of your skills appear (SQL, REST API); title matches your target roles; asks for 3-7, 2+ yrs — within reach.",
     "watchOut": "also wants Go",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505280592",
-   "title": "DevOps Engineer",
-   "company": "Talentgigs",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxgXm8-8vd3Q/company-logo_200_200/B56ZdefgpDGoAI-/0/1749637008713/talentgigs_logo?e=2147483647&v=beta&t=h8H8CAfkIhDq2yBoMhrgNONr1qCerHIDnlvMnMcQbI8",
-   "companyUrl": "https://in.linkedin.com/company/talentgigs?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "51-200 employees",
-   "location": "Coimbatore, Tamil Nadu, India",
-   "region": "coimbatore",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 68,
-   "applicantsText": "68",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/devops-engineer-at-talentgigs-4505280592?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/devops-engineer-at-talentgigs-4505280592?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3+",
-   "snippet": "Role: Devops Engineer Experience: 3+ years Location: Coimbatore Mandatory Skills: Docker, Kubernetes, Prometheus, Grafana, ELK/Loki) JD: Key Requirements: Strong hands-on experience in Docker (Mandatory) Strong hands-on experience in Kubernetes (Mandatory) Solid knowledge of Git ",
-   "descDay": "2026-12-27",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Python",
-     "Docker",
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "Kubernetes",
-     "CI/CD"
-    ],
-    "why": "4 of your skills appear (Python, Docker, GCP, AWS); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Kubernetes, CI/CD; posted by a staffing agency",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4495195426",
-   "title": "Software Engineer Prediction Markets",
-   "company": "Albert Bow",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHueH1bM6fmcA/company-logo_200_200/B56ZzSivK8IcAM-/0/1773058847827/albertbow_logo?e=2147483647&v=beta&t=Cej3e0MygOQgLZBDB89zKJ_UxSZ_VjYnKa4wZodfHf8",
-   "companyUrl": "https://uk.linkedin.com/company/albertbow?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "11-50 employees",
-   "location": "United States",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 156,
-   "applicantsText": "156",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Trading Systems Engineer, Prediction Markets | HFT & MFT | DeFi | Remote We are a crypto native trading and technology firm specialising in quantitative strategies, automated market making, and DeFi infrastructure. Currently executing hundreds of millions in weekly trading volume",
-   "descDay": "2026-12-28",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Python",
-     "WebSockets"
-    ],
-    "stretch": [],
-    "why": "2 of your skills appear (Python, WebSockets); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "posted by a staffing agency",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4482866225",
-   "title": "CBS CSU Associate AI Engineer",
-   "company": "GRUNDFOS",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEBLAptUJzo8Q/company-logo_200_200/company-logo_200_200/0/1664528861554/grundfos_logo?e=2147483647&v=beta&t=Z2V8-XSiybsc2YNRL29EXMgjAITZH085f7lSUovel_k",
-   "companyUrl": "https://dk.linkedin.com/company/grundfos?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Industrial Machinery Manufacturing",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/cbs-csu-associate-ai-engineer-at-grundfos-4482866225?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/cbs-csu-associate-ai-engineer-at-grundfos-4482866225?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "1-3",
-   "snippet": "Long Description Are you passionate about applying artificial intelligence to solve real-world business challenges and driving intelligent automation at scale? Then join our mission to pioneer smarter water solutions that reduce energy use and improve lives. As our new CBS CSU As",
-   "descDay": "2026-12-28",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 51,
-    "matched": [
-     "Python",
-     "LLM"
-    ],
-    "stretch": [],
-    "why": "2 of your skills appear (Python, LLM); title matches your target roles; asks for 1-3 yrs — within reach.",
-    "watchOut": "Nothing obvious.",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -43306,43 +43278,50 @@
    }
   },
   {
-   "id": "4454132555",
-   "title": "Sr. Software Engineer, Structural",
-   "company": "Higharc",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHFx-m_sXG6UQ/company-logo_200_200/company-logo_200_200/0/1674578318261/higharc_logo?e=2147483647&v=beta&t=SIkToGP_uZoqTPFPNyfKJzLaqgic9oZIO2utV1jV-aE",
-   "companyUrl": "https://www.linkedin.com/company/higharc?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "201-500 employees",
-   "location": "United States",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
+   "id": "4505280592",
+   "title": "DevOps Engineer",
+   "company": "Talentgigs",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxgXm8-8vd3Q/company-logo_200_200/B56ZdefgpDGoAI-/0/1749637008713/talentgigs_logo?e=2147483647&v=beta&t=h8H8CAfkIhDq2yBoMhrgNONr1qCerHIDnlvMnMcQbI8",
+   "companyUrl": "https://in.linkedin.com/company/talentgigs?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "51-200 employees",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "region": "coimbatore",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/sr-software-engineer-structural-at-higharc-4454132555?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/sr-software-engineer-structural-at-higharc-4454132555?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "About Us Higharc is a VC-backed startup that is changing how new homes are designed and built. Join a founding team who’ve shipped products for Autodesk, Electronic Arts, Nike, and Apple. We have raised over $175M with support from top-notch venture capital firms and more than 18",
-   "descDay": "2026-12-28",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
+   "applicants": 68,
+   "applicantsText": "68",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/devops-engineer-at-talentgigs-4505280592?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/devops-engineer-at-talentgigs-4505280592?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3+",
+   "snippet": "Role: Devops Engineer Experience: 3+ years Location: Coimbatore Mandatory Skills: Docker, Kubernetes, Prometheus, Grafana, ELK/Loki) JD: Key Requirements: Strong hands-on experience in Docker (Mandatory) Strong hands-on experience in Kubernetes (Mandatory) Solid knowledge of Git ",
+   "descDay": "2026-12-27",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
    "fit": {
-    "score": 49,
+    "score": 48,
     "matched": [
-     "TypeScript",
-     "Python",
-     "React"
+     "Docker",
+     "GCP",
+     "AWS",
+     "Python"
     ],
-    "stretch": [],
-    "why": "3 of your skills appear (TypeScript, Python, React); title matches your target roles; asks for 3-5 yrs — within reach.",
-    "watchOut": "\"Senior\" title — usually expects 5+ years",
-    "workAuth": "not-stated",
-    "source": "heuristic"
+    "stretch": [
+     "Kubernetes",
+     "Prometheus",
+     "Grafana",
+     "ELK",
+     "CI/CD"
+    ],
+    "why": "Candidate has hands-on Docker and cloud infrastructure experience alongside Python scripting.",
+    "watchOut": "This is a dedicated DevOps role requiring mandatory Kubernetes and monitoring tool expertise candidate lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -45483,86 +45462,6 @@
    }
   },
   {
-   "id": "4497544684",
-   "title": "Software Engineer - Simcenter Inspire",
-   "company": "Siemens Digital Industries Software",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFTiUh1DUJ3fA/company-logo_200_200/company-logo_200_200/0/1719793387652/siemenssoftware_logo?e=2147483647&v=beta&t=hXlE4XMQjMejpFnQnRsPz-oWrObapRoYWxkhlHooLPE",
-   "companyUrl": "https://www.linkedin.com/company/siemenssoftware?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "5,001-10,000 employees",
-   "location": "Pune Division, Maharashtra, India",
-   "region": "other",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 117,
-   "applicantsText": "117",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497544684?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497544684?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-7",
-   "snippet": "Company Overview : Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in ou",
-   "descDay": "2026-12-27",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 48,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles; asks for 3-7 yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497545648",
-   "title": "Software Engineer - Simcenter Inspire",
-   "company": "Siemens Digital Industries Software",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFTiUh1DUJ3fA/company-logo_200_200/company-logo_200_200/0/1719793387652/siemenssoftware_logo?e=2147483647&v=beta&t=hXlE4XMQjMejpFnQnRsPz-oWrObapRoYWxkhlHooLPE",
-   "companyUrl": "https://www.linkedin.com/company/siemenssoftware?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "5,001-10,000 employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "hybrid",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 167,
-   "applicantsText": "167",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497545648?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497545648?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-7",
-   "snippet": "Company Overview : Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in ou",
-   "descDay": "2026-12-27",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 48,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles; asks for 3-7 yrs — within reach.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4506359436",
    "title": "Deployed Engineer",
    "company": "Vinny",
@@ -45647,96 +45546,6 @@
     "why": "5 of your skills appear in the description.",
     "watchOut": "title is outside your usual target roles; also wants Java, Spring Boot, CI/CD",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4459193352",
-   "title": "C# Developer",
-   "company": "SGI",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQFOSkm_312aKw/company-logo_200_200/company-logo_200_200/0/1641306162542/source_group_international_logo?e=2147483647&v=beta&t=SB7SHXgjgjfojOT_IG5MB5bpXElsa6mLc9zH4QC0vNU",
-   "companyUrl": "https://uk.linkedin.com/company/source-group-international?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "51-200 employees",
-   "location": "United Kingdom",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "salary": "$90000",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://uk.linkedin.com/jobs/view/c%23-developer-at-sgi-4459193352?trk=public_jobs_topcard-title",
-   "applyUrl": "https://uk.linkedin.com/jobs/view/c%23-developer-at-sgi-4459193352?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Job Description Location: London, United Kingdom Salary: £90,000 per annum Overview An opportunity for a skilled C# Developer to join a financial services technology team delivering high-performance, secure and resilient systems. You will work across the full software development",
-   "descDay": "2026-12-27",
-   "keywordScore": 23,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 47,
-    "matched": [
-     "SQL",
-     "REST API",
-     "RabbitMQ",
-     "Docker",
-     "AWS"
-    ],
-    "stretch": [
-     "Kubernetes",
-     "Kafka",
-     "CI/CD"
-    ],
-    "why": "5 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Kubernetes, Kafka, CI/CD; posted by a staffing agency",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505511303",
-   "title": "Java Developer",
-   "company": "India's Future Investors - Money Entertainment Reality Show",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG6oSce9xrXQA/company-logo_200_200/B56aBAPw5bIYAE-/0/1787784270023/indiasfutureinvestors_logo?e=2147483647&v=beta&t=3xORqEM0twU8gpjHlP4tUMInkPnJmPeD9eF5-BjIGAU",
-   "companyUrl": "https://in.linkedin.com/company/indiasfutureinvestors?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Education",
-   "companySize": "11-50 employees",
-   "location": "India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/java-developer-at-india-s-future-investors-money-entertainment-reality-show-4505511303?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/java-developer-at-india-s-future-investors-money-entertainment-reality-show-4505511303?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Company Description India’s Future Investors (IFI) is India’s Money Entertainment Reality Show that combines money intelligence, human behavior, competition, and entertainment. Through immersive challenges and real-world financial scenarios, IFI explores how people think, priorit",
-   "descDay": "2026-12-27",
-   "keywordScore": 23,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 47,
-    "matched": [
-     "MongoDB",
-     "SQL",
-     "REST API",
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "Java",
-     "CI/CD"
-    ],
-    "why": "5 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Java, CI/CD",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -46051,6 +45860,48 @@
     ],
     "why": "Candidate has standard SQL and AWS usage, but lacks deep pure-DBA and procedural SQL specialization.",
     "watchOut": "Role demands dedicated PostgreSQL tuning and internal development rather than general backend SQL.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4505511303",
+   "title": "Java Developer",
+   "company": "India's Future Investors - Money Entertainment Reality Show",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG6oSce9xrXQA/company-logo_200_200/B56aBAPw5bIYAE-/0/1787784270023/indiasfutureinvestors_logo?e=2147483647&v=beta&t=3xORqEM0twU8gpjHlP4tUMInkPnJmPeD9eF5-BjIGAU",
+   "companyUrl": "https://in.linkedin.com/company/indiasfutureinvestors?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Education",
+   "companySize": "11-50 employees",
+   "location": "India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/java-developer-at-india-s-future-investors-money-entertainment-reality-show-4505511303?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/java-developer-at-india-s-future-investors-money-entertainment-reality-show-4505511303?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Company Description India’s Future Investors (IFI) is India’s Money Entertainment Reality Show that combines money intelligence, human behavior, competition, and entertainment. Through immersive challenges and real-world financial scenarios, IFI explores how people think, priorit",
+   "descDay": "2026-12-27",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 45,
+    "matched": [
+     "Microservices",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Java",
+     "Spring Framework"
+    ],
+    "why": "Candidate is familiar with backend microservice architecture and general backend design.",
+    "watchOut": "Requires core Java and Spring Framework development, while candidate's Java is only basic/learning.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -49540,48 +49391,6 @@
     "stretch": [],
     "why": "3 of your skills appear (JavaScript, LLM, REST API); asks for 3+ yrs — within reach.",
     "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4481352361",
-   "title": "Software Engineer",
-   "company": "LSEG",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEfgZXAuQXg6w/company-logo_200_200/B56ZfK6LczHUAI-/0/1751455938973/london_stock_exchange_group_logo?e=2147483647&v=beta&t=FbEb7LaNL7bbfnhKt3alaBgv6kDic3jkwg2-4mhxhnI",
-   "companyUrl": "https://uk.linkedin.com/company/london-stock-exchange-group?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Financial Services",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-lseg-4481352361?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-lseg-4481352361?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "LSEG Data & Analytics is one of the world’s largest providers of financial markets data and infrastructure. With over 40,000 customers and 400,000 end users across approximately 190 markets, we are an essential partner to the global financial community and redefining the future o",
-   "descDay": "2026-12-27",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "Python",
-     "AWS"
-    ],
-    "stretch": [
-     "Java",
-     "Go",
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (Python, AWS); title matches your target roles.",
-    "watchOut": "also wants Java, Go, CI/CD",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -53734,6 +53543,51 @@
    }
   },
   {
+   "id": "4459193352",
+   "title": "C# Developer",
+   "company": "SGI",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQFOSkm_312aKw/company-logo_200_200/company-logo_200_200/0/1641306162542/source_group_international_logo?e=2147483647&v=beta&t=SB7SHXgjgjfojOT_IG5MB5bpXElsa6mLc9zH4QC0vNU",
+   "companyUrl": "https://uk.linkedin.com/company/source-group-international?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "51-200 employees",
+   "location": "United Kingdom",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "salary": "$90000",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://uk.linkedin.com/jobs/view/c%23-developer-at-sgi-4459193352?trk=public_jobs_topcard-title",
+   "applyUrl": "https://uk.linkedin.com/jobs/view/c%23-developer-at-sgi-4459193352?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Job Description Location: London, United Kingdom Salary: £90,000 per annum Overview An opportunity for a skilled C# Developer to join a financial services technology team delivering high-performance, secure and resilient systems. You will work across the full software development",
+   "descDay": "2026-12-27",
+   "keywordScore": 23,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 38,
+    "matched": [
+     "SQL",
+     "REST API",
+     "Microservices"
+    ],
+    "stretch": [
+     "C#",
+     ".NET",
+     ".NET 6+",
+     "Entity Framework"
+    ],
+    "why": "Understands backend architecture, relational databases, and RESTful APIs.",
+    "watchOut": "Role requires strong commercial C# and .NET experience which the candidate does not have.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4474339641",
    "title": "Software Dev Engineer- Windows or Linux development experience",
    "company": "SonicWall",
@@ -56199,6 +56053,50 @@
     "watchOut": "title is outside your usual target roles; posted by a staffing agency",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4495195426",
+   "title": "Software Engineer Prediction Markets",
+   "company": "Albert Bow",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHueH1bM6fmcA/company-logo_200_200/B56ZzSivK8IcAM-/0/1773058847827/albertbow_logo?e=2147483647&v=beta&t=Cej3e0MygOQgLZBDB89zKJ_UxSZ_VjYnKa4wZodfHf8",
+   "companyUrl": "https://uk.linkedin.com/company/albertbow?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "11-50 employees",
+   "location": "United States",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 156,
+   "applicantsText": "156",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Trading Systems Engineer, Prediction Markets | HFT & MFT | DeFi | Remote We are a crypto native trading and technology firm specialising in quantitative strategies, automated market making, and DeFi infrastructure. Currently executing hundreds of millions in weekly trading volume",
+   "descDay": "2026-12-28",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 35,
+    "matched": [
+     "WebSockets",
+     "REST API"
+    ],
+    "stretch": [
+     "Rust",
+     "HFT",
+     "Low-latency systems",
+     "Quantitative finance"
+    ],
+    "why": "Candidate understands real-time communication via WebSockets and API integration.",
+    "watchOut": "Heavily focused on Rust and HFT/quant trading loop optimization outside candidate's stack and domain.",
+    "workAuth": "not-stated",
+    "source": "llm"
    }
   },
   {
@@ -60115,6 +60013,50 @@
    }
   },
   {
+   "id": "4454132555",
+   "title": "Sr. Software Engineer, Structural",
+   "company": "Higharc",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHFx-m_sXG6UQ/company-logo_200_200/company-logo_200_200/0/1674578318261/higharc_logo?e=2147483647&v=beta&t=SIkToGP_uZoqTPFPNyfKJzLaqgic9oZIO2utV1jV-aE",
+   "companyUrl": "https://www.linkedin.com/company/higharc?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "201-500 employees",
+   "location": "United States",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/sr-software-engineer-structural-at-higharc-4454132555?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/sr-software-engineer-structural-at-higharc-4454132555?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "About Us Higharc is a VC-backed startup that is changing how new homes are designed and built. Join a founding team who’ve shipped products for Autodesk, Electronic Arts, Nike, and Apple. We have raised over $175M with support from top-notch venture capital firms and more than 18",
+   "descDay": "2026-12-28",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 30,
+    "matched": [
+     "TypeScript",
+     "Docker"
+    ],
+    "stretch": [
+     "Structural engineering",
+     "Mechanical engineering",
+     "CAD algorithms",
+     "Senior architecture"
+    ],
+    "why": "General software engineering principles and AI-assisted workflows.",
+    "watchOut": "Requires deep structural or mechanical engineering domain knowledge and senior-level architecture experience.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4490525051",
    "title": "Software Engineer II with Accounting Experience (Chile)",
    "company": "Sezzle",
@@ -62889,6 +62831,92 @@
     "watchOut": "also wants Java",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4497544684",
+   "title": "Software Engineer - Simcenter Inspire",
+   "company": "Siemens Digital Industries Software",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFTiUh1DUJ3fA/company-logo_200_200/company-logo_200_200/0/1719793387652/siemenssoftware_logo?e=2147483647&v=beta&t=hXlE4XMQjMejpFnQnRsPz-oWrObapRoYWxkhlHooLPE",
+   "companyUrl": "https://www.linkedin.com/company/siemenssoftware?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "5,001-10,000 employees",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "other",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 117,
+   "applicantsText": "117",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497544684?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497544684?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-7",
+   "snippet": "Company Overview : Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in ou",
+   "descDay": "2026-12-27",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "Python"
+    ],
+    "stretch": [
+     "Multibody dynamics",
+     "C++",
+     "Vehicle dynamics simulation",
+     "1-D/3-D modeling"
+    ],
+    "why": "Matches basic programming and GUI principles.",
+    "watchOut": "Specialized physics simulation and mechanical engineering domain completely distant from candidate's web/cloud stack.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4497545648",
+   "title": "Software Engineer - Simcenter Inspire",
+   "company": "Siemens Digital Industries Software",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFTiUh1DUJ3fA/company-logo_200_200/company-logo_200_200/0/1719793387652/siemenssoftware_logo?e=2147483647&v=beta&t=hXlE4XMQjMejpFnQnRsPz-oWrObapRoYWxkhlHooLPE",
+   "companyUrl": "https://www.linkedin.com/company/siemenssoftware?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "5,001-10,000 employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "hybrid",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 167,
+   "applicantsText": "167",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497545648?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-simcenter-inspire-at-siemens-digital-industries-software-4497545648?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-7",
+   "snippet": "Company Overview : Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in ou",
+   "descDay": "2026-12-27",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "Python"
+    ],
+    "stretch": [
+     "Multibody dynamics",
+     "C++",
+     "Vehicle dynamics simulation",
+     "1-D/3-D modeling"
+    ],
+    "why": "Matches basic programming concepts.",
+    "watchOut": "Specialized physics simulation and automotive modeling domain outside web development background.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
