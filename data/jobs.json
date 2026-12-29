@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T08:32:07.723Z",
+ "generatedAt": "2026-12-29T16:39:56.838Z",
  "todayIds": [
   "4492062848",
   "4456756081",
@@ -10100,6 +10100,50 @@
    }
   },
   {
+   "id": "4504761159",
+   "title": "Software Engineer",
+   "company": "RiVirtual India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEOgET_x4R8Aw/company-logo_200_200/B4DaGYdOs5HkAE-/0/1793559162079?e=2147483647&v=beta&t=cAZuEV5OBt2Y78VlzChDDQTyeVObQ6mqwwv6lV3bVK0",
+   "companyUrl": "https://www.linkedin.com/company/rivirtual-india?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "51-200 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-rivirtual-india-4504761159?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-rivirtual-india-4504761159?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Company Description RiVirtual is a Real Estate Intelligence company based in New York, delivering advanced solutions for real estate investments, commercial and residential real estate, and real estate digital transformation. The organization combines FinTech and PropTech innovat",
+   "descDay": "2026-12-28",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 85,
+    "matched": [
+     "Python",
+     "Node.js",
+     "REST API",
+     "LLM",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "FinTech/PropTech domain knowledge"
+    ],
+    "why": "Candidate's experience developing backend APIs and AI-driven features maps directly to this role.",
+    "watchOut": "Company requires self-sufficient remote delivery across backend services and data integrations.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4488229159",
    "title": "Software Engineer II - Python Full Stack Developer",
    "company": "FactSet",
@@ -15128,6 +15172,53 @@
    }
   },
   {
+   "id": "4506868467",
+   "title": "Custom Software Engineer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506868467?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506868467?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
+   "descDay": "2026-12-29",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 82,
+    "matched": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Node.js",
+     "FastAPI",
+     "REST API",
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "3+ years experience"
+    ],
+    "why": "Strong stack alignment with candidate's end-to-end web application development experience in modern frameworks.",
+    "watchOut": "Requires 3+ years experience while candidate has 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4501948800",
    "title": "Senior Software Engineer I (Frontend)",
    "company": "MakeMyTrip",
@@ -16802,6 +16893,51 @@
     "why": "Strong match for building scalable Node.js and Python backend APIs and real-time services.",
     "watchOut": "Asks for 3+ years of experience and domain knowledge in computer vision and predictive analytics.",
     "workAuth": "open",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4506810212",
+   "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+   "company": "Amazon",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
+   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 73,
+   "applicantsText": "73",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-at-amazon-4506810212?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-at-amazon-4506810212?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+, 2+",
+   "snippet": "Description Amazon's International Seller Services (ISS) org is seeking a Software Development Engineer on a team working on transformative products and tools to help 3P Sellers. We are developing innovative products that leverage generative and agentic AI to transform workflows ",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 80,
+    "matched": [
+     "LLM",
+     "Python",
+     "AWS",
+     "REST API",
+     "Docker",
+     "Vector database"
+    ],
+    "stretch": [
+     "Distributed systems at Amazon scale"
+    ],
+    "why": "Strong alignment with candidate's hands-on experience building GenAI integrations and backend services.",
+    "watchOut": "Amazon SDE roles often expect strong core Java and deep distributed systems experience.",
+    "workAuth": "n/a",
     "source": "llm"
    }
   },
@@ -19427,6 +19563,50 @@
     ],
     "why": "Solid alignment with candidate's Python backend, REST API design, and Linux development skills.",
     "watchOut": "Requires 3–5 years of dedicated Python engineering experience.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4454628757",
+   "title": "Developer II - Software Engineering",
+   "company": "UST",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEr-ib3Nn15Aw/company-logo_200_200/company-logo_200_200/0/1648787427825/ustglobal_logo?e=2147483647&v=beta&t=ipHohts0wvsaLJGLY5YsZdZqfVVHrF5CD_HK95K8ps8",
+   "companyUrl": "https://www.linkedin.com/company/ustglobal?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-at-ust-4454628757?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-at-ust-4454628757?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Role Description Mandatory Skills: Tasks / Responsibilities: Collaborate with the stakeholders/partners to understand the requirement Develop and maintain Python based tools Write and manage unit tests using PyTest Handle code repositories with GIT Assist in setting up and mainta",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 78,
+    "matched": [
+     "Python",
+     "REST API",
+     "Git",
+     "Docker"
+    ],
+    "stretch": [
+     "PyTest",
+     "Jenkins",
+     "Rhapsody"
+    ],
+    "why": "Good alignment with candidate's Python development, version control, and Linux backend toolset.",
+    "watchOut": "Requires experience with specific software modeling tools like Rhapsody.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -25864,6 +26044,52 @@
     ],
     "why": "Candidate brings solid full-stack SaaS engineering experience combined with applied AI tool integration.",
     "watchOut": "Role demands mid-to-senior level independent ownership from spec to production.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4496461171",
+   "title": "Software Development Engineer II",
+   "company": "JioStar",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEhEL0Nx5zgWA/company-logo_200_200/B4DZjhSbP4HYAI-/0/1756126361005/jio_star_logo?e=2147483647&v=beta&t=lBnZMITwKhJ_KRv7_dFNlWQ8GJNFHvwXQOP-wXi-sRc",
+   "companyUrl": "https://www.linkedin.com/company/jio-star?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Entertainment Providers",
+   "companySize": "5,001-10,000 employees",
+   "location": "Greater Bengaluru Area",
+   "region": "bengaluru",
+   "workMode": "onsite",
+   "seniority": "Not Applicable",
+   "contractType": "Contract",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-jiostar-4496461171?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-jiostar-4496461171?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "Job Title: Software Development Engineer - II Department, Level: Viewer Experiences, X21 Location: Onsite, Bangalore Work Type: Full time Job Summary: As an SDE-II, you’ll build backend systems that power the most critical moments in a user’s journey — from opening the app, to ex",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 72,
+    "matched": [
+     "Node.js",
+     "REST API",
+     "Redis",
+     "RabbitMQ",
+     "WebSockets",
+     "SQL"
+    ],
+    "stretch": [
+     "High-scale compositors",
+     "OTT platform scale"
+    ],
+    "why": "Good fit for backend API development and real-time messaging within the required 2-4 years range.",
+    "watchOut": "Designing high-concurrency layout engines at JioHotstar scale is a substantial stretch.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -34200,6 +34426,96 @@
    }
   },
   {
+   "id": "4506690933",
+   "title": "Software Developer",
+   "company": "Hewlett Packard Enterprise",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQG3eeRIFGMG9g/company-logo_200_200/B4EZdkxlEZH0AM-/0/1749742408362/hewlett_packard_enterprise_logo?e=2147483647&v=beta&t=BdEX1JvEbsewih_v-ZF0408LdCQBjpc_Y53RVUMEUp0",
+   "companyUrl": "https://www.linkedin.com/company/hewlett-packard-enterprise?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "onsite",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-developer-at-hewlett-packard-enterprise-4506690933?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-at-hewlett-packard-enterprise-4506690933?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE office. Who We Are Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on ",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 62,
+    "matched": [
+     "Python",
+     "Linux",
+     "Docker",
+     "LLM"
+    ],
+    "stretch": [
+     "C",
+     "C++",
+     "OS networking internals"
+    ],
+    "why": "Experience level matches well, and the candidate has solid Python, Linux, and applied AI fundamentals.",
+    "watchOut": "Heavy emphasis on lower-level C/C++ and systems programming concepts.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4505278815",
+   "title": "Creative Developer, Frontend",
+   "company": "HumanitApp",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHM2PGdrPFLwA/company-logo_200_200/B56Zn7y0ekH8AI-/0/1760866027948?e=2147483647&v=beta&t=Nph6rhGiGo8flSxUBadjgrDuALjSC_hPW9j9lAsI6Hc",
+   "companyUrl": "https://www.linkedin.com/company/humanitapp?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Artificial Intelligence",
+   "companySize": "2-10 employees",
+   "location": "India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/creative-developer-frontend-at-humanitapp-4505278815?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/creative-developer-frontend-at-humanitapp-4505278815?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Creative Developer, Frontend · Full-time · Remote from India HumanitApp is sharing a full-time opportunity with micro1. The role is open worldwide, including to candidates based in India. You’ll build marketing websites where motion, typography and interaction are as important as",
+   "descDay": "2026-12-27",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 62,
+    "matched": [
+     "Next.js",
+     "React",
+     "TypeScript",
+     "JavaScript"
+    ],
+    "stretch": [
+     "GSAP",
+     "Three.js",
+     "Framer Motion",
+     "Headless CMS"
+    ],
+    "why": "Candidate has strong modern frontend skills in React, Next.js, and TypeScript.",
+    "watchOut": "Role specifically focuses on creative web design, complex motion animations, and 3D graphics.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4474560010",
    "title": "Application Developer",
    "company": "Consertus",
@@ -42299,6 +42615,92 @@
    }
   },
   {
+   "id": "4286640981",
+   "title": "Software Engineer - App Stores",
+   "company": "Canonical",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_200_200/company-logo_200_200/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=8bvNchVKJ8q10Vhke__Sug7yhQO5EHDK7pgvPLQndJA",
+   "companyUrl": "https://uk.linkedin.com/company/canonical?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "1,001-5,000 employees",
+   "location": "EMEA",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286640981?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286640981?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+   "descDay": "2026-12-27",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "Python",
+     "REST API",
+     "Linux",
+     "Docker"
+    ],
+    "stretch": [
+     "Golang",
+     "High-scale architecture"
+    ],
+    "why": "Candidate brings solid Python backend and Linux deployment experience suitable for cloud web services.",
+    "watchOut": "Canonical prefers Golang proficiency and targets mid-to-senior engineers with deep systems experience.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4286646505",
+   "title": "Software Engineer - App Stores",
+   "company": "Canonical",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_200_200/company-logo_200_200/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=8bvNchVKJ8q10Vhke__Sug7yhQO5EHDK7pgvPLQndJA",
+   "companyUrl": "https://uk.linkedin.com/company/canonical?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "1,001-5,000 employees",
+   "location": "Latin America",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 146,
+   "applicantsText": "146",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286646505?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286646505?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+   "descDay": "2026-12-28",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "Python",
+     "REST API",
+     "Linux",
+     "Docker"
+    ],
+    "stretch": [
+     "Golang",
+     "High-scale architecture"
+    ],
+    "why": "Relevant Python backend and Linux web service background align with Canonical store backend services.",
+    "watchOut": "The role targets Latin America and requires Golang knowledge along with higher seniority.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4488892337",
    "title": "AI / ML Engineer",
    "company": "Accenture in India",
@@ -44087,6 +44489,96 @@
    }
   },
   {
+   "id": "4466577570",
+   "title": "Application Developer - Production Engineering, Java",
+   "company": "UPS",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
+   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Truck Transportation",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466577570?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466577570?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "Before you apply to a job, select your language preference from the options available at the top right of this page. Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented tea",
+   "descDay": "2026-12-28",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "GCP",
+     "SQL",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Java",
+     "SRE practices",
+     "Observability"
+    ],
+    "why": "Experience with cloud platforms, SQL, and REST APIs matches the foundational operations requirements.",
+    "watchOut": "Role centers on Java application development and candidate only has basic or learning Java skills.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4466517077",
+   "title": "Application Developer - Production Engineering, Java",
+   "company": "UPS",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
+   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Truck Transportation",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466517077?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466517077?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-4",
+   "snippet": "Before you apply to a job, select your language preference from the options available at the top right of this page. Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented tea",
+   "descDay": "2026-12-28",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 50,
+    "matched": [
+     "GCP",
+     "SQL",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Java",
+     "SRE practices",
+     "Observability"
+    ],
+    "why": "Candidate matches cloud, API, and database requirements for this junior-to-mid operations developer opening.",
+    "watchOut": "Primary language is Java, which candidate only knows at a basic level.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4496249605",
    "title": "Backend Security Engineer (Remote)",
    "company": "Joblet-AI",
@@ -44121,48 +44613,6 @@
     "stretch": [],
     "why": "2 of your skills appear (Python, LLM); title matches your target roles.",
     "watchOut": "posted by a staffing agency",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4482639900",
-   "title": "Senior Software Engineer",
-   "company": "Teradata",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGgQByLIN_rtA/company-logo_200_200/company-logo_200_200/0/1697134375805/teradata_logo?e=2147483647&v=beta&t=asQ8519TXI5S3MpGLTIJhlNdxXVMaSdnooBer4jxTUc",
-   "companyUrl": "https://www.linkedin.com/company/teradata?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-teradata-4482639900?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-teradata-4482639900?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3-6",
-   "snippet": "Our Company: At Teradata, we believe that people thrive when empowered with better information. Teradata Autonomous Knowledge Platform activates enterprise intelligence by unifying data, knowledge and business context to achieve tangible outcomes. With Teradata, organizations can",
-   "descDay": "2026-12-29",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 49,
-    "matched": [
-     "REST API",
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "3 of your skills appear (REST API, GCP, AWS); title matches your target roles; asks for 3-6 yrs — within reach.",
-    "watchOut": "\"Senior\" title — usually expects 5+ years; also wants CI/CD",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -46398,8 +46848,8 @@
    }
   },
   {
-   "id": "4506810212",
-   "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+   "id": "4506875743",
+   "title": "Software Development Engineer - II",
    "company": "Amazon",
    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
    "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
@@ -46411,69 +46861,36 @@
    "workMode": "unknown",
    "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 73,
-   "applicantsText": "73",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-at-amazon-4506810212?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-at-amazon-4506810212?trk=public_jobs_topcard-title",
+   "applicants": 101,
+   "applicantsText": "101",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-amazon-4506875743?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-amazon-4506875743?trk=public_jobs_topcard-title",
    "applyType": "external",
    "yearsRequired": "3+, 2+",
-   "snippet": "Description Amazon's International Seller Services (ISS) org is seeking a Software Development Engineer on a team working on transformative products and tools to help 3P Sellers. We are developing innovative products that leverage generative and agentic AI to transform workflows ",
+   "snippet": "Description Selling Partner Identity Verification (SPIV) team ensures that Amazon is a safe and trustworthy place to shop and an amazing place to build a successful business selling products. We support this mission through providing a secure and accurate Identity verification pl",
    "descDay": "2026-12-29",
-   "keywordScore": 5,
+   "keywordScore": 0,
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
    "fit": {
     "score": 48,
     "matched": [
-     "LLM"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (LLM); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4428024310",
-   "title": "Associate Software Engineer - Spark/Scala",
-   "company": "NielsenIQ",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFYnX3PRbPkfw/company-logo_200_200/company-logo_200_200/0/1718743296595/nielseniq_logo?e=2147483647&v=beta&t=qsKkCTnibwRKrH0vmzsvOj5eskwL-fLuFzD-h3EL3ls",
-   "companyUrl": "https://www.linkedin.com/company/nielseniq?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Information Services",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-spark-scala-at-nielseniq-4428024310?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-spark-scala-at-nielseniq-4428024310?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-6",
-   "snippet": "Job Description Our NielsenIQ Technology teams are working on revamping multiple platform, a unified, global, open data ecosystem powered by Microsoft Azure. Our clients around the world rely on NielsenIQ’s data and insights to innovate and grow. As a Big Data Software Engineer, ",
-   "descDay": "2026-12-29",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 48,
-    "matched": [
-     "SQL"
+     "REST API",
+     "SQL",
+     "RabbitMQ",
+     "Redis",
+     "Docker"
     ],
     "stretch": [
+     "Distributed systems at scale",
      "Java",
-     "CI/CD"
+     "System design"
     ],
-    "why": "1 of your skills appear (SQL); title matches your target roles; asks for 3-6 yrs — within reach.",
-    "watchOut": "also wants Java, CI/CD",
+    "why": "Strong backend foundation with messaging, caching, and relational databases provides partial overlap.",
+    "watchOut": "Amazon SDE-II requires at least 3 years of experience and deep distributed systems design experience.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -46877,47 +47294,6 @@
     "watchOut": "Role demands dedicated PostgreSQL tuning and internal development rather than general backend SQL.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4472843850",
-   "title": "PLM Aras Developer",
-   "company": "Infosys",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
-   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru East, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 74,
-   "applicantsText": "74",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/plm-aras-developer-at-infosys-4472843850?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/plm-aras-developer-at-infosys-4472843850?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-5",
-   "snippet": "ARAS, IOT, PLM, Quintiq Around 2 to 5 years of experience (or more) in the IT industry Strong software engineering expertise, including object‑oriented analysis and design, and end‑to‑end software development lifecycle (requirements analysis, architecture & design, implementation",
-   "descDay": "2026-12-29",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 46,
-    "matched": [
-     "JavaScript",
-     "SQL",
-     "REST API",
-     "AWS"
-    ],
-    "stretch": [],
-    "why": "4 of your skills appear (JavaScript, SQL, REST API, AWS); asks for 2-5 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -50160,6 +50536,93 @@
    }
   },
   {
+   "id": "4497530231",
+   "title": "Software development Engineer II",
+   "company": "Tesco Technology",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFb2uaAr0B0hQ/company-logo_200_200/B4EaIXvV9GKAAE-/0/1795694616665/tesco_technology_logo?e=2147483647&v=beta&t=Ny86TkaY7JaIEya_XgK0uPLQuZ6UTifL1Bm2ZM70ls8",
+   "companyUrl": "https://uk.linkedin.com/company/tesco-technology?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Retail",
+   "companySize": "1,001-5,000 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "hybrid",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-tesco-technology-4497530231?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-tesco-technology-4497530231?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "About the role Programming : • Good Understanding of Java 17/21 with proven hands-on skills • Practitioner of clean code and SOLID principles • Understands framework and enough of tool ecosystem to implement end to end component with minimal assistance • Comfortable producing and",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 45,
+    "matched": [
+     "REST API",
+     "SQL",
+     "Docker",
+     "Redis"
+    ],
+    "stretch": [
+     "Java",
+     "Spring Boot",
+     "IaC",
+     "TDD"
+    ],
+    "why": "SDE II role centered on advanced Java 17/21 microservices beyond candidate's primary Node and Python stack.",
+    "watchOut": "Primary language required is Java 17/21 where candidate has only beginner skills.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4506838000",
+   "title": "Full Stack Engineer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-accenture-in-india-4506838000?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-accenture-in-india-4506838000?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Full Stack Engineer Project Role Description : Responsible for developing and/or engineering the end-to-end features of a system, from user experience to backend code. Use development skills to deliver innovative solutions that help our clients improve the services",
+   "descDay": "2026-12-29",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 45,
+    "matched": [
+     "Python",
+     "SQL"
+    ],
+    "stretch": [
+     "PySpark",
+     "Data Engineering"
+    ],
+    "why": "Title says Full Stack but core required skill is PySpark data processing.",
+    "watchOut": "Must-have skill is PySpark which candidate lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4501787520",
    "title": "Software Development Engineer II, Timehub Experience",
    "company": "Amazon",
@@ -50499,127 +50962,6 @@
    }
   },
   {
-   "id": "4504761159",
-   "title": "Software Engineer",
-   "company": "RiVirtual India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEOgET_x4R8Aw/company-logo_200_200/B4DaGYdOs5HkAE-/0/1793559162079?e=2147483647&v=beta&t=cAZuEV5OBt2Y78VlzChDDQTyeVObQ6mqwwv6lV3bVK0",
-   "companyUrl": "https://www.linkedin.com/company/rivirtual-india?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "51-200 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-rivirtual-india-4504761159?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-rivirtual-india-4504761159?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Company Description RiVirtual is a Real Estate Intelligence company based in New York, delivering advanced solutions for real estate investments, commercial and residential real estate, and real estate digital transformation. The organization combines FinTech and PropTech innovat",
-   "descDay": "2026-12-28",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "GCP",
-     "AWS"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (GCP, AWS); title matches your target roles.",
-    "watchOut": "also wants CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4506671702",
-   "title": "NodeJS Developer",
-   "company": "TaskVerse",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEidYWzfwPqvA/company-logo_200_200/B56aDJVOO4GwAE-/0/1790084179131?e=2147483647&v=beta&t=YcO-f_H4ghPeoHkx_IDeaAnS0ft1ISHTYAr-69OCIVw",
-   "companyUrl": "https://www.linkedin.com/company/taskverse?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "11-50 employees",
-   "location": "United States",
-   "region": "other",
-   "workMode": "hybrid",
-   "seniority": "Associate",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/nodejs-developer-at-taskverse-4506671702?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/nodejs-developer-at-taskverse-4506671702?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "About The Company Kaiser Permanente brings together care delivery, technology, and service to support the health and well-being of its members. Our technology teams develop and maintain dependable digital solutions that help colleagues and customers access information and service",
-   "descDay": "2026-12-28",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "Node.js",
-     "TypeScript",
-     "JavaScript",
-     "SQL"
-    ],
-    "stretch": [],
-    "why": "4 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4504794788",
-   "title": "Java Software Engineer",
-   "company": "IDSign app",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQF_CqYUAu6ONw/company-logo_200_200/company-logo_200_200/0/1630590933027?e=2147483647&v=beta&t=e_DbHvazJIGU4oSJ7FCEoRYNlkM4zskFZRWx2KcUM1o",
-   "companyUrl": "https://in.linkedin.com/company/idsign-india?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "11-50 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "onsite",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/java-software-engineer-at-idsign-app-4504794788?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/java-software-engineer-at-idsign-app-4504794788?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Company Description & Opportunity: QCID Technologies, runs IDSign CA is a Government of India licensed Certifying Authority under the IT Act 2000. For its enterprise applications division, looking for Software Engineer, Java Technologies to be located at its Hyderabad office. Emp",
-   "descDay": "2026-12-29",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 44,
-    "matched": [
-     "SQL",
-     "Docker"
-    ],
-    "stretch": [
-     "Java",
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (SQL, Docker); title matches your target roles.",
-    "watchOut": "also wants Java, CI/CD",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4490584194",
    "title": "Software Engineer III ( Java, AWS, SQL)",
    "company": "JPMorganChase",
@@ -50695,122 +51037,6 @@
     "stretch": [],
     "why": "1 of your skills appear (Python); title matches your target roles; asks for 3+ yrs — within reach.",
     "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505272892",
-   "title": "Custom Software Engineer",
-   "company": "Accenture services Pvt Ltd",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHeHXRmBrVsMw/img-crop_100/img-crop_100/0/1727546037692?e=2147483647&v=beta&t=tlvjKb8MI71XxJUHkN2ECInoR7g5fcz4W4M0mrD2H5k",
-   "companyUrl": "https://www.linkedin.com/company/syntel-private-limited?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "Information Technology & Services",
-   "companySize": "10,001+ employees",
-   "location": "Gurugram, Haryana, India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4505272892?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4505272892?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
-   "descDay": "2026-12-27",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "SQL"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (SQL); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4506690933",
-   "title": "Software Developer",
-   "company": "Hewlett Packard Enterprise",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQG3eeRIFGMG9g/company-logo_200_200/B4EZdkxlEZH0AM-/0/1749742408362/hewlett_packard_enterprise_logo?e=2147483647&v=beta&t=BdEX1JvEbsewih_v-ZF0408LdCQBjpc_Y53RVUMEUp0",
-   "companyUrl": "https://www.linkedin.com/company/hewlett-packard-enterprise?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "onsite",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-developer-at-hewlett-packard-enterprise-4506690933?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-at-hewlett-packard-enterprise-4506690933?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE office. Who We Are Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on ",
-   "descDay": "2026-12-29",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (Python); title matches your target roles; asks for 2-4 yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4496461171",
-   "title": "Software Development Engineer II",
-   "company": "JioStar",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEhEL0Nx5zgWA/company-logo_200_200/B4DZjhSbP4HYAI-/0/1756126361005/jio_star_logo?e=2147483647&v=beta&t=lBnZMITwKhJ_KRv7_dFNlWQ8GJNFHvwXQOP-wXi-sRc",
-   "companyUrl": "https://www.linkedin.com/company/jio-star?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Entertainment Providers",
-   "companySize": "5,001-10,000 employees",
-   "location": "Greater Bengaluru Area",
-   "region": "bengaluru",
-   "workMode": "onsite",
-   "seniority": "Not Applicable",
-   "contractType": "Contract",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-jiostar-4496461171?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-jiostar-4496461171?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "Job Title: Software Development Engineer - II Department, Level: Viewer Experiences, X21 Location: Onsite, Bangalore Work Type: Full time Job Summary: As an SDE-II, you’ll build backend systems that power the most critical moments in a user’s journey — from opening the app, to ex",
-   "descDay": "2026-12-29",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "AWS"
-    ],
-    "stretch": [
-     "Golang"
-    ],
-    "why": "1 of your skills appear (AWS); title matches your target roles; asks for 2-4 yrs — within reach.",
-    "watchOut": "also wants Golang",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -53094,84 +53320,6 @@
    }
   },
   {
-   "id": "4286640981",
-   "title": "Software Engineer - App Stores",
-   "company": "Canonical",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_200_200/company-logo_200_200/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=8bvNchVKJ8q10Vhke__Sug7yhQO5EHDK7pgvPLQndJA",
-   "companyUrl": "https://uk.linkedin.com/company/canonical?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "1,001-5,000 employees",
-   "location": "EMEA",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286640981?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286640981?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-   "descDay": "2026-12-27",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "Golang"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "also wants Golang",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4286646505",
-   "title": "Software Engineer - App Stores",
-   "company": "Canonical",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_200_200/company-logo_200_200/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=8bvNchVKJ8q10Vhke__Sug7yhQO5EHDK7pgvPLQndJA",
-   "companyUrl": "https://uk.linkedin.com/company/canonical?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "1,001-5,000 employees",
-   "location": "Latin America",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 146,
-   "applicantsText": "146",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286646505?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-app-stores-at-canonical-4286646505?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-   "descDay": "2026-12-28",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 41,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "Golang"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "also wants Golang",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4506671700",
    "title": "PHP Developer",
    "company": "TaskVerse",
@@ -54646,39 +54794,47 @@
    }
   },
   {
-   "id": "4506875743",
-   "title": "Software Development Engineer - II",
-   "company": "Amazon",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_200_200/B56ZnZxDipI0AI-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=EnoGwVgO8npsPdPSAJVjTSR0-M2diQMTYCegApxUxQY",
-   "companyUrl": "https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
+   "id": "4505545336",
+   "title": "Boomi developer",
+   "company": "Talentgigs",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxgXm8-8vd3Q/company-logo_200_200/B56ZdefgpDGoAI-/0/1749637008713/talentgigs_logo?e=2147483647&v=beta&t=h8H8CAfkIhDq2yBoMhrgNONr1qCerHIDnlvMnMcQbI8",
+   "companyUrl": "https://in.linkedin.com/company/talentgigs?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "51-200 employees",
+   "location": "India",
+   "region": "remote-india",
+   "workMode": "remote",
    "seniority": "Mid-Senior level",
    "contractType": "Full-time",
-   "applicants": 101,
-   "applicantsText": "101",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-amazon-4506875743?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-amazon-4506875743?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+, 2+",
-   "snippet": "Description Selling Partner Identity Verification (SPIV) team ensures that Amazon is a safe and trustworthy place to shop and an amazing place to build a successful business selling products. We support this mission through providing a secure and accurate Identity verification pl",
-   "descDay": "2026-12-29",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505545336?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505545336?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3-5, 2+",
+   "snippet": "Role: Boomi Developer Experience: 3+ years Location: REMOTE JD: Integration Developer (Boomi) Location: India, offshore. Working hours must overlap European working hours by at least 4 hours. Level: Developer. Indicative 3 to 5 years in integration, 2+ on Boomi. About the role. B",
+   "descDay": "2026-12-28",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
    "fit": {
     "score": 40,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3+, 2+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
+    "matched": [
+     "REST API",
+     "SQL",
+     "JSON"
+    ],
+    "stretch": [
+     "Boomi",
+     "SOAP",
+     "Salesforce"
+    ],
+    "why": "Position requires specialized integration middleware experience rather than custom web and AI API development.",
+    "watchOut": "Demands 2+ years of production experience in Dell Boomi platform.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -54762,172 +54918,6 @@
     ],
     "why": "4 of your skills appear in the description.",
     "watchOut": "title is outside your usual target roles; also wants Vue; posted by a staffing agency",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505278815",
-   "title": "Creative Developer, Frontend",
-   "company": "HumanitApp",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHM2PGdrPFLwA/company-logo_200_200/B56Zn7y0ekH8AI-/0/1760866027948?e=2147483647&v=beta&t=Nph6rhGiGo8flSxUBadjgrDuALjSC_hPW9j9lAsI6Hc",
-   "companyUrl": "https://www.linkedin.com/company/humanitapp?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Artificial Intelligence",
-   "companySize": "2-10 employees",
-   "location": "India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/creative-developer-frontend-at-humanitapp-4505278815?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/creative-developer-frontend-at-humanitapp-4505278815?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Creative Developer, Frontend · Full-time · Remote from India HumanitApp is sharing a full-time opportunity with micro1. The role is open worldwide, including to candidates based in India. You’ll build marketing websites where motion, typography and interaction are as important as",
-   "descDay": "2026-12-27",
-   "keywordScore": 18,
-   "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "fit": {
-    "score": 39,
-    "matched": [
-     "TypeScript",
-     "JavaScript",
-     "React",
-     "Next.js"
-    ],
-    "stretch": [],
-    "why": "4 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4466577570",
-   "title": "Application Developer - Production Engineering, Java",
-   "company": "UPS",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
-   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Truck Transportation",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466577570?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466577570?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "Before you apply to a job, select your language preference from the options available at the top right of this page. Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented tea",
-   "descDay": "2026-12-28",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 39,
-    "matched": [
-     "SQL",
-     "REST API",
-     "GCP"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "3 of your skills appear (SQL, REST API, GCP); asks for 2-4 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Java",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4466517077",
-   "title": "Application Developer - Production Engineering, Java",
-   "company": "UPS",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
-   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Truck Transportation",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466517077?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466517077?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2-4",
-   "snippet": "Before you apply to a job, select your language preference from the options available at the top right of this page. Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented tea",
-   "descDay": "2026-12-28",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 39,
-    "matched": [
-     "SQL",
-     "REST API",
-     "GCP"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "3 of your skills appear (SQL, REST API, GCP); asks for 2-4 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Java",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4487730825",
-   "title": "Industrial Middleware Engineer",
-   "company": "SEGULA Technologies",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEOE80wvV4Nwg/company-logo_200_200/B4EaHzZiTIIgAE-/0/1795084920246/segula_technologies_logo?e=2147483647&v=beta&t=4kbc0tPSHOJ6-jsmODPugZYX4e7HEft8WANnjYCdU18",
-   "companyUrl": "https://fr.linkedin.com/company/segula-technologies?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Engineering Services",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 59,
-   "applicantsText": "59",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/industrial-middleware-engineer-at-segula-technologies-4487730825?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/industrial-middleware-engineer-at-segula-technologies-4487730825?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Node-RED development: 3+ years building and deploying production flows – function nodes, subflows, custom nodes, context, error handling, dashboard, Git projects  Node-RED management platform: FlowFuse or equivalent – instance provisioning, snapshots / versioning, dev-to-product",
-   "descDay": "2026-12-29",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 39,
-    "matched": [
-     "Node.js",
-     "Python",
-     "Docker"
-    ],
-    "stretch": [
-     "Go"
-    ],
-    "why": "3 of your skills appear (Node.js, Python, Docker); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants Go",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -57255,275 +57245,45 @@
    }
   },
   {
-   "id": "4505278603",
-   "title": "Boomi developer",
-   "company": "Talentgigs",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxgXm8-8vd3Q/company-logo_200_200/B56ZdefgpDGoAI-/0/1749637008713/talentgigs_logo?e=2147483647&v=beta&t=h8H8CAfkIhDq2yBoMhrgNONr1qCerHIDnlvMnMcQbI8",
-   "companyUrl": "https://in.linkedin.com/company/talentgigs?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "51-200 employees",
-   "location": "India",
+   "id": "4505272892",
+   "title": "Custom Software Engineer",
+   "company": "Accenture services Pvt Ltd",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHeHXRmBrVsMw/img-crop_100/img-crop_100/0/1727546037692?e=2147483647&v=beta&t=tlvjKb8MI71XxJUHkN2ECInoR7g5fcz4W4M0mrD2H5k",
+   "companyUrl": "https://www.linkedin.com/company/syntel-private-limited?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "Information Technology & Services",
+   "companySize": "10,001+ employees",
+   "location": "Gurugram, Haryana, India",
    "region": "remote-india",
    "workMode": "remote",
-   "seniority": "Mid-Senior level",
+   "seniority": "Not Applicable",
    "contractType": "Full-time",
-   "applicants": 26,
-   "applicantsText": "26",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
    "postedAt": "2026-12-26T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505278603?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505278603?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3-5, 2+",
-   "snippet": "Role: Boomi Developer Experience: 3+ years Location: REMOTE JD: Integration Developer (Boomi) Location: India, offshore. Working hours must overlap European working hours by at least 4 hours. Level: Developer. Indicative 3 to 5 years in integration, 2+ on Boomi. About the role. B",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4505272892?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4505272892?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
    "descDay": "2026-12-27",
-   "keywordScore": 9,
+   "keywordScore": 5,
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27",
    "fit": {
-    "score": 36,
+    "score": 35,
     "matched": [
      "SQL",
-     "REST API"
-    ],
-    "stretch": [],
-    "why": "2 of your skills appear (SQL, REST API); asks for 3-5, 2+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; posted by a staffing agency",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4504744680",
-   "title": "Starszy Programista Backend Java - K/M",
-   "company": "Astek",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQGYx0fox5gMCQ/company-logo_200_200/company-logo_200_200/0/1721227620337/astek_logo?e=2147483647&v=beta&t=GVIYaWxzuOyY07Pd8yPwty0youZN9g5h5FwfNWz2pkQ",
-   "companyUrl": "https://fr.linkedin.com/company/astek?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "5,001-10,000 employees",
-   "location": "Warsaw, Mazowieckie, Poland",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://pl.linkedin.com/jobs/view/starszy-programista-backend-java-k-m-at-astek-4504744680?trk=public_jobs_topcard-title",
-   "applyUrl": "https://pl.linkedin.com/jobs/view/starszy-programista-backend-java-k-m-at-astek-4504744680?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Stanowisko Obecnie dla naszego klienta z branży finansowej poszukujemy kandydata/kandydatki na stanowisko Starszy Programista Backend Java - K/M. Dodatkowe informacje Projekt dotyczy rozwoju systemu w sektorze bankowym, wspierającego analitykę obrotów klientów wykorzystywaną w pr",
-   "descDay": "2026-12-28",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "REST API"
+     "BigQuery"
     ],
     "stretch": [
-     "Java",
-     "Spring Boot"
+     "Snowflake Data Warehouse",
+     "3+ years experience"
     ],
-    "why": "1 of your skills appear (REST API); title matches your target roles.",
-    "watchOut": "also wants Java, Spring Boot",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505549765",
-   "title": "Data Engineer",
-   "company": "HireAlpha",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGszzRSQFrV9Q/company-logo_200_200/B4EZkdwCnSIsAI-/0/1757140758493/hirealpha_logo?e=2147483647&v=beta&t=ic25t7KFCtM6bA7jmJ66fYlmnRVGd1JHW0Yx8s5jf08",
-   "companyUrl": "https://ae.linkedin.com/company/hirealpha?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "51-200 employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 30,
-   "applicantsText": "30",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-hirealpha-4505549765?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-hirealpha-4505549765?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "2+",
-   "snippet": "Role : Data Engineer Work Location : Chennai Notice : Official : Immediate to 45 Days Years of Experience : 5+ Years Job Description We are looking for an experienced Data Engineer with strong expertise in Informatica Big Data Management (BDM), Hadoop, Hive, SQL, and Apache Oozie",
-   "descDay": "2026-12-28",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "Python",
-     "SQL"
-    ],
-    "stretch": [
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (Python, SQL); asks for 2+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants CI/CD",
+    "why": "Candidate understands data warehousing and SQL but lacks experience with the primary required platform.",
+    "watchOut": "Snowflake is listed as a mandatory core skill for this SME-level position.",
     "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505555730",
-   "title": "Software Engineer",
-   "company": "SeQurin",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxkmoaXalOQg/company-logo_200_200/B56ZuIDN0ZG4AI-/0/1767514103527?e=2147483647&v=beta&t=jambYHcw7O5AojzxIiJH6ebz3rwilSdEUNxYJBnqvm8",
-   "companyUrl": "https://in.linkedin.com/company/sequrin?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Telecommunications",
-   "companySize": "2-10 employees",
-   "location": "Greater Chennai Area",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Entry level",
-   "contractType": "Full-time",
-   "applicants": 56,
-   "applicantsText": "56",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-sequrin-4505555730?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-sequrin-4505555730?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Engineer (0-2 Years) – 5G Core & SROS2/DDS PQC B.E/B.Tech in ECE/CSE/Telecom with strong fundamentals in communication protocol stacks. Hands-on knowledge of 5G Core (NAS, NGAP, PFCP) and/or ROS2/DDS middleware is preferred. Exposure to cryptography/PQC, C/C++/Python, Go, Rust an",
-   "descDay": "2026-12-28",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [
-     "Go"
-    ],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "also wants Go",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4448509490",
-   "title": "Mainframe - Software Development and Quality Engineer - Chennai",
-   "company": "UPS",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
-   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Truck Transportation",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/mainframe-software-development-and-quality-engineer-chennai-at-ups-4448509490?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/mainframe-software-development-and-quality-engineer-chennai-at-ups-4448509490?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page. Découvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opp",
-   "descDay": "2026-12-28",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "SQL"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (SQL); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505545336",
-   "title": "Boomi developer",
-   "company": "Talentgigs",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxgXm8-8vd3Q/company-logo_200_200/B56ZdefgpDGoAI-/0/1749637008713/talentgigs_logo?e=2147483647&v=beta&t=h8H8CAfkIhDq2yBoMhrgNONr1qCerHIDnlvMnMcQbI8",
-   "companyUrl": "https://in.linkedin.com/company/talentgigs?trk=public_jobs_topcard-org-name",
-   "companyType": "staffing",
-   "companyIndustry": "Staffing and Recruiting",
-   "companySize": "51-200 employees",
-   "location": "India",
-   "region": "remote-india",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505545336?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505545336?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3-5, 2+",
-   "snippet": "Role: Boomi Developer Experience: 3+ years Location: REMOTE JD: Integration Developer (Boomi) Location: India, offshore. Working hours must overlap European working hours by at least 4 hours. Level: Developer. Indicative 3 to 5 years in integration, 2+ on Boomi. About the role. B",
-   "descDay": "2026-12-28",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [],
-    "why": "2 of your skills appear (SQL, REST API); asks for 3-5, 2+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; posted by a staffing agency",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4457027401",
-   "title": "C++ Software Developer",
-   "company": "Euronet",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHEGS1Sj64BPA/company-logo_200_200/company-logo_200_200/0/1671026638067/euronet_worldwide_logo?e=2147483647&v=beta&t=ZO1RuHvz1dtn5yE1KgtNeOzcD2koko_qxNinZre1g44",
-   "companyUrl": "https://www.linkedin.com/company/euronet-worldwide?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Financial Services",
-   "companySize": "10,001+ employees",
-   "location": "Las Vegas, NV",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/c%2B%2B-software-developer-at-euronet-4457027401?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/c%2B%2B-software-developer-at-euronet-4457027401?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Description Since 1996, epay, a business segment of Euronet Worldwide, has connected leading local and global brands with consumers wherever they shop—from retail stores to online platforms, mobile devices, digital wallets and ATMs. Our technology supports payment experiences acr",
-   "descDay": "2026-12-29",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "SQL"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (SQL); title matches your target roles.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "not-stated",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -57553,57 +57313,22 @@
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
    "fit": {
-    "score": 36,
+    "score": 35,
     "matched": [
-     "REST API"
-    ],
-    "stretch": [
+     "REST API",
+     "Docker",
      "Java"
     ],
-    "why": "1 of your skills appear (REST API); title matches your target roles.",
-    "watchOut": "also wants Java",
-    "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4497530231",
-   "title": "Software development Engineer II",
-   "company": "Tesco Technology",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFb2uaAr0B0hQ/company-logo_200_200/B4EaIXvV9GKAAE-/0/1795694616665/tesco_technology_logo?e=2147483647&v=beta&t=Ny86TkaY7JaIEya_XgK0uPLQuZ6UTifL1Bm2ZM70ls8",
-   "companyUrl": "https://uk.linkedin.com/company/tesco-technology?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Retail",
-   "companySize": "1,001-5,000 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-tesco-technology-4497530231?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-at-tesco-technology-4497530231?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "About the role Programming : • Good Understanding of Java 17/21 with proven hands-on skills • Practitioner of clean code and SOLID principles • Understands framework and enough of tool ecosystem to implement end to end component with minimal assistance • Comfortable producing and",
-   "descDay": "2026-12-29",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "REST API"
-    ],
     "stretch": [
-     "Java",
-     "Terraform"
+     "Spring Boot",
+     "Spring Batch",
+     "Treasury",
+     "Spanish"
     ],
-    "why": "1 of your skills appear (REST API); title matches your target roles.",
-    "watchOut": "also wants Java, Terraform",
-    "workAuth": "n/a",
-    "source": "heuristic"
+    "why": "Role requires deep Java Spring microservices expertise and specialized banking treasury domain knowledge.",
+    "watchOut": "Candidate has only basic Java knowledge and lacks Spanish banking domain experience.",
+    "workAuth": "not-stated",
+    "source": "llm"
    }
   },
   {
@@ -57633,55 +57358,21 @@
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
    "fit": {
-    "score": 36,
+    "score": 35,
     "matched": [
      "SQL",
      "REST API"
     ],
-    "stretch": [],
-    "why": "2 of your skills appear (SQL, REST API); asks for 2-4 yrs — within reach.",
-    "watchOut": "title is outside your usual target roles",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4454628757",
-   "title": "Developer II - Software Engineering",
-   "company": "UST",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQEr-ib3Nn15Aw/company-logo_200_200/company-logo_200_200/0/1648787427825/ustglobal_logo?e=2147483647&v=beta&t=ipHohts0wvsaLJGLY5YsZdZqfVVHrF5CD_HK95K8ps8",
-   "companyUrl": "https://www.linkedin.com/company/ustglobal?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-at-ust-4454628757?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-at-ust-4454628757?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "snippet": "Role Description Mandatory Skills: Tasks / Responsibilities: Collaborate with the stakeholders/partners to understand the requirement Develop and maintain Python based tools Write and manage unit tests using PyTest Handle code repositories with GIT Assist in setting up and mainta",
-   "descDay": "2026-12-29",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "Python"
-    ],
     "stretch": [
-     "CI/CD"
+     "Power Apps",
+     "Power BI",
+     "Power Automate",
+     "DAX"
     ],
-    "why": "1 of your skills appear (Python); title matches your target roles.",
-    "watchOut": "also wants CI/CD",
+    "why": "Requires Microsoft Power Platform low-code development rather than pro-code backend or full-stack engineering.",
+    "watchOut": "Mismatched toolset focusing on low-code enterprise automation.",
     "workAuth": "n/a",
-    "source": "heuristic"
+    "source": "llm"
    }
   },
   {
@@ -60633,42 +60324,6 @@
    }
   },
   {
-   "id": "4506838000",
-   "title": "Full Stack Engineer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-accenture-in-india-4506838000?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-accenture-in-india-4506838000?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Full Stack Engineer Project Role Description : Responsible for developing and/or engineering the end-to-end features of a system, from user experience to backend code. Use development skills to deliver innovative solutions that help our clients improve the services",
-   "descDay": "2026-12-29",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4506852120",
    "title": "Software Engineer II (Chile)",
    "company": "Sezzle",
@@ -60711,42 +60366,6 @@
     "watchOut": "Role is geographically restricted to Chile and asks for mid-level experience.",
     "workAuth": "restricted",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4506868467",
-   "title": "Custom Software Engineer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506868467?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506868467?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
-   "descDay": "2026-12-29",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
    }
   },
   {
@@ -61875,6 +61494,91 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4506671702",
+   "title": "NodeJS Developer",
+   "company": "TaskVerse",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEidYWzfwPqvA/company-logo_200_200/B56aDJVOO4GwAE-/0/1790084179131?e=2147483647&v=beta&t=YcO-f_H4ghPeoHkx_IDeaAnS0ft1ISHTYAr-69OCIVw",
+   "companyUrl": "https://www.linkedin.com/company/taskverse?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "11-50 employees",
+   "location": "United States",
+   "region": "other",
+   "workMode": "hybrid",
+   "seniority": "Associate",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/nodejs-developer-at-taskverse-4506671702?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/nodejs-developer-at-taskverse-4506671702?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "About The Company Kaiser Permanente brings together care delivery, technology, and service to support the health and well-being of its members. Our technology teams develop and maintain dependable digital solutions that help colleagues and customers access information and service",
+   "descDay": "2026-12-28",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 30,
+    "matched": [
+     "Node.js",
+     "JavaScript",
+     "TypeScript",
+     "REST API"
+    ],
+    "stretch": [
+     "6+ years experience",
+     "US residency"
+    ],
+    "why": "Candidate matches the Node.js requirement but is disqualified by experience level and location.",
+    "watchOut": "Requires 6+ years of experience and onsite/hybrid presence in North Carolina, USA.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4448509490",
+   "title": "Mainframe - Software Development and Quality Engineer - Chennai",
+   "company": "UPS",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_200_200/company-logo_200_200/0/1630543904509/ups_logo?e=2147483647&v=beta&t=bLIUa0WEii6RtFsQCkt-qyYyUkrLk_3k2JfezEaCCto",
+   "companyUrl": "https://www.linkedin.com/company/ups?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Truck Transportation",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/mainframe-software-development-and-quality-engineer-chennai-at-ups-4448509490?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/mainframe-software-development-and-quality-engineer-chennai-at-ups-4448509490?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page. Découvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opp",
+   "descDay": "2026-12-28",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 30,
+    "matched": [
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Mainframe",
+     "COBOL",
+     "JCL"
+    ],
+    "why": "Role involves legacy mainframe systems engineering which differs completely from candidate's modern web and AI background.",
+    "watchOut": "Requires legacy mainframe architecture skills that candidate does not possess.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -64822,6 +64526,138 @@
     "watchOut": "also wants Java",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4428024310",
+   "title": "Associate Software Engineer - Spark/Scala",
+   "company": "NielsenIQ",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFYnX3PRbPkfw/company-logo_200_200/company-logo_200_200/0/1718743296595/nielseniq_logo?e=2147483647&v=beta&t=qsKkCTnibwRKrH0vmzsvOj5eskwL-fLuFzD-h3EL3ls",
+   "companyUrl": "https://www.linkedin.com/company/nielseniq?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Information Services",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-spark-scala-at-nielseniq-4428024310?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/associate-software-engineer-spark-scala-at-nielseniq-4428024310?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-6",
+   "snippet": "Job Description Our NielsenIQ Technology teams are working on revamping multiple platform, a unified, global, open data ecosystem powered by Microsoft Azure. Our clients around the world rely on NielsenIQ’s data and insights to innovate and grow. As a Big Data Software Engineer, ",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "Python",
+     "BigQuery",
+     "Docker"
+    ],
+    "stretch": [
+     "Spark",
+     "Scala",
+     "Databricks",
+     "PySpark",
+     "Azure"
+    ],
+    "why": "Candidate possesses general data exposure but completely lacks the mandatory Big Data ecosystem tools.",
+    "watchOut": "Spark and Scala are explicit mandatory requirements not present in the candidate's skillset.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4505555730",
+   "title": "Software Engineer",
+   "company": "SeQurin",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxkmoaXalOQg/company-logo_200_200/B56ZuIDN0ZG4AI-/0/1767514103527?e=2147483647&v=beta&t=jambYHcw7O5AojzxIiJH6ebz3rwilSdEUNxYJBnqvm8",
+   "companyUrl": "https://in.linkedin.com/company/sequrin?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Telecommunications",
+   "companySize": "2-10 employees",
+   "location": "Greater Chennai Area",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 56,
+   "applicantsText": "56",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-sequrin-4505555730?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-sequrin-4505555730?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Engineer (0-2 Years) – 5G Core & SROS2/DDS PQC B.E/B.Tech in ECE/CSE/Telecom with strong fundamentals in communication protocol stacks. Hands-on knowledge of 5G Core (NAS, NGAP, PFCP) and/or ROS2/DDS middleware is preferred. Exposure to cryptography/PQC, C/C++/Python, Go, Rust an",
+   "descDay": "2026-12-28",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "Python",
+     "Linux"
+    ],
+    "stretch": [
+     "C++",
+     "Go",
+     "Rust",
+     "5G Core",
+     "ROS2",
+     "Cryptography"
+    ],
+    "why": "Role focuses on 5G core protocols and embedded cryptographic engineering outside candidate's web and AI backend stack.",
+    "watchOut": "Requires low-level C/C++ embedded hardware security and 5G protocol domain knowledge candidate lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4457027401",
+   "title": "C++ Software Developer",
+   "company": "Euronet",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHEGS1Sj64BPA/company-logo_200_200/company-logo_200_200/0/1671026638067/euronet_worldwide_logo?e=2147483647&v=beta&t=ZO1RuHvz1dtn5yE1KgtNeOzcD2koko_qxNinZre1g44",
+   "companyUrl": "https://www.linkedin.com/company/euronet-worldwide?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Financial Services",
+   "companySize": "10,001+ employees",
+   "location": "Las Vegas, NV",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/c%2B%2B-software-developer-at-euronet-4457027401?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/c%2B%2B-software-developer-at-euronet-4457027401?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Description Since 1996, epay, a business segment of Euronet Worldwide, has connected leading local and global brands with consumers wherever they shop—from retail stores to online platforms, mobile devices, digital wallets and ATMs. Our technology supports payment experiences acr",
+   "descDay": "2026-12-29",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "C++",
+     "Fintech"
+    ],
+    "why": "Position demands high-performance C++ systems development for fintech payments.",
+    "watchOut": "Candidate completely lacks C++ development experience.",
+    "workAuth": "not-stated",
+    "source": "llm"
    }
   },
   {
@@ -68186,6 +68022,50 @@
    }
   },
   {
+   "id": "4504794788",
+   "title": "Java Software Engineer",
+   "company": "IDSign app",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQF_CqYUAu6ONw/company-logo_200_200/company-logo_200_200/0/1630590933027?e=2147483647&v=beta&t=e_DbHvazJIGU4oSJ7FCEoRYNlkM4zskFZRWx2KcUM1o",
+   "companyUrl": "https://in.linkedin.com/company/idsign-india?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "11-50 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "onsite",
+   "seniority": "Entry level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/java-software-engineer-at-idsign-app-4504794788?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/java-software-engineer-at-idsign-app-4504794788?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Company Description & Opportunity: QCID Technologies, runs IDSign CA is a Government of India licensed Certifying Authority under the IT Act 2000. For its enterprise applications division, looking for Software Engineer, Java Technologies to be located at its Hyderabad office. Emp",
+   "descDay": "2026-12-29",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 22,
+    "matched": [
+     "SQL",
+     "REST API",
+     "Docker"
+    ],
+    "stretch": [
+     "Java",
+     "PKI",
+     "Cryptography",
+     "4+ years experience"
+    ],
+    "why": "The candidate has only basic familiarity with Java and lacks enterprise crypto and PKI expertise.",
+    "watchOut": "Role demands 4+ years in core Java enterprise cryptography applications.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4503382997",
    "title": "Boomi developer",
    "company": "Talentgigs",
@@ -69093,6 +68973,95 @@
     "watchOut": "title is outside your usual target roles; \"Senior\" title — usually expects 5+ years",
     "workAuth": "n/a",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4472843850",
+   "title": "PLM Aras Developer",
+   "company": "Infosys",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEv67uGFge5Sw/company-logo_200_200/B56ZfEsEVpHoAM-/0/1751351576332/infosys_logo?e=2147483647&v=beta&t=tlNRmtP3Xzxb8seiPoKycM9anBdIjA1cjJTZAo2_8Fo",
+   "companyUrl": "https://in.linkedin.com/company/infosys?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru East, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 74,
+   "applicantsText": "74",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/plm-aras-developer-at-infosys-4472843850?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/plm-aras-developer-at-infosys-4472843850?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2-5",
+   "snippet": "ARAS, IOT, PLM, Quintiq Around 2 to 5 years of experience (or more) in the IT industry Strong software engineering expertise, including object‑oriented analysis and design, and end‑to‑end software development lifecycle (requirements analysis, architecture & design, implementation",
+   "descDay": "2026-12-29",
+   "keywordScore": 18,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 20,
+    "matched": [
+     "JavaScript",
+     "SQL"
+    ],
+    "stretch": [
+     "Aras Innovator",
+     ".NET",
+     "C#",
+     "PLM",
+     "AML"
+    ],
+    "why": "This is a specialized enterprise PLM software role requiring .NET and Aras, not modern web/AI stacks.",
+    "watchOut": "Requires dedicated experience in Aras Innovator and C#/.NET frameworks.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4505549765",
+   "title": "Data Engineer",
+   "company": "HireAlpha",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQGszzRSQFrV9Q/company-logo_200_200/B4EZkdwCnSIsAI-/0/1757140758493/hirealpha_logo?e=2147483647&v=beta&t=ic25t7KFCtM6bA7jmJ66fYlmnRVGd1JHW0Yx8s5jf08",
+   "companyUrl": "https://ae.linkedin.com/company/hirealpha?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "51-200 employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 30,
+   "applicantsText": "30",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-hirealpha-4505549765?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-hirealpha-4505549765?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "2+",
+   "snippet": "Role : Data Engineer Work Location : Chennai Notice : Official : Immediate to 45 Days Years of Experience : 5+ Years Job Description We are looking for an experienced Data Engineer with strong expertise in Informatica Big Data Management (BDM), Hadoop, Hive, SQL, and Apache Oozie",
+   "descDay": "2026-12-28",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 20,
+    "matched": [
+     "SQL",
+     "BigQuery"
+    ],
+    "stretch": [
+     "Informatica BDM",
+     "Hadoop",
+     "Hive",
+     "Apache Oozie"
+    ],
+    "why": "Candidate possesses SQL familiarity and BigQuery analytical querying experience.",
+    "watchOut": "Candidate lacks required enterprise big data tooling like Informatica BDM, Hadoop, and Oozie.",
+    "workAuth": "n/a",
+    "source": "llm"
    }
   },
   {
@@ -70609,6 +70578,95 @@
    }
   },
   {
+   "id": "4482639900",
+   "title": "Senior Software Engineer",
+   "company": "Teradata",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGgQByLIN_rtA/company-logo_200_200/company-logo_200_200/0/1697134375805/teradata_logo?e=2147483647&v=beta&t=asQ8519TXI5S3MpGLTIJhlNdxXVMaSdnooBer4jxTUc",
+   "companyUrl": "https://www.linkedin.com/company/teradata?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "hybrid",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-teradata-4482639900?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-teradata-4482639900?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3-6",
+   "snippet": "Our Company: At Teradata, we believe that people thrive when empowered with better information. Teradata Autonomous Knowledge Platform activates enterprise intelligence by unifying data, knowledge and business context to achieve tangible outcomes. With Teradata, organizations can",
+   "descDay": "2026-12-29",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 18,
+    "matched": [
+     "SQL",
+     "Docker",
+     "REST API"
+    ],
+    "stretch": [
+     "C",
+     "C++",
+     "Database internals",
+     "3-6 years experience"
+    ],
+    "why": "The candidate's web backend background does not align with core database engine engineering in C/C++.",
+    "watchOut": "The role strictly demands C/C++ systems programming and database internal optimization which the candidate lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4505278603",
+   "title": "Boomi developer",
+   "company": "Talentgigs",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHxgXm8-8vd3Q/company-logo_200_200/B56ZdefgpDGoAI-/0/1749637008713/talentgigs_logo?e=2147483647&v=beta&t=h8H8CAfkIhDq2yBoMhrgNONr1qCerHIDnlvMnMcQbI8",
+   "companyUrl": "https://in.linkedin.com/company/talentgigs?trk=public_jobs_topcard-org-name",
+   "companyType": "staffing",
+   "companyIndustry": "Staffing and Recruiting",
+   "companySize": "51-200 employees",
+   "location": "India",
+   "region": "remote-india",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 26,
+   "applicantsText": "26",
+   "postedAt": "2026-12-26T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505278603?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/boomi-developer-at-talentgigs-4505278603?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3-5, 2+",
+   "snippet": "Role: Boomi Developer Experience: 3+ years Location: REMOTE JD: Integration Developer (Boomi) Location: India, offshore. Working hours must overlap European working hours by at least 4 hours. Level: Developer. Indicative 3 to 5 years in integration, 2+ on Boomi. About the role. B",
+   "descDay": "2026-12-27",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27",
+   "fit": {
+    "score": 18,
+    "matched": [
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Dell Boomi",
+     "SOAP",
+     "SFTP",
+     "Salesforce integration"
+    ],
+    "why": "Candidate understands REST interfaces and relational databases.",
+    "watchOut": "Requires 2+ years of production experience building workflows on Dell Boomi integration platform.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4504543836",
    "title": "Engineer Software Development",
    "company": "Evolute Group",
@@ -70909,6 +70967,93 @@
     "why": "Candidate has general AI and API skills but zero Salesforce platform experience.",
     "watchOut": "Requires 7+ years of experience and deep Salesforce Apex and LWC mastery.",
     "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4487730825",
+   "title": "Industrial Middleware Engineer",
+   "company": "SEGULA Technologies",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEOE80wvV4Nwg/company-logo_200_200/B4EaHzZiTIIgAE-/0/1795084920246/segula_technologies_logo?e=2147483647&v=beta&t=4kbc0tPSHOJ6-jsmODPugZYX4e7HEft8WANnjYCdU18",
+   "companyUrl": "https://fr.linkedin.com/company/segula-technologies?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Engineering Services",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 59,
+   "applicantsText": "59",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/industrial-middleware-engineer-at-segula-technologies-4487730825?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/industrial-middleware-engineer-at-segula-technologies-4487730825?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Node-RED development: 3+ years building and deploying production flows – function nodes, subflows, custom nodes, context, error handling, dashboard, Git projects  Node-RED management platform: FlowFuse or equivalent – instance provisioning, snapshots / versioning, dev-to-product",
+   "descDay": "2026-12-29",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 15,
+    "matched": [
+     "Docker",
+     "Linux"
+    ],
+    "stretch": [
+     "Node-RED",
+     "PLC programming",
+     "MQTT",
+     "Industrial automation"
+    ],
+    "why": "Only shares basic containerization and Linux environment experience.",
+    "watchOut": "Industrial automation domain requiring specialized PLC and Node-RED experience completely misses candidate background.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4504744680",
+   "title": "Starszy Programista Backend Java - K/M",
+   "company": "Astek",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQGYx0fox5gMCQ/company-logo_200_200/company-logo_200_200/0/1721227620337/astek_logo?e=2147483647&v=beta&t=GVIYaWxzuOyY07Pd8yPwty0youZN9g5h5FwfNWz2pkQ",
+   "companyUrl": "https://fr.linkedin.com/company/astek?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "5,001-10,000 employees",
+   "location": "Warsaw, Mazowieckie, Poland",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://pl.linkedin.com/jobs/view/starszy-programista-backend-java-k-m-at-astek-4504744680?trk=public_jobs_topcard-title",
+   "applyUrl": "https://pl.linkedin.com/jobs/view/starszy-programista-backend-java-k-m-at-astek-4504744680?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "snippet": "Stanowisko Obecnie dla naszego klienta z branży finansowej poszukujemy kandydata/kandydatki na stanowisko Starszy Programista Backend Java - K/M. Dodatkowe informacje Projekt dotyczy rozwoju systemu w sektorze bankowym, wspierającego analitykę obrotów klientów wykorzystywaną w pr",
+   "descDay": "2026-12-28",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 15,
+    "matched": [
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Java 17",
+     "Spring Boot",
+     "Hibernate",
+     "Banking domain"
+    ],
+    "why": "Shares general backend principles like REST APIs and relational data access.",
+    "watchOut": "Requires senior-level Java Spring Boot experience, banking domain knowledge, and Polish language fluency.",
+    "workAuth": "restricted",
     "source": "llm"
    }
   },
