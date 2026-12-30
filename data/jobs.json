@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T08:06:20.966Z",
+ "generatedAt": "2026-12-30T16:20:18.757Z",
  "todayIds": [
   "4490439532",
   "4497169809",
@@ -20773,6 +20773,55 @@
    }
   },
   {
+   "id": "4507077992",
+   "title": "Artificial Intelligence Engineer",
+   "company": "CRAFTLabs",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQF5R7h5yhnqYg/company-logo_200_200/company-logo_200_200/0/1631347055311?e=2147483647&v=beta&t=j8fS0YqMPSi53N0b6BAAR3T-WbrEMIsHZZeHl4ftjAI",
+   "companyUrl": "https://www.linkedin.com/company/craftlabs?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Software Development",
+   "companySize": "11-50 employees",
+   "location": "India",
+   "region": "other",
+   "workMode": "onsite",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-craftlabs-4507077992?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-craftlabs-4507077992?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3+",
+   "snippet": "Who we are We are software artisans passionate about what we do: help companies build awesome solutions. With an agile process that is built on top of the best engineering practices. Our team is comprised of full-stack developers and architects, who are versed in the very latest ",
+   "descDay": "2026-12-30",
+   "keywordScore": 9,
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "fit": {
+    "score": 78,
+    "matched": [
+     "Python",
+     "RAG",
+     "LLM",
+     "Docker",
+     "GCP",
+     "AWS",
+     "REST API"
+    ],
+    "stretch": [
+     "MLOps",
+     "NumPy",
+     "Pandas",
+     "Infrastructure as Code"
+    ],
+    "why": "Strong alignment on Python, applied GenAI, RAG, and cloud-native full-stack practices.",
+    "watchOut": "Candidate has applied AI/API focus rather than traditional MLOps, NumPy, or core ML pipelines.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4487517361",
    "title": "Applied AI Engineer",
    "company": "Fuse Energy",
@@ -37440,6 +37489,52 @@
    }
   },
   {
+   "id": "4499854581",
+   "title": "Software Engineer - II",
+   "company": "Ecolab",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQH3EsOD1h7Tgg/company-logo_200_200/company-logo_200_200/0/1675088982273/ecolab_logo?e=2147483647&v=beta&t=s-hOlsktHp_rznd22xtn4a1GxFXWvkEwyM1xgNe6Sq4",
+   "companyUrl": "https://www.linkedin.com/company/ecolab?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Chemical Manufacturing",
+   "companySize": "10,001+ employees",
+   "location": "Bengaluru East, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-ecolab-4499854581?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-ecolab-4499854581?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3-5",
+   "snippet": "Job Characteristics: Writes advanced code that meets project requirements and complies with documentation and design standards. Writes the standard documentation used to translate project needs into software design specifications. Corrects defects found through QA software testin",
+   "descDay": "2026-12-30",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "fit": {
+    "score": 60,
+    "matched": [
+     "REST API",
+     "Docker",
+     "TypeScript",
+     "Python",
+     "SQL"
+    ],
+    "stretch": [
+     "Software design specifications",
+     "Systems testing",
+     "Architecture leadership"
+    ],
+    "why": "Generic mid-level software engineering role fits candidate's generalist backend/full-stack skillset.",
+    "watchOut": "Asks for 3-5 years of experience; candidate has 2.25 years.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4496299003",
    "title": "FDE Agentic AI (NVIDIA NeMo) IRC309458",
    "company": "GlobalLogic",
@@ -44491,6 +44586,49 @@
     ],
     "why": "Candidate brings solid backend engineering skills across REST APIs and databases.",
     "watchOut": "Requires 3+ years and specialized knowledge in clinical LIS and radiology workflows.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4491772028",
+   "title": "Web Developer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4491772028?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4491772028?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Web Developer Project Role Description : Design, build and test web-based applications for various site components and edit site content. Document technical designs and specifications. Research and incorporate updated content for websites. Must have skills : Micros",
+   "descDay": "2026-12-30",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "fit": {
+    "score": 52,
+    "matched": [
+     "SQL",
+     "REST API",
+     "JavaScript"
+    ],
+    "stretch": [
+     "Microsoft SQL Server",
+     "CMS/Site content management"
+    ],
+    "why": "Candidate has general web development and SQL experience relevant to web application development.",
+    "watchOut": "The role specifically emphasizes MS SQL Server and content editing rather than modern full-stack frameworks.",
     "workAuth": "n/a",
     "source": "llm"
    }
@@ -52977,44 +53115,6 @@
    }
   },
   {
-   "id": "4491772028",
-   "title": "Web Developer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4491772028?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4491772028?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Web Developer Project Role Description : Design, build and test web-based applications for various site components and edit site content. Document technical designs and specifications. Research and incorporate updated content for websites. Must have skills : Micros",
-   "descDay": "2026-12-30",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30",
-   "fit": {
-    "score": 43,
-    "matched": [
-     "SQL"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (SQL); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4505308709",
    "title": "Software Engineer",
    "company": "Infor",
@@ -58942,44 +59042,6 @@
    }
   },
   {
-   "id": "4505092518",
-   "title": "Senior AI Audio / Music Intelligence Engineer",
-   "company": "NUERiQ",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQE2thue2Bj-2A/company-logo_200_200/B4DaDtUO5vIkAE-/0/1790687899561/nueriq_logo?e=2147483647&v=beta&t=mG1e7iYHaoDd6SWtjqCbCeOsI9XeXetQbgkSKzkjfxw",
-   "companyUrl": "https://in.linkedin.com/company/nueriq?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "E-Learning Providers",
-   "companySize": "11-50 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 73,
-   "applicantsText": "73",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/senior-ai-audio-music-intelligence-engineer-at-nueriq-4505092518?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/senior-ai-audio-music-intelligence-engineer-at-nueriq-4505092518?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3+",
-   "snippet": "Senior AI Audio / Music Intelligence Engineer Experience: 3–7 years Employment: Full-time Location: Hyderabad About the role Nueriq is building AI capabilities that help students improve their musical skills through intelligent practice evaluation and personalized feedback. We ar",
-   "descDay": "2026-12-30",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30",
-   "fit": {
-    "score": 38,
-    "matched": [
-     "Python"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (Python); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "\"Senior\" title — usually expects 5+ years",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4496437434",
    "title": "Blockchain Developer",
    "company": "Netrolynx AI",
@@ -59019,47 +59081,6 @@
     "why": "3 of your skills appear in the description.",
     "watchOut": "title is outside your usual target roles; also wants Java, Go",
     "workAuth": "not-stated",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4505063933",
-   "title": "Java EE Engineer",
-   "company": "Awign Expert",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEtyi216YqSEw/company-logo_200_200/company-logo_200_200/0/1684237486953?e=2147483647&v=beta&t=sErpMc8SWjimFymSlLOhHSo9pcjd-248jVzz5JRsA8s",
-   "companyUrl": "https://in.linkedin.com/company/expert-awign?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Technology, Information and Internet",
-   "companySize": "201-500 employees",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/java-ee-engineer-at-awign-expert-4505063933?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/java-ee-engineer-at-awign-expert-4505063933?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "snippet": "Required Skills & Experience Strong experience with Java EE application development, including Servlets, JSP, web application configuration (web.xml), deployment, and troubleshooting Proven experience developing and supporting web applications using JSP, HTML, CSS, JavaScript, AJ",
-   "descDay": "2026-12-30",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30",
-   "fit": {
-    "score": 37,
-    "matched": [
-     "JavaScript",
-     "SQL",
-     "REST API"
-    ],
-    "stretch": [
-     "Java"
-    ],
-    "why": "3 of your skills appear in the description.",
-    "watchOut": "title is outside your usual target roles; also wants Java",
-    "workAuth": "n/a",
     "source": "heuristic"
    }
   },
@@ -59426,48 +59447,6 @@
     ],
     "why": "1 of your skills appear (REST API); title matches your target roles.",
     "watchOut": "also wants System Design",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4507077992",
-   "title": "Artificial Intelligence Engineer",
-   "company": "CRAFTLabs",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQF5R7h5yhnqYg/company-logo_200_200/company-logo_200_200/0/1631347055311?e=2147483647&v=beta&t=j8fS0YqMPSi53N0b6BAAR3T-WbrEMIsHZZeHl4ftjAI",
-   "companyUrl": "https://www.linkedin.com/company/craftlabs?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Software Development",
-   "companySize": "11-50 employees",
-   "location": "India",
-   "region": "other",
-   "workMode": "onsite",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-craftlabs-4507077992?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-craftlabs-4507077992?trk=public_jobs_topcard-title",
-   "applyType": "easy",
-   "yearsRequired": "3+",
-   "snippet": "Who we are We are software artisans passionate about what we do: help companies build awesome solutions. With an agile process that is built on top of the best engineering practices. Our team is comprised of full-stack developers and architects, who are versed in the very latest ",
-   "descDay": "2026-12-30",
-   "keywordScore": 9,
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30",
-   "fit": {
-    "score": 36,
-    "matched": [
-     "Python",
-     "LLM"
-    ],
-    "stretch": [
-     "LangChain",
-     "CI/CD"
-    ],
-    "why": "2 of your skills appear (Python, LLM); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; also wants LangChain, CI/CD",
     "workAuth": "n/a",
     "source": "heuristic"
    }
@@ -62685,152 +62664,6 @@
    }
   },
   {
-   "id": "4506878030",
-   "title": "Custom Software Engineer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506878030?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506878030?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
-   "descDay": "2026-12-29",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4506820682",
-   "title": "Custom Software Engineer",
-   "company": "Accenture in India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
-   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Chennai, Tamil Nadu, India",
-   "region": "chennai",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506820682?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506820682?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
-   "descDay": "2026-12-29",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [
-     "System Design"
-    ],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "also wants System Design",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4507031739",
-   "title": "Custom Software Engineer",
-   "company": "TekWissen India",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHo1e1dk_56Pg/company-logo_200_200/company-logo_200_200/0/1699651809502?e=2147483647&v=beta&t=t__qlBJevQUsIvJzIw0AsNwxZxdX5Htq_QfWdxilO88",
-   "companyUrl": "https://in.linkedin.com/company/tekwissenindia?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "501-1,000 employees",
-   "location": "Hyderabad, Telangana, India",
-   "region": "hyderabad",
-   "workMode": "hybrid",
-   "seniority": "Not Applicable",
-   "contractType": "Temporary",
-   "applicants": 28,
-   "applicantsText": "28",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-tekwissen-india-4507031739?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-tekwissen-india-4507031739?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "Overview TekWissen Group is a workforce management provider throughout India and many other countries in the worldThe below client is a leading global professional services company that helps the world’s leading businesses, governments and other organizations build their digital ",
-   "descDay": "2026-12-30",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3+ yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4499854581",
-   "title": "Software Engineer - II",
-   "company": "Ecolab",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQH3EsOD1h7Tgg/company-logo_200_200/company-logo_200_200/0/1675088982273/ecolab_logo?e=2147483647&v=beta&t=s-hOlsktHp_rznd22xtn4a1GxFXWvkEwyM1xgNe6Sq4",
-   "companyUrl": "https://www.linkedin.com/company/ecolab?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Chemical Manufacturing",
-   "companySize": "10,001+ employees",
-   "location": "Bengaluru East, Karnataka, India",
-   "region": "bengaluru",
-   "workMode": "unknown",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 200,
-   "applicantsText": "Over 200 applicants",
-   "postedAt": "2026-12-29T00:00:00.000Z",
-   "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-ecolab-4499854581?trk=public_jobs_topcard-title",
-   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-ecolab-4499854581?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3-5",
-   "snippet": "Job Characteristics: Writes advanced code that meets project requirements and complies with documentation and design standards. Writes the standard documentation used to translate project needs into software design specifications. Corrects defects found through QA software testin",
-   "descDay": "2026-12-30",
-   "keywordScore": 0,
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30",
-   "fit": {
-    "score": 35,
-    "matched": [],
-    "stretch": [],
-    "why": "0 of your skills appear (few); title matches your target roles; asks for 3-5 yrs — within reach.",
-    "watchOut": "Nothing obvious.",
-    "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
    "id": "4498771346",
    "title": "Quality Assurance Engineer",
    "company": "TNEI",
@@ -62870,49 +62703,6 @@
     "watchOut": "Candidate is a feature developer, not a specialized QA test engineer.",
     "workAuth": "n/a",
     "source": "llm"
-   }
-  },
-  {
-   "id": "4505521312",
-   "title": "Senior Java Engineer",
-   "company": "EPAM Systems",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQF0k6JElRg_qA/company-logo_200_200/B4DaJQUSezHYAE-/0/1796643825807/epam_systems_logo?e=2147483647&v=beta&t=0Q7zLSfIk4hHp77M_laEneO6mPqhmAWJf1KYGAkTtM0",
-   "companyUrl": "https://www.linkedin.com/company/epam-systems?trk=public_jobs_topcard-org-name",
-   "companyType": "service",
-   "companyIndustry": "IT Services and IT Consulting",
-   "companySize": "10,001+ employees",
-   "location": "Argentina",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Mid-Senior level",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-27T00:00:00.000Z",
-   "jobUrl": "https://ar.linkedin.com/jobs/view/senior-java-engineer-at-epam-systems-4505521312?trk=public_jobs_topcard-title",
-   "applyUrl": "https://ar.linkedin.com/jobs/view/senior-java-engineer-at-epam-systems-4505521312?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "3+",
-   "snippet": "We are seeking a Senior Java Engineer to build and evolve a Backend for Frontend service layer that powers high-traffic mobile experiences for clients worldwide. You will collaborate with engineers, product partners, designers, and QA to deliver fast, reliable APIs and maintain b",
-   "descDay": "2026-12-28",
-   "keywordScore": 14,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 34,
-    "matched": [
-     "REST API",
-     "GraphQL",
-     "Docker"
-    ],
-    "stretch": [
-     "Java",
-     "Spring Boot"
-    ],
-    "why": "3 of your skills appear (REST API, GraphQL, Docker); asks for 3+ yrs — within reach.",
-    "watchOut": "title is outside your usual target roles; \"Senior\" title — usually expects 5+ years; also wants Java, Spring Boot",
-    "workAuth": "not-stated",
-    "source": "heuristic"
    }
   },
   {
@@ -62985,44 +62775,6 @@
     "why": "1 of your skills appear (SQL); title matches your target roles; asks for 3-5 yrs — within reach.",
     "watchOut": "\"Senior\" title — usually expects 5+ years",
     "workAuth": "n/a",
-    "source": "heuristic"
-   }
-  },
-  {
-   "id": "4504752986",
-   "title": "Software Engineer Sr - E3 - SAP Development",
-   "company": "Lockheed Martin",
-   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEKk4rOImIauA/company-logo_200_200/B4EaFgSdRJK0AE-/0/1792616813872/lockheed_martin_logo?e=2147483647&v=beta&t=Ig_UIpJ-eNrFzuNPnDq5UBe5bH8I0UdmU6Ir9MDyMgk",
-   "companyUrl": "https://www.linkedin.com/company/lockheed-martin?trk=public_jobs_topcard-org-name",
-   "companyType": "product",
-   "companyIndustry": "Defense and Space Manufacturing",
-   "companySize": "10,001+ employees",
-   "location": "Bethesda, MD",
-   "region": "remote-worldwide",
-   "workMode": "remote",
-   "seniority": "Not Applicable",
-   "contractType": "Full-time",
-   "applicants": 25,
-   "applicantsText": "Be among the first 25 applicants",
-   "postedAt": "2026-12-28T00:00:00.000Z",
-   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-sr-e3-sap-development-at-lockheed-martin-4504752986?trk=public_jobs_topcard-title",
-   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-sr-e3-sap-development-at-lockheed-martin-4504752986?trk=public_jobs_topcard-title",
-   "applyType": "external",
-   "yearsRequired": "2+",
-   "snippet": "Standard Job Description Join Lockheed Martin’s digital transformation journey as we accelerate the OneLM Mission-Driven Transformation through our 1LMX program. This strategic priority is reshaping our operations and business processes to better serve our customers in terms of c",
-   "descDay": "2026-12-28",
-   "keywordScore": 5,
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-28",
-   "fit": {
-    "score": 33,
-    "matched": [
-     "REST API"
-    ],
-    "stretch": [],
-    "why": "1 of your skills appear (REST API); title matches your target roles; asks for 2+ yrs — within reach.",
-    "watchOut": "\"Senior\" title — usually expects 5+ years",
-    "workAuth": "not-stated",
     "source": "heuristic"
    }
   },
@@ -67040,6 +66792,93 @@
    }
   },
   {
+   "id": "4505092518",
+   "title": "Senior AI Audio / Music Intelligence Engineer",
+   "company": "NUERiQ",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQE2thue2Bj-2A/company-logo_200_200/B4DaDtUO5vIkAE-/0/1790687899561/nueriq_logo?e=2147483647&v=beta&t=mG1e7iYHaoDd6SWtjqCbCeOsI9XeXetQbgkSKzkjfxw",
+   "companyUrl": "https://in.linkedin.com/company/nueriq?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "E-Learning Providers",
+   "companySize": "11-50 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 73,
+   "applicantsText": "73",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/senior-ai-audio-music-intelligence-engineer-at-nueriq-4505092518?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-ai-audio-music-intelligence-engineer-at-nueriq-4505092518?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "yearsRequired": "3+",
+   "snippet": "Senior AI Audio / Music Intelligence Engineer Experience: 3–7 years Employment: Full-time Location: Hyderabad About the role Nueriq is building AI capabilities that help students improve their musical skills through intelligent practice evaluation and personalized feedback. We ar",
+   "descDay": "2026-12-30",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "Python"
+    ],
+    "stretch": [
+     "Audio signal processing",
+     "librosa",
+     "Essentia",
+     "torchaudio",
+     "PyTorch",
+     "Pitch tracking"
+    ],
+    "why": "Candidate has general Python and AI experience.",
+    "watchOut": "Lacks specialized audio DSP, music intelligence, and core deep learning frameworks required.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4506820682",
+   "title": "Custom Software Engineer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "chennai",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506820682?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506820682?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
+   "descDay": "2026-12-29",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 25,
+    "matched": [
+     "SQL",
+     "Docker"
+    ],
+    "stretch": [
+     "Apache Spark",
+     "Big Data pipelines"
+    ],
+    "why": "Candidate possesses general backend and database querying capabilities.",
+    "watchOut": "The core mandatory skill is Apache Spark for big data, which is absent from candidate's profile.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4503585788",
    "title": "Software Engineer – AI Systems & Frameworks",
    "company": "Universia España",
@@ -70656,6 +70495,54 @@
    }
   },
   {
+   "id": "4505063933",
+   "title": "Java EE Engineer",
+   "company": "Awign Expert",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEtyi216YqSEw/company-logo_200_200/company-logo_200_200/0/1684237486953?e=2147483647&v=beta&t=sErpMc8SWjimFymSlLOhHSo9pcjd-248jVzz5JRsA8s",
+   "companyUrl": "https://in.linkedin.com/company/expert-awign?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Technology, Information and Internet",
+   "companySize": "201-500 employees",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "bengaluru",
+   "workMode": "unknown",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 200,
+   "applicantsText": "Over 200 applicants",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/java-ee-engineer-at-awign-expert-4505063933?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/java-ee-engineer-at-awign-expert-4505063933?trk=public_jobs_topcard-title",
+   "applyType": "easy",
+   "snippet": "Required Skills & Experience Strong experience with Java EE application development, including Servlets, JSP, web application configuration (web.xml), deployment, and troubleshooting Proven experience developing and supporting web applications using JSP, HTML, CSS, JavaScript, AJ",
+   "descDay": "2026-12-30",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "fit": {
+    "score": 22,
+    "matched": [
+     "JavaScript",
+     "HTML",
+     "CSS",
+     "REST API",
+     "SQL"
+    ],
+    "stretch": [
+     "Java EE",
+     "Servlets",
+     "JSP",
+     "web.xml",
+     "Apache Maven",
+     "Oracle"
+    ],
+    "why": "Candidate has basic frontend and relational database skills.",
+    "watchOut": "Candidate only has basic Java knowledge, missing enterprise Java EE and legacy Servlet expertise.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4504794788",
    "title": "Java Software Engineer",
    "company": "IDSign app",
@@ -71645,6 +71532,49 @@
     "watchOut": "title is outside your usual target roles",
     "workAuth": "not-stated",
     "source": "heuristic"
+   }
+  },
+  {
+   "id": "4505521312",
+   "title": "Senior Java Engineer",
+   "company": "EPAM Systems",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQF0k6JElRg_qA/company-logo_200_200/B4DaJQUSezHYAE-/0/1796643825807/epam_systems_logo?e=2147483647&v=beta&t=0Q7zLSfIk4hHp77M_laEneO6mPqhmAWJf1KYGAkTtM0",
+   "companyUrl": "https://www.linkedin.com/company/epam-systems?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Argentina",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Mid-Senior level",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-27T00:00:00.000Z",
+   "jobUrl": "https://ar.linkedin.com/jobs/view/senior-java-engineer-at-epam-systems-4505521312?trk=public_jobs_topcard-title",
+   "applyUrl": "https://ar.linkedin.com/jobs/view/senior-java-engineer-at-epam-systems-4505521312?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "We are seeking a Senior Java Engineer to build and evolve a Backend for Frontend service layer that powers high-traffic mobile experiences for clients worldwide. You will collaborate with engineers, product partners, designers, and QA to deliver fast, reliable APIs and maintain b",
+   "descDay": "2026-12-28",
+   "keywordScore": 14,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 20,
+    "matched": [
+     "REST API",
+     "CI/CD"
+    ],
+    "stretch": [
+     "Java",
+     "Spring Boot",
+     "JVM profiling"
+    ],
+    "why": "Candidate is familiar with backend API design and architecture.",
+    "watchOut": "Candidate only has basic/learning Java knowledge and cannot meet Senior Java/Spring Boot requirements.",
+    "workAuth": "restricted",
+    "source": "llm"
    }
   },
   {
@@ -74794,6 +74724,48 @@
    }
   },
   {
+   "id": "4504752986",
+   "title": "Software Engineer Sr - E3 - SAP Development",
+   "company": "Lockheed Martin",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEKk4rOImIauA/company-logo_200_200/B4EaFgSdRJK0AE-/0/1792616813872/lockheed_martin_logo?e=2147483647&v=beta&t=Ig_UIpJ-eNrFzuNPnDq5UBe5bH8I0UdmU6Ir9MDyMgk",
+   "companyUrl": "https://www.linkedin.com/company/lockheed-martin?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "Defense and Space Manufacturing",
+   "companySize": "10,001+ employees",
+   "location": "Bethesda, MD",
+   "region": "remote-worldwide",
+   "workMode": "remote",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://www.linkedin.com/jobs/view/software-engineer-sr-e3-sap-development-at-lockheed-martin-4504752986?trk=public_jobs_topcard-title",
+   "applyUrl": "https://www.linkedin.com/jobs/view/software-engineer-sr-e3-sap-development-at-lockheed-martin-4504752986?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "2+",
+   "snippet": "Standard Job Description Join Lockheed Martin’s digital transformation journey as we accelerate the OneLM Mission-Driven Transformation through our 1LMX program. This strategic priority is reshaping our operations and business processes to better serve our customers in terms of c",
+   "descDay": "2026-12-28",
+   "keywordScore": 5,
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "fit": {
+    "score": 12,
+    "matched": [
+     "Agile"
+    ],
+    "stretch": [
+     "SAP Ariba",
+     "Product Sourcing",
+     "SAP table data analysis"
+    ],
+    "why": "Covers generic software maintenance and agile processes.",
+    "watchOut": "Demands specific SAP Ariba expertise and likely US work authorization for defense contractor Lockheed Martin.",
+    "workAuth": "restricted",
+    "source": "llm"
+   }
+  },
+  {
    "id": "4504369102",
    "title": "Engineer Software Development",
    "company": "Evolute Group",
@@ -75049,6 +75021,88 @@
     ],
     "why": "Candidate has solid database and SQL fundamentals.",
     "watchOut": "Mandatory core requirement is specialized IBM InfoSphere DataStage tooling.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4506878030",
+   "title": "Custom Software Engineer",
+   "company": "Accenture in India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHYzTce8ZeOzw/company-logo_200_200/B4EZ6lVj6oIoAE-/0/1780890353567/accentureindia_logo?e=2147483647&v=beta&t=PyN5YcLYJnzfksT_pjMPS5hYKAfXB0LAc0UcKP2XrAk",
+   "companyUrl": "https://in.linkedin.com/company/accentureindia?trk=public_jobs_topcard-org-name",
+   "companyType": "service",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "10,001+ employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "unknown",
+   "seniority": "Not Applicable",
+   "contractType": "Full-time",
+   "applicants": 25,
+   "applicantsText": "Be among the first 25 applicants",
+   "postedAt": "2026-12-28T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506878030?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506878030?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specif",
+   "descDay": "2026-12-29",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "fit": {
+    "score": 10,
+    "matched": [
+     "Agile"
+    ],
+    "stretch": [
+     "SAP Integrated Business Planning (IBP)",
+     "SAP S4"
+    ],
+    "why": "Standard software engineering principles apply broadly.",
+    "watchOut": "Role demands dedicated SAP IBP and SAP S4 implementation experience, which the candidate completely lacks.",
+    "workAuth": "n/a",
+    "source": "llm"
+   }
+  },
+  {
+   "id": "4507031739",
+   "title": "Custom Software Engineer",
+   "company": "TekWissen India",
+   "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHo1e1dk_56Pg/company-logo_200_200/company-logo_200_200/0/1699651809502?e=2147483647&v=beta&t=t__qlBJevQUsIvJzIw0AsNwxZxdX5Htq_QfWdxilO88",
+   "companyUrl": "https://in.linkedin.com/company/tekwissenindia?trk=public_jobs_topcard-org-name",
+   "companyType": "product",
+   "companyIndustry": "IT Services and IT Consulting",
+   "companySize": "501-1,000 employees",
+   "location": "Hyderabad, Telangana, India",
+   "region": "hyderabad",
+   "workMode": "hybrid",
+   "seniority": "Not Applicable",
+   "contractType": "Temporary",
+   "applicants": 28,
+   "applicantsText": "28",
+   "postedAt": "2026-12-29T00:00:00.000Z",
+   "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-tekwissen-india-4507031739?trk=public_jobs_topcard-title",
+   "applyUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-tekwissen-india-4507031739?trk=public_jobs_topcard-title",
+   "applyType": "external",
+   "yearsRequired": "3+",
+   "snippet": "Overview TekWissen Group is a workforce management provider throughout India and many other countries in the worldThe below client is a leading global professional services company that helps the world’s leading businesses, governments and other organizations build their digital ",
+   "descDay": "2026-12-30",
+   "keywordScore": 0,
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30",
+   "fit": {
+    "score": 10,
+    "matched": [
+     "Agile"
+    ],
+    "stretch": [
+     "Kinaxis",
+     "Supply Planning"
+    ],
+    "why": "Standard custom application development practices.",
+    "watchOut": "Requires mandatory domain expertise in Kinaxis and Supply Planning.",
     "workAuth": "n/a",
     "source": "llm"
    }
