@@ -2,6 +2,23 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2026-12-31T08:07:31.239Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 60,
+   "llmRanked": 40,
+   "heuristicRanked": 56,
+   "llmModel": "gemini:gemini-3.8-flash",
+   "apifyMonthUsageUsd": 3.7811691059416925,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "Hid 81 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
+    "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
+    "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
+    "AI re-ranked 30 earlier job(s) that had rule-based scores."
+   ]
+  },
+  {
    "at": "2026-12-30T16:20:18.757Z",
    "status": "ok",
    "scraped": 0,
@@ -863,25 +880,6 @@
     "LLM batch 1 failed, kept heuristic scores: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNA",
     "LLM batch 2 failed, kept heuristic scores: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNA",
     "Stopped calling the LLM after 2 failed batches; remaining jobs keep rule-based scores and will be retried next run."
-   ]
-  },
-  {
-   "at": "2026-12-01T12:55:29.966Z",
-   "status": "ok",
-   "scraped": 150,
-   "newJobs": 133,
-   "llmRanked": 0,
-   "heuristicRanked": 150,
-   "llmModel": "gemini:gemini-2.5-flash",
-   "apifyMonthUsageUsd": 0.00003865901380777359,
-   "apifyMonthLimitUsd": 5,
-   "notes": [
-    "LLM batch 1 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
-    "LLM batch 2 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
-    "LLM batch 3 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
-    "LLM batch 4 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
-    "LLM batch 5 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f",
-    "LLM batch 6 failed, kept heuristic scores: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash f"
    ]
   }
  ]
