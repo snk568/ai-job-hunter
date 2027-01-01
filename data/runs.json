@@ -2,6 +2,17 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2027-01-01T16:50:24.339Z",
+   "status": "ok",
+   "scraped": 0,
+   "newJobs": 0,
+   "llmRanked": 0,
+   "heuristicRanked": 0,
+   "notes": [
+    "Re-rank only run: no new scraping."
+   ]
+  },
+  {
    "at": "2027-01-01T08:37:14.202Z",
    "status": "ok",
    "scraped": 150,
@@ -865,21 +876,6 @@
     "Hid 92 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
     "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run.",
     "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run."
-   ]
-  },
-  {
-   "at": "2026-12-02T18:06:49.472Z",
-   "status": "ok",
-   "scraped": 0,
-   "newJobs": 0,
-   "llmRanked": 10,
-   "heuristicRanked": 0,
-   "llmModel": "gemini:gemini-3.6-flash",
-   "notes": [
-    "Re-rank only run: no new scraping.",
-    "Removed 149 stored job(s) above the 3-year experience limit.",
-    "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
-    "AI re-ranked 10 earlier job(s) that had rule-based scores."
    ]
   }
  ]
