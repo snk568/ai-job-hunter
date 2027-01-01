@@ -2,6 +2,21 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2027-01-01T08:37:14.202Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 45,
+   "llmRanked": 55,
+   "heuristicRanked": 5,
+   "llmModel": "gemini:gemini-3.6-flash",
+   "apifyMonthUsageUsd": 0.00018907549661456666,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "Hid 82 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
+    "AI re-ranked 9 earlier job(s) that had rule-based scores."
+   ]
+  },
+  {
    "at": "2026-12-31T16:35:28.575Z",
    "status": "ok",
    "scraped": 0,
@@ -865,20 +880,6 @@
     "Removed 149 stored job(s) above the 3-year experience limit.",
     "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
     "AI re-ranked 10 earlier job(s) that had rule-based scores."
-   ]
-  },
-  {
-   "at": "2026-12-02T16:30:59.219Z",
-   "status": "ok",
-   "scraped": 150,
-   "newJobs": 122,
-   "llmRanked": 0,
-   "heuristicRanked": 149,
-   "apifyMonthUsageUsd": 0.12522104127044875,
-   "apifyMonthLimitUsd": 5,
-   "notes": [
-    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run.",
-    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run."
    ]
   }
  ]
