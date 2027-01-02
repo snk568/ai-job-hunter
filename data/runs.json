@@ -2,6 +2,22 @@
  "schemaVersion": 1,
  "runs": [
   {
+   "at": "2027-01-02T07:56:44.367Z",
+   "status": "ok",
+   "scraped": 150,
+   "newJobs": 58,
+   "llmRanked": 58,
+   "heuristicRanked": 54,
+   "llmModel": "gemini:gemini-3.6-flash",
+   "apifyMonthUsageUsd": 0.12590912544829025,
+   "apifyMonthLimitUsd": 5,
+   "notes": [
+    "Hid 84 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
+    "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
+    "AI re-ranked 48 earlier job(s) that had rule-based scores."
+   ]
+  },
+  {
    "at": "2027-01-01T16:50:24.339Z",
    "status": "ok",
    "scraped": 0,
@@ -861,21 +877,6 @@
     "Hid 90 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
     "AI scoring was unavailable for some jobs (time limit of 4 min reached); they show rule-based scores and will be retried on the next run.",
     "AI re-ranked 20 earlier job(s) that had rule-based scores."
-   ]
-  },
-  {
-   "at": "2026-12-02T22:55:12.101Z",
-   "status": "ok",
-   "scraped": 150,
-   "newJobs": 35,
-   "llmRanked": 0,
-   "heuristicRanked": 43,
-   "apifyMonthUsageUsd": 0.250371513725612,
-   "apifyMonthLimitUsd": 5,
-   "notes": [
-    "Hid 92 job(s) asking for more than 3 years of experience (or Senior titles with no years stated).",
-    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run.",
-    "AI scoring was unavailable for some jobs (the AI model was overloaded); they show rule-based scores and will be retried on the next run."
    ]
   }
  ]
